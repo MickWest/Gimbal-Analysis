@@ -52,13 +52,15 @@ python3 -m venv .venv
 .venv/bin/python scripts/reproduce.py
 ```
 
+**Which processor?** FFmpeg has separate fast code for ARM and x86 processors, and the two round some brightness values differently. The published tables come from ARM computers (Apple silicon and ARM Linux). There the programs use FFmpeg’s normal settings and decode the same pictures. OpenCV’s optical flow rounds slightly differently on the two, so its tables are compared row by row only on Apple silicon. On Intel and AMD computers the programs add `-cpuflags 0`, which turns the fast code off. That gave the same pictures on every processor tested. They differ from the published decode in 0.06% of pixels, by one or two brightness levels out of 255. The checks then use [wider limits](#what-should-agree).
+
 For Windows, use `py -3.11 -m venv .venv` and replace `.venv/bin/python` with `.venv\Scripts\python.exe` in the last two commands. The Windows route is untested. Allow several minutes and a few GB of available memory. Installation needs network access. After setup the calculation runs offline on a CPU. [Packages](../requirements.txt) · [Reference versions and input hashes](../results/run.json).
 
 The [main command](../scripts/reproduce.py) replaces previous results in `out/`. Save any experiments elsewhere. It checks both inputs, decodes the WMV, exports the first and last frames and measures the display. It matches the clouds twice, once for each frame numbering convention, then fits the paths and draws the figures.
 
 Check the exit status. A successful run finishes with `See out/summary.json and out/katana.png` after the numerical comparisons, including the sensitivity and rotation tests. A failed run can leave files from earlier attempts.
 
-**On GitHub.** The [workflow](../../../.github/workflows/verify.yml) runs the core checks on pushes and pull requests. To repeat the full Katana measurements, enable **Actions** in your fork and choose **Verify Gimbal → Run workflow**. Check which commit ran and download `katana-results` from the completed run. [GitHub instructions](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow). Hosted execution remains untested.
+**On GitHub.** The [workflow](../../../.github/workflows/verify.yml) runs the core checks on pushes and pull requests. To repeat the full Katana measurements, enable **Actions** in your fork and choose **Verify Gimbal → Run workflow**. It runs on an x86 and an ARM computer. Check which commit ran and download the results for each. [GitHub instructions](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow). [The same steps passed](../../../verification/FullReview.md#the-processor-problem) on both in a private test copy. This repository has not run them on GitHub yet.
 
 ## Refit or check a few patches
 
@@ -77,7 +79,7 @@ The [full run](../scripts/reproduce.py) passes the **newly generated** matches a
 
 - [geometry.py](../scripts/geometry.py) writes `geometry.json`, `centroids.csv` and `five_frame_shifts.csv`. [Interpretation](Interpretation.md) explains the assumptions.
 - [diagnostics.py](../scripts/diagnostics.py) writes `diagnostics.csv`, `residuals.csv`, `columns.csv` and `diagnostics.png`. [conditioning.py](../scripts/conditioning.py) writes `conditioning.csv`. [Sensitivity](Sensitivity.md) explains the selections and the second solver.
-- Compare the six tables and JSON with [the references](../results/). The automatic comparison requires the same rows and labels and absolute numeric agreement within 1e−5 in the reported units. This strict software check includes counts and iteration numbers. A different decoder, match list or optimizer can trip it even when the headline values pass the looser comparison below. Inspect the first mismatch. The check does not compare image bytes.
+- Compare the six tables and JSON with [the references](../results/). On ARM the automatic comparison requires the same rows and labels and absolute numeric agreement within 1e−5 in the reported units. This strict software check includes counts and iteration numbers. A different decoder, match list or optimizer can trip it even when the headline values pass the looser comparison below. On other processors it checks the JSON summary with [wider limits](#what-should-agree) and leaves out the six tables. Inspect the first mismatch. The check does not compare image bytes.
 - The [separate geometry implementation](../verification/geometry/README.md), [endpoint comparison](Checks.md#the-last-azimuth-reading) and [five-patch spot check](../scripts/spotcheck.py) are separate commands. Read the [run record](../verification/STATUS.md) for coverage.
 
 ## Rotation study
@@ -97,7 +99,7 @@ This [shorter route](../scripts/rotation_study.py) reads the published `display.
 | Check a different tracker | [Summary](../results/track_check.json) and accepted points for [31](../results/lk_31.csv), [41](../results/lk_41.csv) and [51](../results/lk_51.csv) pixel windows. Compare each rule across windows. |
 | Check the figure | Compare `out/rotation.png` with [the reference](../figures/rotation.png) and the columns used in [the plotting script](../scripts/rotation_figure.py). |
 
-The study compares the first three CSV tables and their orientation, gradient and shear JSON results to 1e−5 absolute in the reported units. For optical flow, small implementation differences can move points across the filters. The automatic check compares summary values within 500 points, 3° of turn, 25 px of bend, 0.10 px RMS and 0.005° of apparent drop where applicable. It skips individual optical-flow coordinates and image bytes. These limits check software output. They do not bound the physical error.
+On ARM the study compares the first three CSV tables and their orientation, gradient and shear JSON results to 1e−5 absolute in the reported units. Other processors use [wider limits](#what-should-agree) for the JSON results and leave out the tables. For optical flow, small implementation differences can move points across the filters. The automatic check compares summary values within 500 points, 3° of turn, 25 px of bend, 0.10 px RMS and 0.005° of apparent drop where applicable. It skips individual optical-flow coordinates and image bytes. These limits check software output. They do not bound the physical error.
 
 ## Cloud streaks and motion
 
@@ -141,5 +143,7 @@ The last three make the [plots](../scripts/motion_figure.py), [pixel illustratio
 | K3 | [Which physical assumptions have independent support?](Interpretation.md) | Open. No computer check of target identity or range |
 
 The table-only checks use an absolute tolerance of 1e−7 for internal arithmetic. For a fresh extraction the [comparison](../scripts/check.py) flags a difference above 5 frame pairs, 100 points, 10 px bow, 15 px chord, 0.05 px RMS, 20 px horizontal travel, 40 px vertical travel or 0.01° conditional movement, wherever applicable. These are author-selected troubleshooting thresholds to catch changes in the answer despite numerical variation. They aren't confidence intervals. Peak frame, optimizer iteration count and image bytes can vary and aren't compared across systems. Inspect the tables even after a pass.
+
+**On Intel and AMD computers** the pictures differ slightly from the published decode, so a few cloud matches cross a rejection limit. The summaries must agree within 0.002° for apparent drops, and within 0.3 or 2% of the published value, whichever is larger, for everything else. Row by row tables aren’t compared. Optical flow results use the same limits on ARM Linux, where the largest summary difference was 0.00004°. We set the limits after seeing one x86 and one ARM run on GitHub with the fast code off. The results from x86 with the fast code on fail them.
 
 If results differ, compare `run.json` first, then the earliest differing measurement, then the paths. A changed decode can move a match across a rejection threshold. Record changes before revising a limit. [Report what you checked](../CONTRIBUTING.md).

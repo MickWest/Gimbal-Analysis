@@ -20,7 +20,7 @@ python3 scripts/measure.py
 python3 scripts/check.py
 ```
 
-The [measurement program](../scripts/measure.py) checks the video hash before decoding and writes `out/axis.csv` and `out/summary.json`. Save previous experiments elsewhere. The [checker](../scripts/check.py) compares these files with [the frame table](../results/axis.csv) and [the summary](../results/summary.json). Expect `All frame rows, summary fields and hashes agree.` This confirms the calculation on the supplied recording.
+The [measurement program](../scripts/measure.py) checks the video hash before decoding and writes `out/axis.csv` and `out/summary.json`. Save previous experiments elsewhere. The [checker](../scripts/check.py) compares these files with [the frame table](../results/axis.csv) and [the summary](../results/summary.json). Expect `All frame rows, summary fields and hashes agree.` This confirms the calculation on the supplied recording. The program runs FFmpeg with `-cpuflags 0`. Without it, FFmpeg uses fast code that rounds some brightness values differently on ARM and x86 processors. On x86 that changed 47 of the 9,270 angles, by up to 0.78°.
 
 To try two other ways of measuring the patch, follow the [instructions for the alternative measures](../checks/README.md#repeat-the-checks). Those checks also need FFprobe and SciPy.
 

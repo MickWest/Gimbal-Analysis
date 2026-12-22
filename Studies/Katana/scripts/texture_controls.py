@@ -14,7 +14,7 @@ from analyze import read_pairs
 from extract import ROOT, decode
 from motion_check import measure
 from orientation import axial
-from sensitivity_checks import compare_json
+from sensitivity_checks import SAME_FLOW, agreement, compare_json
 
 REFERENCE = ROOT / "results"
 LENGTHS = (0, 6, 12.6)
@@ -180,5 +180,5 @@ if __name__ == "__main__":
     cv2.setNumThreads(1)
     result = run(out if parser.parse_args().fresh else REFERENCE, out)
     reference = json.loads((REFERENCE / "texture_controls.json").read_text())
-    compare_json(reference, result, "texture_controls")
-    print("PASS: texture_controls.json agrees within 1e-5 absolute")
+    compare_json(reference, result, "texture_controls", SAME_FLOW)
+    print("PASS: texture_controls.json values agree", agreement(SAME_FLOW))

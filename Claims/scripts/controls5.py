@@ -23,7 +23,7 @@ with open('out/flow5.csv','w') as f:
             w.writerow(line)
             print(*line)
 
-raw=subprocess.check_output(['ffmpeg','-v','error','-i','local/GIMBAL.wmv','-map','0:v:0',
+raw=subprocess.check_output(['ffmpeg','-cpuflags','0','-v','error','-i','local/GIMBAL.wmv','-map','0:v:0',
     '-fps_mode','passthrough','-vf','crop=96:76:272:202','-pix_fmt','gray','-f','rawvideo','-'])
 frames=np.frombuffer(raw,np.uint8).reshape(1031,76,96)
 def sample(i):

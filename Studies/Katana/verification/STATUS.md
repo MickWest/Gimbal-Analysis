@@ -4,11 +4,11 @@
 
 **Draft · Endpoint comparison.** Two AI reviewers reproduced both drops and tested how the interpretation depends on leveling and cloud motion. [Results, code and exact task prompts](../../../verification/STATUS.md)
 
-On macOS and Linux, the [same cloud matches](../results/matches.csv) gave an apparent drop of **0.361°** with bank plus pitch and **0.035°** with projected up. A second tracker gave a similar difference. The [26° disagreement](../docs/Rotation.md) concerns how far the pictures turn during alignment. Its physical cause remains open. This study still needs an independent calibration, a flight-path test in these coordinates and outside human replication. [How to repeat](../docs/VERIFY.md) · [Report a check](../CONTRIBUTING.md).
+On macOS and Linux, both on ARM processors, the [same cloud matches](../results/matches.csv) gave an apparent drop of **0.361°** with bank plus pitch and **0.035°** with projected up. A second tracker gave a similar difference. The [26° disagreement](../docs/Rotation.md) concerns how far the pictures turn during alignment. Its physical cause remains open. This study still needs an independent calibration, a flight-path test in these coordinates and outside human replication. [How to repeat](../docs/VERIFY.md) · [Report a check](../CONTRIBUTING.md).
 
 **Cloud motion.** The [additional files](cloud-motion.sha256) cover the [three-way comparison](../docs/CloudStreaks.md), individual tracks, sensitivity checks and figures. The [Mac rerun](cloud-motion-macos.txt) passed. The two-system result above applies only to the earlier study. [Commands](../docs/VERIFY.md#cloud-streaks-and-motion).
 
-**Check the saved files.** These commands compare the bytes in this edition with the [core list](calculation.sha256), [rotation list](rotation.sha256) and [cloud motion list](cloud-motion.sha256). For the last list, [restore the videos](../../../Verification.md#restore-the-media-for-full-checks) first. Run from `Studies/Katana` with Python 3.11.
+**Check the saved files.** These commands compare the bytes in this edition with the [core list](calculation.sha256), [rotation list](rotation.sha256) and [cloud motion list](cloud-motion.sha256). A [fourth list](osa.sha256) covers the 30 files cited by the Open Source Analysis guide. It identifies files and records no extra test. For the cloud motion list, [restore the videos](../../../Verification.md#restore-the-media-for-full-checks) first. Run from `Studies/Katana` with Python 3.11.
 
 ```sh
 python3 verification/snapshot.py check verification/calculation.sha256
@@ -29,7 +29,8 @@ python3 verification/snapshot.py check verification/cloud-motion.sha256
 | Individual streaks, local tracks and fitted turns | PASS on Mac | [55,547 retained tracks](../results/local_motion.json) and [a second fit using singular value decomposition](../results/spatial_check.json) | Rotation did not improve left-to-right prediction. The apparent turn can include shear. |
 | K2 · which way is level? | OPEN | [Individual images](../docs/Rotation.md#is-there-a-check-that-does-not-use-the-motion) favor projected up if the streaks are level | Need an independent horizon or calibrated image orientation |
 | Actual camera elevation and K3 · distant jet | OPEN | [Conditional sign and closure calculations](../docs/Interpretation.md#which-sign-applies-here) | Need independent attitude, cloud geometry and constrained trajectory predictions |
-| Hosted GitHub workflow, Windows run, external human replication | NOT RUN | [Workflow](../../../.github/workflows/verify.yml) · [submit an outside report](../../../.github/ISSUE_TEMPLATE/replication.md) | No results claimed |
+| x86 and ARM Linux computers on GitHub | PASS in a private test copy | [Full review](../../../verification/FullReview.md#the-processor-problem) · [Workflow](../../../.github/workflows/verify.yml) | x86 results are checked within [wider limits](../docs/VERIFY.md#what-should-agree). This repository’s own workflow has not run. |
+| Windows run, external human replication | NOT RUN | [Submit an outside report](../../../.github/ISSUE_TEMPLATE/replication.md) | No results claimed |
 
 ## Recorded runs
 

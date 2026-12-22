@@ -747,9 +747,9 @@ Graves rejects an explanation involving glare at 30 miles and expresses certaint
 
 2022-10-18 · [Rogan, sizing and model discussion](https://www.youtube.com/watch?v=muxP-2pDzH0&t=1777s) · Captions
 
-Rogan 1883 muxP-2pDzH0, 29:37–45 and 30:29–31:16
+Rogan 1883 muxP-2pDzH0, 29:37–45 and 30:04–31:16
 
-Graves disclaims knowing the setting for angular sizing, then describes a model in which about six miles gives a reversal as the image turns.
+Graves disclaims knowing the setting for angular sizing. Asked how he knows the object rotates, he says that they do not “definitively know”, that there is evidence for it and that it appears to have rotated relative to the clouds. He then describes a model in which about six miles gives a reversal as the image turns.
 
 **Timing** · This is a conditional model at the video turn. The later crew attribution in G36 has a different basis.
 
@@ -761,7 +761,7 @@ Graves disclaims knowing the setting for angular sizing, then describes a model 
 
 Lehto zBjgALm1R8Y, 34:44–35:23, especially 35:08, [interview at 35:08](https://www.youtube.com/watch?v=zBjgALm1R8Y&t=2108s)
 
-Graves contrasts the observing aircraft’s reported distance inside ten miles with a 30-mile model and invokes pilot testimony.
+Graves contrasts the observing aircraft’s reported distance inside ten miles with a 30-mile model. He calls the disregard of pilot testimony the flaw in the opposing assessment, which the automatic captions appear to attribute to Mick West.
 
 **Timing** · Explicit application of the near estimate to choosing the filmed path. No separate observation of when minimum distance occurred.
 

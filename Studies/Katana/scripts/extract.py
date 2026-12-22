@@ -19,13 +19,18 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "source"
 VIDEO = SOURCE / "GIMBAL.wmv"
 DIGEST = "78a347be1bd12e28b26ca435d7bd30f4c746e20b34586d3ff1bd074a62e386cd"
+# FFmpeg has separate fast code for each type of processor, and it rounds differently.
+# The published tables used the ARM version. Other computers use the plain code, which
+# gives the same pictures on every processor tested. See docs/VERIFY.md.
+FAST = platform.machine().lower() in ("arm64", "aarch64")
+FFMPEG = ["ffmpeg"] if FAST else ["ffmpeg", "-cpuflags", "0"]
 
 
 def decode():
     if sha256(VIDEO.read_bytes()).hexdigest() != DIGEST:
         raise ValueError("Wrong WMV. See PROVENANCE.md.")
     command = [
-        "ffmpeg",
+        *FFMPEG,
         "-v",
         "error",
         "-nostdin",

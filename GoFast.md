@@ -4,7 +4,7 @@
 
 **Probably, with GoFast first.** The [Defense Department](https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/) dates both videos to **January 2015**. [AARO’s GoFast report](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf#page=1) places the Navy F/A-18F off Florida’s east coast. A Navy spokesman gave **January 21** for both sightings. Ryan Graves later described the same crew recording them minutes apart. Assuming GoFast first and a continuous shared clock with no hour rollover, the starts were about **10 minutes 25 seconds apart**.
 
-The closest match to AARO’s two GoFast winds among three evenings is **January 24 EST**. That conflicts with the reported day. The weather can help us investigate which data AARO used. Establishing when the crew took the video still requires a record linking that time to the flight.
+Of the 30 evenings from January 1 to 30, **January 7** matches AARO’s two GoFast winds best and **January 24** second. The carrier’s [reported departure on January 8](#dates-and-documents) argues against the 7th. From then until the file stamp, January 24 is the closest by a wide margin. That conflicts with the reported day. The weather can help us investigate which data AARO used. Establishing when the crew took the video still requires a record linking that time to the flight.
 
 [Dates and documents](#dates-and-documents) · [Flight and order](#which-came-first) · [Counters](#what-the-counters-can-tell-us) · [Weather](#what-was-the-weather) · [Distance](#could-the-aircraft-reach-the-stronger-wind) · [Replication](#reproduce-the-checks)
 
@@ -75,6 +75,18 @@ We tested both winds together at each of 81 grid points spanning 28–32° N and
 
 All three best grid points lie on a boundary. None of the 243 sampled profiles came within 10 kt of each vector individually. **That finding changes between grid points.** We interpolated the components bilinearly after the vertical calculation and repeated the test at 0.05° spacing. [Two of 6,561 positions](data/gofast/mesh.csv) passed on January 24, none on the other evenings. At 31.2° N, 76.5° W the errors were 9.8 and 9.9 kt. The best January 24 RMS fell to 9.1 kt. The finer spacing adds no observations. The 10 kt threshold is illustrative and the counts cannot give a probability for the date.
 
+**Every evening from January 1 to 30.** The three evenings above were chosen because someone had proposed them. We repeated the same test at 7 p.m. EST on [all 30](data/gofast/evenings.csv).
+
+| Rank | January evening | Best point for the pair | Pair error | Points within 10 kt of both winds |
+|---:|---|---|---:|---:|
+| 1 | 7 | 32° N, 79° W | 6.3 kt | 5 |
+| 2 | 24 | 32° N, 77° W | 9.3 kt | 0 |
+| 3 | 25 | 31.5° N, 80° W | 12.5 kt | 0 |
+| 4 | 26 | 28° N, 76.5° W | 12.6 kt | 0 |
+| 5 | 18 | 31° N, 76.5° W | 16.6 kt | 0 |
+
+January 7 comes a day before the carrier’s reported departure. January 25 and 26 come after the GoFast file stamp. That leaves January 24 at 9.3 kt, then January 18 at 16.6 kt. January 20 and 21 rank 20th and 17th. The ranking tests the weather AARO used and depends on the departure date and the file clock.
+
 The comparison box follows the [Gimbal weather study](Date.md#a-like-for-like-wind-check). It includes land and does not cover every plausible position, particularly given [rough estimates of distance offshore](https://fight.fudgie.org/search/show/mbsb/episode/20260616_the-first-navy-pilot-to-testif_61443e0c).
 
 We also checked [28 times](data/gofast/hours.csv) on a three-hour grid. The lowest pair error was **8.7 kt at 4 p.m. EST on January 24**, in daylight, from a three-hour forecast. The 10 p.m. forecast gave 10.2 kt, after the GoFast file stamp. The best weather fit alone would be a poor way to assign a recording hour.
@@ -102,7 +114,7 @@ The [earlier discussion](https://www.metabunk.org/posts/285277/) used January 20
 | January 21, 7 p.m. | 27 kt | 61 kt | 40.7 kt |
 | January 24, 7 p.m. | 40 kt | 110 kt | 27.3 kt |
 
-The closest of [61 available January profiles](data/gofast/jacksonville.csv) was **January 25 at 7 p.m. EST**, after the file was made if its stamp is correct. Balloons drift as they climb and a coastal sounding can miss offshore winds. Models may also incorporate these observations.
+The closest of [61 available January profiles](data/gofast/jacksonville.csv) was **January 25 at 7 p.m. EST**, after the file was made if its stamp is correct. January 7 was next at 19.3 kt. January 24 at 7 p.m. ranks sixth. Balloons drift as they climb and a coastal sounding can miss offshore winds. Models may also incorporate these observations.
 
 ## Could the aircraft reach the stronger wind?
 
@@ -141,7 +153,7 @@ python3 scripts/gofast_weather.py --report out/GoFast.pdf --out out/gofast
 ```
 
 - [Timing and station code](scripts/gofast.py) checks both WMV hashes, decodes all 1,031 pictures per clip and fits the switch by minimizing squared pixel differences to the two bounding samples. Read the digits visually. [Station levels](data/gofast/levels.csv) come from [NOAA IGRA](https://www.ncei.noaa.gov/products/weather-balloon/integrated-global-radiosonde-archive) USM00072206, nominal 00 and 12 UTC for the local January calendar. January 30 at 7 a.m. is missing.
-- [Weather code](scripts/gofast_weather.py) verifies [28 NOAA subsets and their source URLs](data/gofast/gfs/manifest.json). Every three hours from January 20 00Z to January 22 03Z and January 24 00Z to January 25 03Z, we use analyses at 00, 06, 12 and 18 UTC and three-hour forecasts in between. We interpolate east and north components between adjacent levels in geopotential meters, treating one meter of height as one geopotential meter. The pressure test uses linear interpolation in log pressure. We treat wind directions as meteorological degrees from true north.
+- [Weather code](scripts/gofast_weather.py) verifies [28 NOAA subsets and their source URLs](data/gofast/gfs/manifest.json), plus [25 more](data/gofast/evenings/manifest.json) for the January evenings. Every three hours from January 20 00Z to January 22 03Z and January 24 00Z to January 25 03Z, we use analyses at 00, 06, 12 and 18 UTC and three-hour forecasts in between. We interpolate east and north components between adjacent levels in geopotential meters, treating one meter of height as one geopotential meter. The pressure test uses linear interpolation in log pressure. We treat wind directions as meteorological degrees from true north.
 - The plot extraction uses the native 990 × 451 image, columns 87–696 for 0–35,000 ft and rows 382–16 for 0–140 kt and 245–300°. The median red and black rows give approximate readings, excluding the legend. The five pressure levels are 1000, 850, 700, 500 and 250 hPa. [Chart code](scripts/plot_gofast.py) draws the comparison.
 - [Travel code](scripts/gofast_distance.py) uses [ERA5 wind components](data/gofast/era5.csv) in m/s over the same box at 23 and 00 UTC, interpolated linearly in time and log pressure. Distances are great-circle distances on a sphere of radius 6,371.009 km. Contains modified [Copernicus Climate Change Service information](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-pressure-levels), retrieved in 2026 via [NSF NCAR](https://gdex.ucar.edu/datasets/d633000/). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Neither the European Commission nor ECMWF is responsible for this use of the information.
 

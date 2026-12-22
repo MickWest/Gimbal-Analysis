@@ -10,7 +10,7 @@ import numpy as np
 cv.setNumThreads(1)
 out=Path('out')
 out.mkdir(exist_ok=True)
-raw=subprocess.check_output(['ffmpeg','-v','error','-i','local/GIMBAL.wmv','-map','0:v:0',
+raw=subprocess.check_output(['ffmpeg','-cpuflags','0','-v','error','-i','local/GIMBAL.wmv','-map','0:v:0',
     '-fps_mode','passthrough','-vf','crop=96:76:272:202','-pix_fmt','gray','-f','rawvideo','-'])
 frames=np.frombuffer(raw,np.uint8).reshape(1031,76,96)
 blocks=[(385,450),(600,715),(730,815),(835,855),(890,980),(1004,1030)]

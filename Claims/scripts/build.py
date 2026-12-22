@@ -121,6 +121,7 @@ def generate(inputs):
     index = [
         "# The 94 claims in viewing order", "",
         "This index maps 94 arguments to proposed checks. It does not assign an outcome to every claim. "
+        "[Outcomes](Outcomes.md) discusses 13 of them. The others are proposed checks, some still to be run. "
         "See [findings](Findings.md) for measured results and [the timing test for C38](FrameTiming.md) for one example.", "",
         f"Each bold statement paraphrases a claim from [Marik von Rennenkampff’s presentation]({VIDEO}), "
         "its slides, quoted sources or description. Each test identifies "

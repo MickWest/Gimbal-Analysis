@@ -4,7 +4,7 @@
 
 Start with a sentence you can test. Record the Git commit or save the exact page with its date. A video time, a picture number and a model label can refer to different instants. Include the convention you used. [How the clocks differ](Evidence.md#one-recording)
 
-The [Katana endpoint review](verification/STATUS.md) includes the reproduction from the recording, a challenge to the leveling rules and a cloud model that failed between the endpoints.
+The [full review](verification/FullReview.md) lists 25 problems found in this repository and how each was answered. The [Katana endpoint review](verification/STATUS.md) includes the reproduction from the recording, a challenge to the leveling rules and a cloud model that failed between the endpoints.
 
 ## Check Figure 7 by hand
 
@@ -23,7 +23,7 @@ python3 Studies/Reconstruction/scripts/check_alignment.py
 
 The first command recalculates the 45 path comparisons and ten claim results in the studies’ `out/` folders using only the bundled files. It checks the reader links, the files listed in [studies.json](studies.json), shared measurements, the media inventory and the numerical checksums. The [comparison tests](tests/test_measurements.py) recompute the Figure 7 window, the slide 10 frame match from the saved scores and the IB6830 transmission ranges without importing the study programs. This can catch an error in a summary. The tests share the original measurements. Other tests cover the [date](Date.md#reproduce-the-checks) and [GoFast](GoFast.md#reproduce-the-checks) comparisons. The last two commands check the saved geometry and two registrations of the video against the paper’s frame numbers. These checks cannot establish range or identify the source.
 
-[The GitHub workflow](.github/workflows/verify.yml) runs the short checks, tests the reader and builds the site on pushes and pull requests. Starting it manually also repeats the Katana measurements from the WMV. Look for a completed run at the revision you are checking.
+[The GitHub workflow](.github/workflows/verify.yml) runs the short checks, tests the reader and builds the site on pushes and pull requests. Starting it manually also repeats the Katana and Rotation measurements from the WMV on an x86 and an ARM computer. Look for a completed run at the revision you are checking.
 
 ## Repeat the measurements
 
@@ -58,7 +58,7 @@ From `Claims/`, run `python3 scripts/test.py` to repeat the ten saved calculatio
 
 From `Studies/Reconstruction/`, run `python3 scripts/compare.py` to check the 343 bundled survey files and score all 45 pairs. Use `--full` to require all five survey videos and five archives too. The [survey guide](Studies/Reconstruction/survey/REPRODUCE.md) separates checks of the saved scores and refined scenes from checks of the archived records.
 
-The [Katana file checks](Studies/Katana/verification/STATUS.md) cover three lists. Only the cloud motion list requires restored videos. A hash match identifies the input. An independent check also tests the calculation or repeats the measurement.
+The [Katana file checks](Studies/Katana/verification/STATUS.md) cover four lists. Only the cloud motion list requires restored videos. A hash match identifies the input. An independent check also tests the calculation or repeats the measurement.
 
 ## Report a correction
 

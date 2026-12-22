@@ -4,6 +4,8 @@
 
 **About 2.6 pixels relative to the clouds during the main rotation**, using the aircraft’s projected up direction to level the picture. The direct cloud match gives 2.55 pixels. Three panorama calculations using that same definition of up give 2.59 to 2.65 pixels. The values come from one recording. They share inputs, so their spread is not an uncertainty interval.
 
+**The level is the main uncertainty.** The patch moves about 100 pixels sideways in this interval, so each degree of tilt changes the rise by about 1.75 pixels. An error of 1.5° would cancel it. The [best straight, level path](Straight.md) applies fitted corrections of 1.4° to 1.8° here. That path rises 1.7 pixels with its corrections and falls 0.9 without them.
+
 Each row tracks the center of the dark patch (its centroid). Positive numbers mean upward motion in pixels of the original WMV. To compare methods, first hold the interval and the definition of up fixed.
 
 | WMV frames, starting at 0 | How the clouds were aligned | Leveling rule | Rise in pixels |

@@ -51,7 +51,7 @@ Use the [default horizontal ranges](data/figure6-height.csv). Provisionally pair
 
 Recompute separation at every fifth frame for the [15 distant turns](data/positions.json) by taking the Euclidean distance in meters divided by 1852. [Twelve finish farther away](data/turns.csv), including eight of eleven converged fits. Six recede at every sampled step, including three converged fits. These examples directly address recession, without identifying the specific simulation pictured at [01:55](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=115s).
 
-The [45 comparisons](data/pairs.csv) reuse each distant fit three times. All 45 prescribed reversals touch parameter limits. The [full survey](data/survey.csv) shows that even at 8 NM a turn beats the 8 NM prescribed reversal on both scores in 12 of 15 settings. Both motion and distance change in the far comparison. These reversals use a particular stop and climb parameterization. A controlled test of Figure 6 itself needs matched calibration freedom and a reserved section of the cloud record.
+The [45 comparisons](data/pairs.csv) reuse each distant fit three times. All 45 prescribed reversals touch parameter limits. [Relaxing one of them](../Studies/Reconstruction/README.md#the-scores-cannot-rank-distance) leaves the turn ahead in 40. The [full survey](data/survey.csv) shows that even at 8 NM a turn beats the 8 NM prescribed reversal on both scores in 12 of 15 settings. Both motion and distance change in the far comparison. These reversals use a particular stop and climb parameterization. A controlled test of Figure 6 itself needs matched calibration freedom and a reserved section of the cloud record.
 
 ## Measure the edit itself
 
@@ -116,7 +116,7 @@ Hold the motion family, camera choice and environmental setting fixed. For every
 | 8 NM | 15/15 | 14/15 | 9/10 | 1/2 |
 | 20 NM | 14/15 | 11/15 | 6/9 | 5/8 |
 
-This is substantial evidence for larger distances within these models. Eight of the ten converged 8 NM alternatives reach constraints. The two remaining comparisons share a camera model with six roll corrections. One favors the distant turn on both measures and one splits. These are variations on one clip. The counts give no odds of an encounter at a given distance.
+This ranks level turns at a prescribed airspeed. It is no evidence of distance by itself, because an object at a quarter of the range on the same lines of sight [gets the same two scores](../Studies/Reconstruction/README.md#the-scores-cannot-rank-distance) with an airspeed that varies. Eight of the ten converged 8 NM alternatives reach constraints. The two remaining comparisons share a camera model with six roll corrections. One favors the distant turn on both measures and one splits. These are variations on one clip. The counts give no odds of an encounter at a given distance.
 
 ### Can a receding source grow?
 

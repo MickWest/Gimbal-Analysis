@@ -6,7 +6,7 @@ from importlib.util import find_spec
 from pathlib import Path
 
 import numpy as np
-from extract import DIGEST, ROOT, VIDEO
+from extract import DIGEST, FFMPEG, ROOT, VIDEO
 from PIL import Image, ImageDraw, ImageFont
 
 # Zero-based positions inside the crop. Each row marks a band chosen by eye.
@@ -25,7 +25,7 @@ def decode_examples():
         raise ValueError("Wrong WMV. See PROVENANCE.md.")
     select = "+".join(f"eq(n,{i})" for i in EXAMPLES)
     command = [
-        "ffmpeg",
+        *FFMPEG,
         "-nostdin",
         "-v",
         "error",

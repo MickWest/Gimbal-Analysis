@@ -92,7 +92,7 @@ def edited():
 
 
 def decode():
-    raw = sp.check_output(["ffmpeg", "-v", "error", "-i", wmv, "-map", "0:v:0",
+    raw = sp.check_output(["ffmpeg", "-cpuflags", "0", "-v", "error", "-i", wmv, "-map", "0:v:0",
         "-fps_mode", "passthrough", "-pix_fmt", "gray", "-f", "rawvideo", "-"])
     return np.frombuffer(raw, np.uint8).reshape(1031, 480, 640)
 

@@ -1,6 +1,6 @@
 # The 94 claims in viewing order
 
-This index maps 94 arguments to proposed checks. It does not assign an outcome to every claim. See [findings](Findings.md) for measured results and [the timing test for C38](FrameTiming.md) for one example.
+This index maps 94 arguments to proposed checks. It does not assign an outcome to every claim. [Outcomes](Outcomes.md) discusses 13 of them. The others are proposed checks, some still to be run. See [findings](Findings.md) for measured results and [the timing test for C38](FrameTiming.md) for one example.
 
 Each bold statement paraphrases a claim from [Marik von Rennenkampff’s presentation](https://www.youtube.com/watch?v=hk_cuDp3pY4), its slides, quoted sources or description. Each test identifies a way to check the statement. Some tests require additional records.
 
@@ -222,7 +222,7 @@ Slide times · [03:01](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=181s) · [2
 
 ### C10
 
-**Aviators expressed very high confidence in a distance inside ten miles.**
+**Aviators expressed zero doubt and very high confidence in a distance inside ten miles.**
 
 **Test** · Attribute both statements on screen. Compare under 10 NM, 6–8 NM and later 4–6 estimates by speaker and flight phase.
 
@@ -468,7 +468,7 @@ Slide times · [07:42](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=462s) · [0
 
 ### C29
 
-**The near reconstruction predicts a final climb independently confirmed by the panorama.**
+**The near reconstruction predicts a final climb that the panorama also shows.**
 
 **Test** · Compare the 08:16 key with the 09:25 oval. [Identify the curve](Crosschecks.md#which-line-bends). Hold viewing angle fixed as a control. [See both intervals](Crosschecks.md#how-much-does-the-upturn-add). Check the date and basis of Graves’s climb statement.
 

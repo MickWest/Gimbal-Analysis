@@ -2,7 +2,7 @@
 
 # When was Gimbal recorded?
 
-**January 2015, probably at night off Jacksonville, Florida. The exact day and hour remain unresolved.** The [Department of Defense release](https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/) establishes the month. A Navy spokesman gave **January 21**. The best match to the crew’s wind remark among three evenings tested here is **January 24**. These are different kinds of evidence.
+**January 2015, probably at night off Jacksonville, Florida. The exact day and hour remain unresolved.** The [Department of Defense release](https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/) establishes the month. A Navy spokesman gave **January 21**. The best match to the crew’s wind remark among three evenings tested here is **January 24**. In a [wider check at 7 p.m.](data/gofast/evenings.csv) with another weather model, no earlier January evening exceeds 99 kt at 25,000 ft in the same area. January 24 reaches 117 kt. These are different kinds of evidence.
 
 The distinction matters. A reconstruction can use the wind heard on the video, or it can estimate the wind from a date, time, altitude and position. Selecting the date because it fits the spoken wind and then using that day's weather to confirm the remark counts the same evidence twice.
 

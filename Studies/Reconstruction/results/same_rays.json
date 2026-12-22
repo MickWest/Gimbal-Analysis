@@ -1,0 +1,24 @@
+{
+  "cloud_matches": 8120,
+  "turn_from_32_nm_saved_rms_px": 1.683,
+  "turn_from_32_nm_rms_px": 1.683,
+  "near_object_rms_px": 1.683,
+  "largest_difference_between_predictions_below_px": 1e-06,
+  "near_object": {
+    "range_nm": [
+      8.0,
+      5.25
+    ],
+    "ground_speed_along_track_kt": [
+      184,
+      -35
+    ],
+    "reversal_s": 30.0,
+    "acceleration_along_track_g": {
+      "start": 0.21,
+      "reversal": 0.56,
+      "peak": 0.57
+    },
+    "height_change_ft": 633
+  }
+}

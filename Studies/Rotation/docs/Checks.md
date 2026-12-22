@@ -6,7 +6,7 @@ The [second implementation](../checks/README.md) uses the same recording. The fi
 
 | Check | Result | Limit |
 |---|---|---|
-| [Primary measurement](Method.md#repeat) on macOS and Linux | The grayscale crop hashes and frame tables matched exactly. The largest absolute difference in the summary was below 10⁻¹². | Same algorithm. FFmpeg 7.1.1 on macOS and 9.0.2 on Linux, Python 3.11 and [pinned packages](../requirements.txt). |
+| [Primary measurement](Method.md#repeat) on macOS and Linux | The grayscale crop hashes and frame tables matched exactly. The largest absolute difference in the summary was below 10⁻¹². | Same algorithm. FFmpeg 7.1.1 on macOS and 9.0.2 on Linux, Python 3.11 and [pinned packages](../requirements.txt). The processor of the Linux computer was not recorded. |
 | [Separate implementation](../checks/README.md#repeat-the-checks) | All 9,270 angle values agree to the precision of the table. | Same thresholds and pictures. The transition frame is omitted. |
 | [Edge ellipse and contrast weighting](../checks/README.md) | Both put the midpoint of the third turn at frame 892. Their early estimates are +3.56° and +3.94°. | Short rotations were less stable. Two settings missed a 90% crossing. |
 | [Direct check of the results](../scripts/check.py) | A run in a fresh local environment passed. The checker compares the CSV byte for byte and allows an absolute difference of 10⁻⁹ for decimal values in the summary. | The tolerance measures numerical agreement only. |

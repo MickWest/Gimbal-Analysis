@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 import cv2 as cv
 import csv,subprocess
-frames=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i','local/GIMBAL.wmv','-map','0:v:0',
+frames=np.frombuffer(subprocess.check_output(['ffmpeg','-cpuflags','0','-v','error','-i','local/GIMBAL.wmv','-map','0:v:0',
     '-fps_mode','passthrough','-vf','crop=96:76:272:202','-pix_fmt','gray','-f','rawvideo','-']),np.uint8).reshape(1031,76,96)
 az=np.array([int(r['azimuth_deg']) for r in csv.DictReader(open('data/display.csv'))])
 def skew(i,cut):

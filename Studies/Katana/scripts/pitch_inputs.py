@@ -7,7 +7,7 @@ import numpy as np
 from analyze import ROOT, read_pairs
 from numpy import cos, sin
 from orientation import SCALE, fit, projection
-from sensitivity_checks import compare_json
+from sensitivity_checks import agreement, compare_json
 
 REFERENCE = ROOT / "results"
 BASE = np.deg2rad(3.6)
@@ -174,7 +174,7 @@ def compare(out):
         json.loads((out / "pitch_inputs.json").read_text()),
         "pitch_inputs",
     )
-    print("PASS: pitch_inputs.json agrees within 1e-5 absolute")
+    print("PASS: pitch_inputs.json values agree", agreement())
 
 
 if __name__ == "__main__":

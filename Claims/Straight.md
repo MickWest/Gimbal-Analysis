@@ -14,7 +14,7 @@ Teal shows the measured dark or bright patch relative to the moving clouds. Oran
 |---|---:|
 | Slant range at first and last pictures | 24.33 → 23.83 [NM](README.md#terms-in-the-tests) |
 | Target altitude | 20,363 ft throughout |
-| Target true airspeed | 258.8 kt |
+| Target true airspeed | 258.8 kt, about 190 kt calibrated and Mach 0.42 at this altitude |
 | Air heading relative to the F/A-18’s initial heading | −67.05° |
 | Ground speed and initial course in the same reference | 169.5 kt, −89.12° |
 | Horizontal displacement left, measured and modeled | 4,209.35 and 4,208.83 px |
@@ -25,7 +25,7 @@ Teal shows the measured dark or bright patch relative to the moving clouds. Oran
 
 The target has no fitted turn, acceleration, stop, climb or change of heading. Its track is a constant-speed arc on a sphere at fixed altitude, the local equivalent of straight flight. The air vector and a uniform wind set a single ground velocity. The camera aircraft turns.
 
-**The long image rotation remains a useful check.** From frames 867 to 924 this fit predicts 97.32 pixels left and **1.69 up**. The frame-by-frame measurement gives 100.99 left and **2.65 up**. In the [red-line comparison](RedLine.md) the original five-frame translations were interpolated to these two frames, giving 99.39 left and 2.64 up. Here the intervening cloud positions were measured separately. The full-clip fit gets the sign but undershoots the local rise by about a pixel. The 350 kt example in the [late-rise test](JetTest.md) matched the local rise more closely after its heading was chosen using just that interval. It was a different track.
+**The long image rotation remains a useful check.** From frames 867 to 924 this fit predicts 97.32 pixels left and **1.69 up**. The frame-by-frame measurement gives 100.99 left and **2.65 up**. In the [red-line comparison](RedLine.md) the original five-frame translations were interpolated to these two frames, giving 99.39 left and 2.64 up. Here the intervening cloud positions were measured separately. The full-clip fit gets the sign but undershoots the local rise by about a pixel. The 350 kt example in the [late-rise test](JetTest.md) matched the local rise more closely after its heading was chosen using just that interval. It was a different track. The [three-interval fit](ThreeIntervals.md) uses a third, at 375 kt.
 
 ## How much does calibration matter?
 

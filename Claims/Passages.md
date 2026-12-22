@@ -128,24 +128,24 @@ Each time opens [the presentation](https://www.youtube.com/watch?v=hk_cuDp3pY4) 
 - [C13](Claims.md#c13) · Accepting a jet requires consciously disregarding context.
 - [C09](Claims.md#c09) · Multiple radars tracked Gimbal and a nearby fleet flying in formation.
 - [V04](Claims.md#v04) · Onboard radar and offboard data reportedly identified a nonparticipant before infrared identification.
-- [C10](Claims.md#c10) · Aviators expressed very high confidence in a distance inside ten miles.
+- [C10](Claims.md#c10) · Aviators expressed zero doubt and very high confidence in a distance inside ten miles.
 - [E01](Claims.md#e01) · Graves says the recording crew reported getting within 6–8 NM.
 
 <a id="q71"></a><a id="q72"></a>[**03:08**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=188s) · Cues 71–72
 
 - [C13](Claims.md#c13) · Accepting a jet requires consciously disregarding context.
-- [C10](Claims.md#c10) · Aviators expressed very high confidence in a distance inside ten miles.
+- [C10](Claims.md#c10) · Aviators expressed zero doubt and very high confidence in a distance inside ten miles.
 - [E01](Claims.md#e01) · Graves says the recording crew reported getting within 6–8 NM.
 
 <a id="q73"></a><a id="q74"></a>[**03:14**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=194s) · Cues 73–74
 
-- [C10](Claims.md#c10) · Aviators expressed very high confidence in a distance inside ten miles.
+- [C10](Claims.md#c10) · Aviators expressed zero doubt and very high confidence in a distance inside ten miles.
 - [E01](Claims.md#e01) · Graves says the recording crew reported getting within 6–8 NM.
 
 <a id="q75"></a>[**03:19**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=199s) · Cue 75
 
 - [C13](Claims.md#c13) · Accepting a jet requires consciously disregarding context.
-- [C10](Claims.md#c10) · Aviators expressed very high confidence in a distance inside ten miles.
+- [C10](Claims.md#c10) · Aviators expressed zero doubt and very high confidence in a distance inside ten miles.
 - [E01](Claims.md#e01) · Graves says the recording crew reported getting within 6–8 NM.
 - [C11](Claims.md#c11) · Aircrew and intelligence personnel were perplexed, summoned the admiral and the incursion was reported to naval intelligence.
 
@@ -326,16 +326,16 @@ Each time opens [the presentation](https://www.youtube.com/watch?v=hk_cuDp3pY4) 
 <a id="q175"></a>[**07:46**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=466s) · Cue 175
 
 - [C28](Claims.md#c28) · The match is either extraordinary coincidence or the true path.
-- [C29](Claims.md#c29) · The near reconstruction predicts a final climb independently confirmed by the panorama.
+- [C29](Claims.md#c29) · The near reconstruction predicts a final climb that the panorama also shows.
 
 <a id="q176"></a><a id="q177"></a><a id="q178"></a><a id="q179"></a><a id="q180"></a><a id="q181"></a>[**07:48**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=468s) · Cues 176–181
 
-- [C29](Claims.md#c29) · The near reconstruction predicts a final climb independently confirmed by the panorama.
+- [C29](Claims.md#c29) · The near reconstruction predicts a final climb that the panorama also shows.
 
 <a id="q182"></a>[**08:02**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=482s) · Cue 182
 
 - [C27](Claims.md#c27) · A 3D reconstruction at the reported range exactly matches the radar path.
-- [C29](Claims.md#c29) · The near reconstruction predicts a final climb independently confirmed by the panorama.
+- [C29](Claims.md#c29) · The near reconstruction predicts a final climb that the panorama also shows.
 
 <a id="q183"></a><a id="q184"></a><a id="q185"></a>[**08:04**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=484s) · Cues 183–185
 
@@ -407,27 +407,27 @@ Each time opens [the presentation](https://www.youtube.com/watch?v=hk_cuDp3pY4) 
 <a id="q207"></a>[**09:07**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=547s) · Cue 207
 
 - [C27](Claims.md#c27) · A 3D reconstruction at the reported range exactly matches the radar path.
-- [C29](Claims.md#c29) · The near reconstruction predicts a final climb independently confirmed by the panorama.
+- [C29](Claims.md#c29) · The near reconstruction predicts a final climb that the panorama also shows.
 
 <a id="q208"></a><a id="q209"></a>[**09:10**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=550s) · Cues 208–209
 
-- [C29](Claims.md#c29) · The near reconstruction predicts a final climb independently confirmed by the panorama.
+- [C29](Claims.md#c29) · The near reconstruction predicts a final climb that the panorama also shows.
 
 <a id="q210"></a><a id="q211"></a><a id="q212"></a>[**09:14**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=554s) · Cues 210–212
 
 - [C23](Claims.md#c23) · The rising artificial horizon in the composite suggests that the target climbed.
-- [C29](Claims.md#c29) · The near reconstruction predicts a final climb independently confirmed by the panorama.
+- [C29](Claims.md#c29) · The near reconstruction predicts a final climb that the panorama also shows.
 
 <a id="q213"></a>[**09:23**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=563s) · Cue 213
 
 - [C23](Claims.md#c23) · The rising artificial horizon in the composite suggests that the target climbed.
 - [C28](Claims.md#c28) · The match is either extraordinary coincidence or the true path.
-- [C29](Claims.md#c29) · The near reconstruction predicts a final climb independently confirmed by the panorama.
+- [C29](Claims.md#c29) · The near reconstruction predicts a final climb that the panorama also shows.
 
 <a id="q214"></a>[**09:26**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=566s) · Cue 214
 
 - [C28](Claims.md#c28) · The match is either extraordinary coincidence or the true path.
-- [C29](Claims.md#c29) · The near reconstruction predicts a final climb independently confirmed by the panorama.
+- [C29](Claims.md#c29) · The near reconstruction predicts a final climb that the panorama also shows.
 
 <a id="q215"></a><a id="q216"></a><a id="q217"></a>[**09:29**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=569s) · Cues 215–217
 
@@ -794,20 +794,20 @@ Each time opens [the presentation](https://www.youtube.com/watch?v=hk_cuDp3pY4) 
 <a id="q448"></a>[**19:46**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=1186s) · Cue 448
 
 - [C09](Claims.md#c09) · Multiple radars tracked Gimbal and a nearby fleet flying in formation.
-- [C10](Claims.md#c10) · Aviators expressed very high confidence in a distance inside ten miles.
+- [C10](Claims.md#c10) · Aviators expressed zero doubt and very high confidence in a distance inside ten miles.
 - [C60](Claims.md#c60) · Downward tracking, terminal rise and rotation timing independently confirm the near track.
 
 <a id="q449"></a><a id="q450"></a><a id="q451"></a><a id="q452"></a>[**19:48**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=1188s) · Cues 449–452
 
 - [C09](Claims.md#c09) · Multiple radars tracked Gimbal and a nearby fleet flying in formation.
-- [C10](Claims.md#c10) · Aviators expressed very high confidence in a distance inside ten miles.
+- [C10](Claims.md#c10) · Aviators expressed zero doubt and very high confidence in a distance inside ten miles.
 - [C26](Claims.md#c26) · The main object apparently paused and reversed with no visible radius, suggesting exceptional flight.
 - [C60](Claims.md#c60) · Downward tracking, terminal rise and rotation timing independently confirm the near track.
 
 <a id="q453"></a>[**20:01**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=1201s) · Cue 453
 
 - [C09](Claims.md#c09) · Multiple radars tracked Gimbal and a nearby fleet flying in formation.
-- [C10](Claims.md#c10) · Aviators expressed very high confidence in a distance inside ten miles.
+- [C10](Claims.md#c10) · Aviators expressed zero doubt and very high confidence in a distance inside ten miles.
 - [C26](Claims.md#c26) · The main object apparently paused and reversed with no visible radius, suggesting exceptional flight.
 - [C27](Claims.md#c27) · A 3D reconstruction at the reported range exactly matches the radar path.
 - [C60](Claims.md#c60) · Downward tracking, terminal rise and rotation timing independently confirm the near track.
@@ -856,13 +856,13 @@ Each time opens [the presentation](https://www.youtube.com/watch?v=hk_cuDp3pY4) 
 
 - [C22](Claims.md#c22) · The panorama turns slightly upward near the end.
 - [C23](Claims.md#c23) · The rising artificial horizon in the composite suggests that the target climbed.
-- [C29](Claims.md#c29) · The near reconstruction predicts a final climb independently confirmed by the panorama.
+- [C29](Claims.md#c29) · The near reconstruction predicts a final climb that the panorama also shows.
 - [C60](Claims.md#c60) · Downward tracking, terminal rise and rotation timing independently confirm the near track.
 
 <a id="q476"></a>[**21:08**](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=1268s) · Cue 476
 
 - [C23](Claims.md#c23) · The rising artificial horizon in the composite suggests that the target climbed.
-- [C29](Claims.md#c29) · The near reconstruction predicts a final climb independently confirmed by the panorama.
+- [C29](Claims.md#c29) · The near reconstruction predicts a final climb that the panorama also shows.
 - [C38](Claims.md#c38) · The long third rotation exactly coincides with reversal in the reconstruction and on radar.
 - [C60](Claims.md#c60) · Downward tracking, terminal rise and rotation timing independently confirm the near track.
 - [V18](Claims.md#v18) · The object rotated as it climbed.

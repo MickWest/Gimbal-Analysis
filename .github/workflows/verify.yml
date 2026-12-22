@@ -31,10 +31,14 @@ jobs:
   reproduce:
     needs: verify
     if: github.event_name == 'workflow_dispatch'
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-24.04, ubuntu-24.04-arm]
     defaults:
       run:
         working-directory: Studies/Katana
-    runs-on: ubuntu-24.04
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 20
     env:
       OPENBLAS_NUM_THREADS: "1"
@@ -53,6 +57,17 @@ jobs:
           sudo apt-get install -y --no-install-recommends ffmpeg
       - name: Install Python packages
         run: python -m pip install -r requirements.txt
+      - name: Show the processor and decoder
+        run: |
+          uname -m
+          ffmpeg -version | head -1
+      - name: Measure the image rotation and compare
+        working-directory: Studies/Rotation
+        run: |
+          python scripts/measure.py
+          python scripts/check.py
+          python checks/rotation.py
+          python checks/check.py
       - name: Check five matches with a second implementation
         run: python scripts/spotcheck.py
       - name: Rebuild from the video and compare
@@ -72,6 +87,8 @@ jobs:
         uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: katana-results
-          path: Studies/Katana/out/
+          name: results-${{ matrix.runner }}
+          path: |
+            Studies/Katana/out/
+            Studies/Rotation/out/
           if-no-files-found: warn

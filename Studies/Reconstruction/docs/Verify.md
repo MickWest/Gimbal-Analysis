@@ -98,6 +98,12 @@ See [observation 24](../survey/OBSERVATIONS.md) for the recording and [the surve
 | Fresh Python 3.11 environment on macOS with [these requirements](../requirements.txt) | Default model, sensitivity table and both comparison files reproduced. |
 | Linux amd64 container, Python 3.11, inputs mounted read-only and network disabled during calculations | Default model, all 48 sensitivity cases and both comparison tables reproduced byte for byte. |
 | Survey archive and geometry audits on both platforms | 3,150 files restored, 450 configurations and 18 refinements checked, no audit failures. The saved 32 NM turn reproduced 1.6829085 px local error on macOS and 1.6829084 px on Linux. |
-| Fresh optimization of all 450 fits | Not run. The checks evaluate stored fits. |
+| Fresh optimization of all 450 fits | Run once by an [AI reviewer](../../../verification/FullReview.md) on macOS (ARM) with [the survey packages](../survey/code/requirements.txt). All 450 scores, flags and parameter contacts matched the saved table exactly. |
 
 For a correction, give the file version, table row or frame, and the first place the results disagree. For a timing claim specify the reference frame, event and allowable error. A challenge to the interpretation needs no code.
+
+## Relax the speed limit
+
+The survey keeps the cubic term of the reversal’s speed at zero or above. To repeat the [45 refits](../results/relaxed_reversals.csv) without that rule, work in a copy of the `survey` folder with its own environment. In `code/survey_api.py` set the lower limits of the four reversal parameters to `[.05, 15, -.025, 0]`. Follow the [survey instructions](../survey/REPRODUCE.md) to prepare a protocol in a new output folder, then run `code/fit_survey.py --cell NAME` for each name in the `reversal` column. An AI reviewer and the coordinating agent ran this separately and got identical scores. Neither run changes the published survey.
+
+The survey allows stops from **15 to 34 seconds**. A note saved inside its scene files says 20–32 seconds. The [program](../survey/code/survey_api.py) and the [saved results](../survey/results/survey/Results.csv) use the wider range.

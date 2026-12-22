@@ -82,7 +82,7 @@ A distant jet below the observer can also appear lower as the distance closes, [
 
 - **Check the saved tables.** From the study folder, run `python3 scripts/check.py` with Python 3.11. This checks the geometry of the ten original fits. It skips the video and the later leveling tests.
 - **Remeasure from the WMV.** After [setup on macOS or Linux](docs/VERIFY.md#from-the-video), run `.venv/bin/python scripts/reproduce.py`. It extracts new measurements, refits the paths, redraws the figures and compares the results, including projected up.
-- **On GitHub**, review the [verification workflow](docs/VERIFY.md#from-the-video) and run it in your fork. Hosted execution remains untested.
+- **On GitHub**, review the [verification workflow](docs/VERIFY.md#from-the-video) and run it in your fork. [The same steps passed](../../verification/FullReview.md#the-processor-problem) on x86 and ARM in a private test copy. This repository has not run them on GitHub yet.
 - **Cloud motion and the movie** — [run the additional checks](docs/VERIFY.md#cloud-streaks-and-motion) for each frame’s direction, the three panoramas, pitch conventions, motion blur and spatial tests.
 - **Use your own code** — start with the [source record](PROVENANCE.md) and [recipe](docs/METHOD.md). Try a different tracker or supply evidence for the orientation correction. Please share differences as well as agreements.
 

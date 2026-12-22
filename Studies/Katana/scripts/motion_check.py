@@ -13,7 +13,7 @@ from itertools import zip_longest
 import numpy as np
 from analyze import ROOT, read_pairs
 from registration import CENTER
-from sensitivity_checks import compare_json, same
+from sensitivity_checks import SAME_FLOW, agreement, compare_json, same
 
 REFERENCE = ROOT / "results"
 # Geometric center of the streak crop [282:390, 125:446], then registration center.
@@ -140,7 +140,7 @@ def compare(out):
     name = "motion_check.csv"
     with (REFERENCE / name).open() as a, (out / name).open() as b:
         lines = zip_longest(csv.reader(a), csv.reader(b))
-        for line, (expected, actual) in enumerate(lines, 1):
+        for line, (expected, actual) in enumerate(lines if SAME_FLOW else (), 1):
             if (
                 not expected
                 or not actual
@@ -152,8 +152,9 @@ def compare(out):
         json.loads((REFERENCE / name).read_text()),
         json.loads((out / name).read_text()),
         name,
+        SAME_FLOW,
     )
-    print("PASS: motion_check.csv and motion_check.json agree within 1e-5 absolute")
+    print("PASS: motion_check.csv and motion_check.json agree", agreement(SAME_FLOW))
 
 
 if __name__ == "__main__":

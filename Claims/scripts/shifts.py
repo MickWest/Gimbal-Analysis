@@ -3,7 +3,7 @@ import sys
 import numpy as np,cv2,subprocess as sp,csv,json
 from pathlib import Path
 cv2.setNumThreads(1)
-raw=sp.check_output(['ffmpeg','-v','error','-i','local/GIMBAL.wmv','-map','0:v:0','-fps_mode','passthrough','-pix_fmt','gray','-f','rawvideo','-'])
+raw=sp.check_output(['ffmpeg','-cpuflags','0','-v','error','-i','local/GIMBAL.wmv','-map','0:v:0','-fps_mode','passthrough','-pix_fmt','gray','-f','rawvideo','-'])
 images=np.frombuffer(raw,np.uint8).reshape((1031,480,640))
 variant=len(sys.argv)>1
 if variant:

@@ -10,7 +10,7 @@ with open('data/cylinder5.csv') as f:
     grid=[r for r in csv.DictReader(f) if int(r['theta'])%2==0 and float(r['coma'])==0]
 angle_grid=np.array([float(r['display_axis']) for r in grid])
 assert len(grid)==66 and np.all(np.diff(angle_grid)>0)
-frames=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i','local/GIMBAL.wmv','-map','0:v:0',
+frames=np.frombuffer(subprocess.check_output(['ffmpeg','-cpuflags','0','-v','error','-i','local/GIMBAL.wmv','-map','0:v:0',
     '-fps_mode','passthrough','-vf','crop=96:76:272:202','-pix_fmt','gray','-f','rawvideo','-']),np.uint8).reshape(1031,76,96)
 def axes(f):
     n,labels,stats,c=cv.connectedComponentsWithStats((f<=30).astype('uint8'),connectivity=8)

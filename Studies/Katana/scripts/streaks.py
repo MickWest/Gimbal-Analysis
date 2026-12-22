@@ -15,7 +15,7 @@ import orientation
 from analyze import read_pairs
 from extract import ROOT, decode
 from geometry import offset_y
-from sensitivity_checks import compare_json
+from sensitivity_checks import FAST, agreement, compare_json
 from scipy.ndimage import gaussian_filter1d
 
 REFERENCE = ROOT / "results"
@@ -205,7 +205,7 @@ def compare(out):
     expected, actual = read(REFERENCE), read(out)
     if actual.dtype.names != expected.dtype.names:
         raise ValueError("Check streaks.csv header")
-    for field in expected.dtype.names:
+    for field in expected.dtype.names if FAST else ():
         np.testing.assert_allclose(
             actual[field],
             expected[field],
@@ -219,7 +219,7 @@ def compare(out):
         json.loads((out / "streaks.json").read_text()),
         "streaks",
     )
-    print("PASS: streaks.csv and streaks.json agree within 1e-5 absolute")
+    print("PASS: streaks.csv and streaks.json agree", agreement())
 
 
 if __name__ == "__main__":

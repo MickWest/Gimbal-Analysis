@@ -13,7 +13,7 @@ import cv2
 import numpy as np
 from extract import ROOT, decode
 from orientation import angles, texture
-from sensitivity_checks import compare_json
+from sensitivity_checks import SAME_FLOW, agreement, compare_json
 from streaks import sin_cos_slope
 from track_check import ORIGIN, prepare, shift
 
@@ -316,7 +316,7 @@ def run(frames, source, out):
 
 
 def compare(out):
-    for name in ("local_motion.csv", "local_tracks.csv"):
+    for name in ("local_motion.csv", "local_tracks.csv") if SAME_FLOW else ():
         expected, actual = (
             np.genfromtxt(folder / name, names=True, delimiter=",")
             for folder in (REFERENCE, out)
@@ -336,8 +336,11 @@ def compare(out):
         json.loads((REFERENCE / "local_motion.json").read_text()),
         json.loads((out / "local_motion.json").read_text()),
         "local_motion",
+        SAME_FLOW,
     )
-    print("PASS: local tracks, per-frame directions and window summaries")
+    if SAME_FLOW:
+        print("PASS: local tracks and per-frame directions")
+    print("PASS: window summaries agree", agreement(SAME_FLOW))
 
 
 if __name__ == "__main__":

@@ -5,6 +5,7 @@ import subprocess
 from pathlib import Path
 
 import numpy as np
+from extract import FFMPEG
 from scipy.ndimage import gaussian_filter
 from scipy.signal import fftconvolve
 
@@ -16,7 +17,7 @@ def images():
     wanted = {n for pair in PAIRS for n in pair}
     result = {}
     cmd = [
-        "ffmpeg",
+        *FFMPEG,
         "-v",
         "error",
         "-nostdin",

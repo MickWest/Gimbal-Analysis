@@ -72,6 +72,17 @@ class GoFast(unittest.TestCase):
         self.assertEqual(round(point[15],1),3.6)
         self.assertEqual(plot.draw(*plot.inputs()),plot.OUTPUT.read_text())
 
+    def test_january_evenings(self):
+        rows=list(model.evenings())
+        self.assertEqual([list(map(str,r)) for r in rows],g.read_rows('evenings.csv'))
+        self.assertEqual([int(r[0][8:10]) for r in rows],list(range(1,31)))
+        best=sorted(rows,key=lambda r:r[10])
+        self.assertEqual([(r[0][5:10],round(r[10],1)) for r in best[:3]],[('01-07',6.3),('01-24',9.3),('01-25',12.5)])
+        # Between the ship's reported departure on January 8 and the file stamp, the next best is January 18.
+        window=sorted((r for r in rows if '2015-01-08'<=r[0][:10]<='2015-01-24'),key=lambda r:r[10])
+        self.assertEqual([(r[0][5:10],round(r[10],1)) for r in window[:2]],[('01-24',9.3),('01-18',16.6)])
+        self.assertEqual(round(max(r[11] for r in rows if r[0]<'2015-01-24')),99)
+
     def test_horizontal_resolution(self):
         rows=list(model.mesh())
         self.assertEqual([list(map(str,r)) for r in rows],g.read_rows('mesh.csv'))

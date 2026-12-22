@@ -1,0 +1,152 @@
+{
+  "gfs_20150102_00z_f00.ascii": {
+    "bytes": 40623,
+    "sha256": "0ef97f849e8f762b12023274b4397d9d1d8ab87b36d4d2717c2dde7b618107fa",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150102/gfsanl_4_20150102_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:27:12+00:00"
+  },
+  "gfs_20150103_00z_f00.ascii": {
+    "bytes": 39454,
+    "sha256": "524b75453e71ebf58e5a11bfa7de0ff69a3fc1e03ad8fca0fb69d9e36c8b1995",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150103/gfsanl_4_20150103_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:27:33+00:00"
+  },
+  "gfs_20150104_00z_f00.ascii": {
+    "bytes": 39838,
+    "sha256": "440e22a73991703c32f87194c61739784c83b41ff773bae4621907879f1e68a0",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150104/gfsanl_4_20150104_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:27:52+00:00"
+  },
+  "gfs_20150105_00z_f00.ascii": {
+    "bytes": 40082,
+    "sha256": "946e6b6c612e5e85b04c3becdf2e3fb79e174859160686a71b408a1304fba86c",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150105/gfsanl_4_20150105_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:28:10+00:00"
+  },
+  "gfs_20150106_00z_f00.ascii": {
+    "bytes": 39914,
+    "sha256": "45e27d085eea3c021c2571e81b72aafc347e9142b0abf1944cb758db4fc0368c",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150106/gfsanl_4_20150106_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:28:30+00:00"
+  },
+  "gfs_20150107_00z_f00.ascii": {
+    "bytes": 40526,
+    "sha256": "227644a386417aca7e5785c271052d2f0839484f2c644889d4d0a8cf22164802",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150107/gfsanl_4_20150107_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:28:54+00:00"
+  },
+  "gfs_20150108_00z_f00.ascii": {
+    "bytes": 40284,
+    "sha256": "f65ca38c6147d766edeb675689ee280676d22b0425f85ab2b2fee4074b684c89",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150108/gfsanl_4_20150108_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:25:53+00:00"
+  },
+  "gfs_20150109_00z_f00.ascii": {
+    "bytes": 40343,
+    "sha256": "94909a75f84e1d67168a4a7deb2ca7d322b8a881b2860178a6af23425db884e8",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150109/gfsanl_4_20150109_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:29:14+00:00"
+  },
+  "gfs_20150110_00z_f00.ascii": {
+    "bytes": 40111,
+    "sha256": "abf99362ecbc08be6074dedad4f9f086aa4cc826f02459f49a3501fc44b2f13a",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150110/gfsanl_4_20150110_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:30:00+00:00"
+  },
+  "gfs_20150111_00z_f00.ascii": {
+    "bytes": 40358,
+    "sha256": "135b7a73f0a5ed1381fe2f669df831d37a65d94b8e1cef5b4d1db5d48dbe8739",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150111/gfsanl_4_20150111_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:30:19+00:00"
+  },
+  "gfs_20150112_00z_f00.ascii": {
+    "bytes": 40328,
+    "sha256": "ea95d507f614930d1434e9083500acc20993cb9e34d0525f8f54cabdb4cb8e48",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150112/gfsanl_4_20150112_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:30:39+00:00"
+  },
+  "gfs_20150113_00z_f00.ascii": {
+    "bytes": 37576,
+    "sha256": "8158b224375b43f47b512645d3e0e3b1be897888804b58a0a6af93bafbd4bebf",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150113/gfsanl_4_20150113_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:30:54+00:00"
+  },
+  "gfs_20150114_00z_f00.ascii": {
+    "bytes": 39150,
+    "sha256": "379a86d4ba9473e11f347483b421a1be024560511ab0beb590b96eb7b599e3ff",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150114/gfsanl_4_20150114_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:31:15+00:00"
+  },
+  "gfs_20150115_00z_f00.ascii": {
+    "bytes": 41687,
+    "sha256": "e5025759dd43946a4ce14ffb9e3783934cd1a290723a1a7500bdb069b1bffa0a",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150115/gfsanl_4_20150115_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:31:32+00:00"
+  },
+  "gfs_20150116_00z_f00.ascii": {
+    "bytes": 40354,
+    "sha256": "7eaba968a403002816eb5f92817872365e12edd1308fe0a7f383049b829fe53a",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150116/gfsanl_4_20150116_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:26:12+00:00"
+  },
+  "gfs_20150117_00z_f00.ascii": {
+    "bytes": 42192,
+    "sha256": "5c37ddb0120ed1d2a2dd0fc158d691797f3945a7a9ba9c924170388ca2162d80",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150117/gfsanl_4_20150117_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:31:52+00:00"
+  },
+  "gfs_20150118_00z_f00.ascii": {
+    "bytes": 41049,
+    "sha256": "9823c61e19cc872ba916f41db4b000884ccd98aedb73da3cca65acd81a8e72d2",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150118/gfsanl_4_20150118_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:32:10+00:00"
+  },
+  "gfs_20150119_00z_f00.ascii": {
+    "bytes": 42398,
+    "sha256": "4a19f3daeb82b06c4d0c605cf7e56dac39b017056fe9e02bcb492236f8d2afec",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150119/gfsanl_4_20150119_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:32:30+00:00"
+  },
+  "gfs_20150123_00z_f00.ascii": {
+    "bytes": 42326,
+    "sha256": "92d39046bd9786c1c9666edbc8e18ac2552913198a1ecdc26df81597e5b44291",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150123/gfsanl_4_20150123_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:33:09+00:00"
+  },
+  "gfs_20150126_00z_f00.ascii": {
+    "bytes": 41218,
+    "sha256": "b59a3074fbd51ab9ea64e7cbe2958e903b177f04ca7d7d8406fd00b27607b8f8",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150126/gfsanl_4_20150126_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:26:35+00:00"
+  },
+  "gfs_20150127_00z_f00.ascii": {
+    "bytes": 42720,
+    "sha256": "82860d0dc2cc4d3a9ba1641c5c6a4e488a8a577ece206bdecbda2d110ff09972",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150127/gfsanl_4_20150127_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:33:49+00:00"
+  },
+  "gfs_20150128_00z_f00.ascii": {
+    "bytes": 42961,
+    "sha256": "95e436a429ec31def7ec05bcb900b3c6db99ab23e806454d12454e1439134bdc",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150128/gfsanl_4_20150128_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:34:28+00:00"
+  },
+  "gfs_20150129_00z_f00.ascii": {
+    "bytes": 43089,
+    "sha256": "8bf0c95cbf05a7ba3f54c89a876c7cd2bd9f7eddb602a7274673f418e41c9cf4",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150129/gfsanl_4_20150129_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:34:58+00:00"
+  },
+  "gfs_20150130_00z_f00.ascii": {
+    "bytes": 39996,
+    "sha256": "cefe2ab086f45f39d6dc680daa3dcba78cb78982c6371e32a96a9504c60c06ea",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150130/gfsanl_4_20150130_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:35:20+00:00"
+  },
+  "gfs_20150131_00z_f00.ascii": {
+    "bytes": 41866,
+    "sha256": "1656d7a632c78dbe4f00b74c1fb203c65d9b9d554d459d5775aca687cb15a7c9",
+    "url": "https://www.ncei.noaa.gov/thredds/dodsC/model-gfs-g4-anl-files-old/201501/20150131/gfsanl_4_20150131_0000_000.grb2.ascii?u-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],v-component_of_wind_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],Geopotential_height_isobaric[0:1:0][8:1:25][116:1:124][560:1:568],time,lat[116:1:124],lon[560:1:568],isobaric2[8:1:25]",
+    "utc": "2026-12-22T20:35:39+00:00"
+  }
+}

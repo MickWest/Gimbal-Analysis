@@ -28,7 +28,8 @@ WIDE = [(1, 90), (281, 370), (381, 470), (511, 600),
 def decode(video):
     if hashlib.sha256(video.read_bytes()).hexdigest() != SHA:
         raise ValueError("Expected the GIMBAL.wmv recording identified in docs/Method.md.")
-    args = ["ffmpeg", "-v", "error", "-nostdin", "-i", str(video), "-an", "-vf",
+    # The plain code decodes the same pictures on ARM and x86.
+    args = ["ffmpeg", "-cpuflags", "0", "-v", "error", "-nostdin", "-i", str(video), "-an", "-vf",
             "extractplanes=y,crop=96:76:272:202", "-fps_mode", "passthrough",
             "-pix_fmt", "gray", "-f", "rawvideo", "-"]
     raw = subprocess.check_output(args)

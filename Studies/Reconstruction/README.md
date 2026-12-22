@@ -55,7 +55,7 @@ The [paper’s data statement](https://arxiv.org/pdf/2306.08773v2#page=30) point
 
 A [separate survey](survey/report.md) tests straight level flight, a level turn and a reversal with an optional climb. Its reversal follows different rules from the path in Figure 7. Ten starting ranges, three kinds of motion, three camera models and five sets of environmental assumptions give 450 configurations. The survey then refines 18 fits using both local cloud motion and the full panorama.
 
-Within each of the 15 combinations of camera and environment, the turn starting at 32 nautical miles (NM) fits both local cloud motion and the panorama better than the reversals starting at 4, 6 or 8 NM. The result holds in **all 45 comparisons**, including the **32** in which the solver reported success for both fits.
+Within each of the 15 combinations of camera and environment, the turn starting at 32 nautical miles (NM) fits both local cloud motion and the panorama better than the survey’s reversals starting at 4, 6 or 8 NM. Within the survey’s limits the result holds in **all 45 comparisons**, including the **32** in which the solver reported success for both fits.
 
 | Starting distance and path | Median local error, pixels | Median panorama path error, pixels |
 |---|---:|---:|
@@ -70,7 +70,19 @@ Each error column gives the median of 15 root-mean-square errors per path, one p
 
 **The type of motion matters as well as distance.** At 8 NM the turn fits both measures better than the reversal in 12 of 15 settings. The median panorama error at 20 NM is slightly smaller than at 32 NM.
 
-Each 32 NM turn appears in three comparisons. Both errors use the same clouds. [All 45 reversal fits](results/comparison.json) reach a parameter limit, including 11 at the limit for stop time. None of the 15 turns at 32 NM reach a parameter limit, but four run out of solver evaluations. These restrictions could affect the ranking. The scores give no odds for a distance and leave other nearby paths open.
+Each 32 NM turn appears in three comparisons. Both errors use the same clouds. [All 45 reversal fits](results/comparison.json) reach a parameter limit, including 11 at the limit for stop time. None of the 15 turns at 32 NM reach a parameter limit, but four run out of solver evaluations. The reversal has two more free parameters than the turn and still fits worse at 32 NM on both measures in 13 of 15 settings.
+
+### The scores cannot rank distance
+
+The predicted cloud motion depends only on the directions to the object. Its distance along each line of sight drops out. Take the [refined 32 NM turn](survey/results/joint/Results.csv), which has a local error of 1.683 pixels. Put another object on the same lines of sight, starting at 8 NM and ending at 5.25. It follows a straight track over the ground at 184 knots, reverses once at 30 seconds and leaves at 35 knots, with a peak of 0.57 g along the track and a climb of about 630 ft. Its local error is also **1.683 pixels**. The [saved run](results/same_rays.json) gives both. That scene has no wind. We picked the track for its low acceleration, with the reversal limited to 20–32 seconds. It shows what the scores can tell apart. It is no proposal for what happened.
+
+The survey’s reversals fit worse because of their speed rule. They move at −a(t−s) − b(t−s)³ along a straight ground track, where s is the time of the stop and b cannot be negative. The deceleration is therefore weakest at the stop. The example above brakes hardest near its stop. In 36 of the 45 reversal fits, and all six refined ones, b ends at its limit of zero.
+
+**Relaxing that one limit changes the count from 45 to 40.** We refitted all 45 reversals with b allowed down to −0.025 m/s⁴ and changed nothing else. At 8 NM the median local error falls from 3.63 to 3.43 pixels and the median panorama error from 180 to 93. The 32 NM turn still fits better on both measures in 15 of 15 settings at 4 NM, 14 at 6 NM and 11 at 8 NM. In the five exceptions the reversal follows local cloud motion more closely and the turn still follows the panorama better. All five use bank plus pitch for the camera. [Refitted pairs](results/relaxed_reversals.csv) · [How to repeat](docs/Verify.md#relax-the-speed-limit)
+
+What separates near from far is the motion we are willing to accept. Turns held to a prescribed airspeed and height fit better at 32 NM than at 8 NM. After refinement, turns starting at 12, 20 and 32 NM have local errors of 1.79, 1.70 and 1.68 pixels and panorama errors of 4.0, 3.0 and 4.5. The scores give no odds for a distance.
+
+From this study’s folder, with [NumPy installed](requirements.txt), run `python3 scripts/same_rays.py` then `cmp out/same_rays.json results/same_rays.json`.
 
 [Matched pairs](results/pairs.csv) · [All fits](survey/results/survey/Results.csv) · [Methods](survey/METHODS.md) · [What each observation constrains](survey/OBSERVATIONS.md)
 

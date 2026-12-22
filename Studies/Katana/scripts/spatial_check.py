@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 
 import numpy as np
-from sensitivity_checks import compare_json
+from sensitivity_checks import SAME_FLOW, compare_json
 from scipy.spatial import ConvexHull
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -163,7 +163,7 @@ def run(source, out):
     data = audit(source)
     name = "spatial_check.json"
     (out / name).write_text(json.dumps(data, indent=2, allow_nan=False) + "\n")
-    compare_json(json.loads((REFERENCE / name).read_text()), data, "spatial_check")
+    compare_json(json.loads((REFERENCE / name).read_text()), data, "spatial_check", SAME_FLOW)
     print("PASS: SVD turns, directions, held-out errors and spatial checks")
 
 

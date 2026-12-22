@@ -144,6 +144,15 @@ def summarize(rows):
     return output
 
 
+def saved(folder):
+    """Paths of the saved NOAA files, after a check of each hash."""
+    root=DATA/folder
+    for file,meta in sorted(json.loads((root/'manifest.json').read_text()).items()):
+        if hashlib.sha256((root/file).read_bytes()).hexdigest()!=meta['sha256']:
+            raise ValueError(f'{file} has changed')
+        yield root/file
+
+
 def calculations():
     def targets(name,heights):
         rows=read_rows(name)
@@ -152,15 +161,20 @@ def calculations():
         return [uv(float(s),float(d)) for _,_,_,_,s,d in rows]
     extra=dict(zip(EXTRA,targets('figure12.csv',EXTRA)))
     anchors=dict(zip(PRESSURES,targets('pressure_points.csv',STANDARD)))
-    root=DATA/'gfs'
-    sources=json.loads((root/'manifest.json').read_text())
-    rows=[]
-    for file,meta in sorted(sources.items()):
-        path=root/file
-        if hashlib.sha256(path.read_bytes()).hexdigest()!=meta['sha256']:
-            raise ValueError(f'{file} has changed')
-        rows.extend(evaluate(path,extra,anchors))
-    return rows
+    return [row for path in saved('gfs') for row in evaluate(path,extra,anchors)]
+
+
+EVENING_COLUMNS='est utc latitude longitude kt13 deg13 kt25 deg25 err13 err25 pair_rms max_kt25 both_within_10kt'
+
+
+def evenings():
+    """Best grid point for the wind pair at 7 p.m. EST on every evening from January 1 to 30."""
+    paths=[p for folder in ('gfs','evenings') for p in saved(folder) if p.name.endswith('_00z_f00.ascii')]
+    for path in sorted(paths,key=lambda p:p.name):
+        # The chart and pressure-level comparisons are not needed here.
+        rows=list(evaluate(path,{13000:uv(*AARO[0])},{700:uv(*AARO[0])}))
+        [r]=summarize(rows)
+        yield (r[1],r[0],*r[3:12],r[19],r[20])
 
 
 MESH_COLUMNS = ('utc nodes min_pair_rms latitude longitude err13 err25 both_within_10kt '
@@ -200,6 +214,7 @@ def main():
             compare(name,FIGURE_COLUMNS,digitize(args.report,heights),args.out)
     rows=calculations()
     compare('mesh.csv',MESH_COLUMNS,mesh(),args.out)
+    compare('evenings.csv',EVENING_COLUMNS,evenings(),args.out)
     cols='utc est lead_h latitude longitude kt13 deg13 kt25 deg25 err13 err25 pair_rms'
     table=summarize(rows)
     compare('hours.csv',cols+' chart_rms_here min_isa_rms min_3692m_rms min_chart_rms chart_lat chart_lon pair_at_chart_rms max_kt25 both_within_10kt min_sparse_rms min_anchor_rms anchor_lat anchor_lon pair_at_anchor_rms chart_at_anchor_rms',table,args.out)

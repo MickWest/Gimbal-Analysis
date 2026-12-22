@@ -25,7 +25,8 @@ EVENTS = [("first", "before_first", "after_first"), ("second", "before_second", 
 def decode(path):
     if hashlib.sha256(path.read_bytes()).hexdigest() != SHA:
         raise ValueError("Unexpected WMV. Compare the SHA-256 in docs/Method.md.")
-    cmd = ["ffmpeg", "-nostdin", "-v", "error", "-i", str(path), "-map", "0:v:0",
+    # FFmpeg's fast code rounds differently on ARM and x86. The plain code is the same on both.
+    cmd = ["ffmpeg", "-cpuflags", "0", "-nostdin", "-v", "error", "-i", str(path), "-map", "0:v:0",
            "-fps_mode", "passthrough", "-vf", "crop=96:76:272:202",
            "-pix_fmt", "gray", "-f", "rawvideo", "pipe:1"]
     raw = subprocess.check_output(cmd)

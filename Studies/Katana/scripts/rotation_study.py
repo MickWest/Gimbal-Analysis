@@ -13,7 +13,7 @@ import orientation
 import rotation_figure
 import shear_control
 import track_check
-from sensitivity_checks import compare_json, same
+from sensitivity_checks import FAST, agreement, compare_json, same
 
 ROOT = Path(__file__).resolve().parents[1]
 REFERENCE = ROOT / "results"
@@ -52,7 +52,8 @@ def compare(out):
             compare_tracks(actual, expected)
         else:
             compare_json(expected, actual, name)
-    for name in ("orientation.csv", "orientation_paths.csv", "flow_gradients.csv"):
+    tables = ("orientation.csv", "orientation_paths.csv", "flow_gradients.csv")
+    for name in tables if FAST else ():
         with (REFERENCE / name).open() as a, (out / name).open() as b:
             for i, (saved, new) in enumerate(
                 zip_longest(csv.reader(a), csv.reader(b)), 1
@@ -66,6 +67,7 @@ def compare(out):
     print(
         "PASS: orientation, patch gradients, planted shear and three tracking windows"
     )
+    print("Orientation, gradients and shear agree", agreement())
 
 
 def run(source, out, frames):

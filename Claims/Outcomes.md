@@ -13,7 +13,11 @@ The [combined argument](Claims.md#c60) draws on the same recording for all three
 | 1, matching first pictures | 868–925 | 50% | 97% |
 | 3, applying the [Figure 9 alignment](../Studies/Reconstruction/docs/Verify.md#the-image-clock) | 870–926 | 46% | 98% |
 
-The table uses the [main axis measurement](Methods.md#axis). The lowest average horizontal airspeed in [Figure 7](FrameTiming.md) covers frames 881–981. That window overlaps the turn. Centering it moves the marker from 891 to 931 without changing the speed. Neither velocity reversal falls inside the turn under [nine ways of measuring the patch](data/axis.csv) on either clock. [Other model settings](../Studies/Reconstruction/timing/docs/Sensitivity.md) change the timing.
+The table uses the [main axis measurement](Methods.md#axis). The lowest average horizontal airspeed in [Figure 7](FrameTiming.md) covers frames 881–981. That window overlaps the turn. Centering it moves the marker from 891 to 931 without changing the speed. Neither velocity reversal falls inside the turn under [nine ways of measuring the patch](data/axis.csv) on either clock.
+
+**The [paper, pages 11 and 12](https://arxiv.org/pdf/2306.08773v2#page=11), makes a different claim from the presentation.** It puts the stop over the ground near the first rotation step, around frame 720, and the reversal through the air near 900, during the long turn. In the default run the motion against the wind ends at 961, about two seconds later than that. The object does move slowly through the air during the long turn. Its [lowest speed there](../Studies/Reconstruction/timing/docs/Model.md) is 32.06 knots, 1.19 knots above the minimum for the whole path.
+
+**Those results are for the default settings.** The paper compares paths that close by 10% to 20%. Of the [32 tested settings](../Studies/Reconstruction/timing/docs/Sensitivity.md) in that band, 15 put the reversal through the air inside the long turn. None puts the ground reversal there. Choosing a setting after seeing the rotation could produce the match, so the count supports neither side.
 
 **The [radar path](Claims.md#c27) and the radar timing in C38 remain undetermined.** The [reported reversal](../Studies/Reconstruction/docs/Graves.md) lacks a synchronized sequence of radar positions for comparison.
 
@@ -28,18 +32,32 @@ The table uses the [main axis measurement](Methods.md#axis). The lowest average 
 
 The physical pan remains undetermined. Neither rule has an independent calibration, and the moving observer sees clouds at finite distances.
 
-**The cloud measurements do not establish proximity as [C19](Claims.md#c19) claims.** A turn starting at 32 NM fits local motion and the panorama better than the prescribed 4, 6 and 8 NM reversals in [45 of 45 comparisons](data/pairs.csv). The solver reported success for both fits in 32 pairs. [Every reversal fit reached a parameter limit](../Studies/Reconstruction/README.md), so the ranking leaves other nearby paths open.
+**A real drop of 0.36° would remove the net climb from the nearby model.** The [published path](https://arxiv.org/pdf/2306.08773v2#page=8) assumes that the camera moves *up* by 0.05° and gains about 263 ft. With the same ranges and the bank plus pitch angles, the [net change is −40 ft](Crosschecks.md#how-much-does-the-upturn-add). The reversal over the ground and the rise during the long turn remain. Peings [made the same point](https://www.metabunk.org/posts/358630/) in December 2025.
 
-**[C29](Claims.md#c29) also predicts independent confirmation of a climb.** In [Figure 9](../Studies/Reconstruction/cloud-test/Gimbal-Figure9.md), the 8 NM path climbs and the 30 NM path stays level. Both give the same viewing directions. Against a fixed background, their predicted displacements agree within a millionth of a pixel at [all 25 samples](data/figure9.csv). The observed rise cannot distinguish them.
+**The clouds do not establish proximity as [C19](Claims.md#c19) claims. They do not establish distance either.** The predicted cloud motion depends on the directions to the object. Its distance along each line of sight drops out. An object starting at 8 NM on the lines of sight of a 32 NM turn [gets the same score](../Studies/Reconstruction/README.md#the-scores-cannot-rank-distance), even if it stops and reverses over the ground.
+
+What the survey compares is rules for how the object moves. A turn starting at 32 NM fits local motion and the panorama better than the survey’s own 4, 6 and 8 NM reversals in [45 of 45 comparisons](data/pairs.csv). The solver reported success for both fits in 32 pairs. Those comparisons change the kind of motion and the distance together. [Every reversal fit reached a parameter limit](../Studies/Reconstruction/README.md), and none is the path published in Figure 6. With level turns at a prescribed airspeed at both distances, 32 NM fits better than 8 NM on both measures in 14 of 15 settings. After a [joint refinement](../Studies/Reconstruction/survey/report.md#fitting-local-motion-and-the-katana-together), turns starting at 12, 20 and 32 NM fit about equally well.
+
+**[C29](Claims.md#c29) says the panorama shows the predicted climb.** In [Figure 9](../Studies/Reconstruction/cloud-test/Gimbal-Figure9.md), the 8 NM path climbs and the 30 NM path stays level. Both give the same viewing directions. Against a fixed background, their predicted displacements agree within a millionth of a pixel at [all 25 samples](data/figure9.csv). The observed rise cannot distinguish them. The 30 NM path has a cost of its own. The [paper, page 16](https://arxiv.org/pdf/2306.08773v2#page=16), finds that it must speed up from 300 to 450 knots to stay level on those directions.
 
 ## Rotating glare
 
-**The patch did not stay at a fixed angle to the frame.** The measured axis drifts 3.46° clockwise in the first 20 seconds ([C40](Claims.md#c40)). All nine [pixel selections](../Studies/Rotation/README.md) give clockwise changes, from 2.32° to 4.98°. The [edited border comparison](Crosschecks.md#measure-the-edit-itself) also supports [C42](Claims.md#c42) and the narrow interpretation of [C43](Claims.md#c43). The angle between patch and border changes.
+**The patch did not stay at a fixed angle to the frame.** [Mick West had said](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=755s) that it was fixed for the first 20 seconds ([C40](Claims.md#c40)). The measured axis drifts 3.46° clockwise in that time. All nine [pixel selections](../Studies/Rotation/README.md) give clockwise changes, from 2.32° to 4.98°. The [edited border comparison](Crosschecks.md#measure-the-edit-itself) also supports [C42](Claims.md#c42) and the narrow interpretation of [C43](Claims.md#c43). The angle between patch and border changes.
 
 **The outline also changed shape as it turned.** Rotation alone preserves proportions. Comparing [black-hot frames 385–715 and 890–980](data/shape.csv), counted from zero, the median long-to-short axis ratio falls from 2.22 to 1.83. Both intervals have a median area of 214 pixels.
 
 **The tests cannot tell whether glare, physical rotation or both caused the turn** ([C04](Claims.md#c04), [C49](Claims.md#c49), [C50](Claims.md#c50)). Glare formed before the optics rotate the image could turn relative to the displayed border. [Point-source simulations](Shape.md) reproduce some asymmetry but miss other changes. Testing the mechanism requires independent pod angles and measurements of a known source through the same optics.
 
+**The clouds and the patch turn by different amounts.** The presentation’s [cloud comparison](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=887s) is visible in the pixels. In the first 20 seconds the [cloud bands](data/streaks.csv) turn about 19° clockwise, about 15° more than the patch. One rotation applied equally to both cannot do that. Glare could still turn differently if the pod rolled relative to the clouds, and no pod angle is available to check.
+
 **Whether timing alone weighs against glare ([C39](Claims.md#c39)) remains untested.** First predict the turn times under each explanation without fitting them to the [four observed turns](../Studies/Rotation/README.md).
+
+## What a distant aircraft with rotating glare still has to explain
+
+- **The cloud path.** The best straight, level flight with the projected level misses the vertical path by [15.9 pixels](Straight.md) RMS. Six fitted roll corrections of up to 2.6° reduce that to 0.6. They have no independent calibration.
+- **The size.** A 10 m span covers about 13 pixels at 30 NM. The black patch is [about 24 pixels long](Crosschecks.md#does-size-track-the-predicted-distance), so the glare would have to extend well beyond such an aircraft. No measurement here shows that this camera does that.
+- **The growth.** The [32 NM turn with the best cloud fit](Range.md#does-the-best-cloud-example-predict-growth) predicts almost no change in area. The white-hot patch grows 8.9%.
+- **The turn itself.** The [controller model](Crosschecks.md#could-seven-fields-be-a-reasonable-scale) fitted to this clip turns at 19.5° per second where the video shows 24.4°. It misses two of three windows in GoFast.
+- **One aircraft for the whole clip.** The [straight-flight fit](Straight.md) flies at 259 knots, the [late-rise test](JetTest.md) at 350 and the [three-interval fit](ThreeIntervals.md) at 375. These are three different model aircraft.
 
 Run `python3 -m unittest discover -s tests -p test_outcomes.py` from the repository root to check the comparisons against the saved tables.

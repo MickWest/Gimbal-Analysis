@@ -3,7 +3,7 @@ import csv,subprocess
 from pathlib import Path
 import numpy as np
 import cv2 as cv
-raw=subprocess.check_output(['ffmpeg','-v','error','-i','local/GIMBAL.wmv','-map','0:v:0',
+raw=subprocess.check_output(['ffmpeg','-cpuflags','0','-v','error','-i','local/GIMBAL.wmv','-map','0:v:0',
     '-fps_mode','passthrough','-vf','crop=96:76:272:202','-pix_fmt','gray','-f','rawvideo','-'])
 frames=np.frombuffer(raw,np.uint8).reshape(1031,76,96)
 az=[abs(float(r['azimuth_deg'])) for r in csv.DictReader(open('data/display.csv'))]
