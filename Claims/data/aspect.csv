@@ -1,0 +1,7 @@
+cell,start_nm,end_nm,start_deg,end_deg,growth_percent,local_px,path_px,converged,at_bound
+nominal_r8_turn_smooth6,8.0,8.858959,22.259335,7.021841,-12.546248,2.179578,42.659726,True,False
+nominal_r20_turn_smooth6,20.0,20.930424,2.145824,9.000153,-9.753922,1.850745,33.609799,True,False
+nominal_r32_turn_smooth6,32.0,32.801333,20.978685,11.20016,-0.011014,1.831268,33.805082,True,False
+nominal_r32_turn_bankpitch,32.0,32.737216,28.867772,9.851726,7.495746,6.399125,63.653644,True,False
+matchedlhs00_r8_turn_smooth6,8.0,9.634144,11.194127,17.371438,-32.91564,2.17583,54.640596,True,False
+matchedlhs00_r32_turn_smooth6,32.0,33.36664,26.535319,18.747322,-2.648595,1.845609,58.845763,True,False

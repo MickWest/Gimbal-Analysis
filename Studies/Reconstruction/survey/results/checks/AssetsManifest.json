@@ -1,0 +1,50 @@
+{
+  "results_sha256": "596f40d43d2a76366495ded425baa9c8db5192d7c135ccf07578ac1f8159b2e8",
+  "completed_rows": 450,
+  "expected_rows": 450,
+  "provisional": false,
+  "nominal_rows": 90,
+  "no_motion_baseline_train_historical_px": [
+    47.38847008441107,
+    40.010809422183435
+  ],
+  "representatives": [
+    {
+      "cell": "nominal_r20_constant_smooth6",
+      "family": "constant",
+      "scene_sha256": "ad426d390f763fd42d75d06238f5ba8a99d1398ee02fb4fba1c737b094d202b3",
+      "selection": "Lowest admissible nominal fitted-motion RMS within family; all completed nominal configurations considered.",
+      "train_local_rms_px": 1.9162035713005887,
+      "geometry_path_rms_px": 29.919162115958667
+    },
+    {
+      "cell": "nominal_r32_turn_smooth6",
+      "family": "turn",
+      "scene_sha256": "4d92affee6950426b14bdfa9da1cf2f60d9e01ad2a7a90445ef12fc2827b1366",
+      "selection": "Lowest admissible nominal fitted-motion RMS within family; all completed nominal configurations considered.",
+      "train_local_rms_px": 1.6523060732879473,
+      "geometry_path_rms_px": 33.8050816374764
+    },
+    {
+      "cell": "nominal_r12_stop_climb_smooth6",
+      "family": "stop_climb",
+      "scene_sha256": "4bff5fe9af890b39d743de0ce77be6812441d330025b26d0d2449c84e48e677b",
+      "selection": "Lowest admissible nominal fitted-motion RMS within family; all completed nominal configurations considered.",
+      "train_local_rms_px": 1.8558660166846872,
+      "geometry_path_rms_px": 138.8072519159255
+    }
+  ],
+  "pareto_cells": [
+    "matchedlhs01_r32_turn_smooth6",
+    "matchedlhs01_r32_turn_vector",
+    "zerowind_r32_turn_vector"
+  ],
+  "source_katana_sha256": "9d323cf214336869afc28536bdec8aeea8f487c0406f0d12936b6549c7fa23ba",
+  "matches_sha256": "dbdcc491ac8692f2adcc24a404966648634c4087ceaff373034c3d732fc4cf3b",
+  "notes": [
+    "Plots show numerical conditional profiles; no confidence or probability interpretation.",
+    "Rigid registered path uses model projection at accepted source features, not newly rendered-pixel matches.",
+    "Motion and shape reuse cloud observations.",
+    "No source imagery or identity claim in trajectory video."
+  ]
+}

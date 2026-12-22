@@ -1,0 +1,13 @@
+Self-tests passed. Using 8179 point pairs.
+images (207 frames, 0 to 1030)
+  Chord 4230.0096591159 px, maximum perpendicular distance 141.9334356376 px at frame 395
+  Net y -648.9607397099 px
+  RMS point separation 1.3773361495 px
+bank (207 frames, 0 to 1030)
+  Chord 4193.2184421312 px, maximum perpendicular distance 89.3182441063 px at frame 435
+  Net y +280.2322913414 px (+0.2291619205 deg)
+  RMS point separation 1.4716533344 px
+pitch3.6 (207 frames, 0 to 1030)
+  Chord 4181.9530468757 px, maximum perpendicular distance 115.8328052408 px at frame 435
+  Net y +441.7017277466 px (+0.3612046839 deg)
+  RMS point separation 1.4828062654 px

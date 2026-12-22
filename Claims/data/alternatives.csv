@@ -1,0 +1,4 @@
+wind_from,offset,end_nm,closure_percent,ground_sign,air_sign,min_kt,midpoint,max_abs_step_nm,initially_recedes
+-35,15,6.9329,13.33875,771,941,30.8728,946,0.0358,True
+-36.193,5,7.4599,6.75125,771,881,11.2866,876,0.0424,True
+-41.926,15,7.4598,6.7525,801,951,30.9196,946,0.037,True

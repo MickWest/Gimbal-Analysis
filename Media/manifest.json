@@ -1,0 +1,416 @@
+{
+  "assets": [
+    {
+      "asset": "FixedElevation.mp4",
+      "audio": false,
+      "bytes": 3163802,
+      "download": null,
+      "github": null,
+      "height": 1080,
+      "id": "a-fixed-elevation-comparison",
+      "paths": [
+        "Claims/data/FixedElevation.mp4"
+      ],
+      "poster": "Media/posters/a-fixed-elevation-comparison.jpg",
+      "poster_bytes": 74001,
+      "poster_sha256": "a3102dc4b64b811db50d3c4ac16eead488df05ec050f4317fe27605d281de5d5",
+      "seconds": 16.049367,
+      "sha256": "1b5ac4d8022b4ac519b7f8c348a455c2c71b8e6f569f96af806f5fac88f911aa",
+      "title": "A fixed elevation comparison",
+      "width": 1920,
+      "youtube": null
+    },
+    {
+      "asset": "Straight.mp4",
+      "audio": false,
+      "bytes": 18166082,
+      "download": null,
+      "github": null,
+      "height": 900,
+      "id": "a-straight-level-flight-across-the-clip",
+      "paths": [
+        "Claims/data/Straight.mp4"
+      ],
+      "poster": "Media/posters/a-straight-level-flight-across-the-clip.jpg",
+      "poster_bytes": 69026,
+      "poster_sha256": "9d3bc2dced2955b588dae8695d26548027119302da1a2b6373eb3bccc182cbef",
+      "seconds": 34.401033,
+      "sha256": "9596ef138c7203fbb6f5e38b484528bb2df41ec435c87db031fc386fcf21102e",
+      "title": "A straight level flight across the clip",
+      "width": 1600,
+      "youtube": null
+    },
+    {
+      "asset": "BankRise.mp4",
+      "audio": false,
+      "bytes": 8865773,
+      "download": null,
+      "github": null,
+      "height": 1080,
+      "id": "bank-and-the-apparent-rise-of-the-aircraft-symbol",
+      "paths": [
+        "Claims/data/BankRise.mp4"
+      ],
+      "poster": "Media/posters/bank-and-the-apparent-rise-of-the-aircraft-symbol.jpg",
+      "poster_bytes": 80783,
+      "poster_sha256": "a203926f025666f3b96e9d9b0a124c48d803ede47f4dee714b3d4ec97c4e6d0d",
+      "seconds": 46.2462,
+      "sha256": "a1afbfe23d2c5492633a113da29ba06374e39b3f19fab1a4420932256ff5b593",
+      "title": "Bank and the apparent rise of the aircraft symbol",
+      "width": 1920,
+      "youtube": null
+    },
+    {
+      "asset": "StraightCloudComparison.mp4",
+      "audio": false,
+      "bytes": 14942333,
+      "download": null,
+      "github": null,
+      "height": 476,
+      "id": "cloud-comparison-for-a-distant-straight-path",
+      "paths": [
+        "Studies/Reconstruction/survey/media/StraightCloudComparison.mp4"
+      ],
+      "poster": "Media/posters/cloud-comparison-for-a-distant-straight-path.jpg",
+      "poster_bytes": 46208,
+      "poster_sha256": "6d6ada1ece33229a671b3af594f7543cdf69eee765ad5a138c434f821eba2e30",
+      "seconds": 34.401033,
+      "sha256": "64e4bdf9e53fca12f84032368c1c1b3a446caed633a22fe7ff5a1aa9ff460613",
+      "title": "Cloud comparison for a distant straight path",
+      "width": 856,
+      "youtube": null
+    },
+    {
+      "asset": "TurningCloudComparison.mp4",
+      "audio": false,
+      "bytes": 14947700,
+      "download": null,
+      "github": null,
+      "height": 476,
+      "id": "cloud-comparison-for-a-distant-turn",
+      "paths": [
+        "Studies/Reconstruction/survey/media/TurningCloudComparison.mp4"
+      ],
+      "poster": "Media/posters/cloud-comparison-for-a-distant-turn.jpg",
+      "poster_bytes": 46260,
+      "poster_sha256": "7303a6a8f9f91fcd43198b6ea169b74d2d3dbc166c62ec0477170f67dac200b1",
+      "seconds": 34.401033,
+      "sha256": "67d5b15993f1e5fdb0ec6c0fc0ba35f4ab47b8bfc70b0b28cae65cebbbece349",
+      "title": "Cloud comparison for a distant turn",
+      "width": 856,
+      "youtube": null
+    },
+    {
+      "asset": "NearCloudComparison.mp4",
+      "audio": false,
+      "bytes": 15196857,
+      "download": null,
+      "github": null,
+      "height": 476,
+      "id": "cloud-comparison-for-a-nearby-reversal",
+      "paths": [
+        "Studies/Reconstruction/survey/media/NearCloudComparison.mp4"
+      ],
+      "poster": "Media/posters/cloud-comparison-for-a-nearby-reversal.jpg",
+      "poster_bytes": 46057,
+      "poster_sha256": "8ce0f8e816b3154131a17fee18a47bde3b10c8c08f3d40b18286839ac820713d",
+      "seconds": 34.401033,
+      "sha256": "ab8b35984fce32045bd89a49b1b37152115f58089d339ebd0681e5103022927b",
+      "title": "Cloud comparison for a nearby reversal",
+      "width": 856,
+      "youtube": null
+    },
+    {
+      "asset": "Figure6.mp4",
+      "audio": false,
+      "bytes": 3974984,
+      "download": null,
+      "github": null,
+      "height": 1080,
+      "id": "figure-6-and-the-black-track",
+      "paths": [
+        "Claims/data/Figure6.mp4"
+      ],
+      "poster": "Media/posters/figure-6-and-the-black-track.jpg",
+      "poster_bytes": 49911,
+      "poster_sha256": "e118e2253e9882512a5137b632b9c5a20ab4c8d3ed8168356e0d9bf6808d01d8",
+      "seconds": 24.0,
+      "sha256": "ac7cb2cb320cb5443cd8fd9452dd5458c52f8d1c58abe5c347c197fad49eae5d",
+      "title": "Figure 6 and the black track",
+      "width": 1920,
+      "youtube": null
+    },
+    {
+      "asset": "figure6-orbit.mp4",
+      "audio": false,
+      "bytes": 11051468,
+      "download": null,
+      "github": null,
+      "height": 1080,
+      "id": "figure-6-viewed-from-different-angles",
+      "paths": [
+        "Studies/Reconstruction/figures/figure6-orbit.mp4"
+      ],
+      "poster": "Media/posters/figure-6-viewed-from-different-angles.jpg",
+      "poster_bytes": 70193,
+      "poster_sha256": "84f9c6ca18200f7f4c9d6d061395758e3986878724a480151e96046cb4d7d106",
+      "seconds": 23.0,
+      "sha256": "d6933099e840db597a47d4d30c98953320308029ca7c6d3078b4e4b3f290a7d6",
+      "title": "Figure 6 viewed from different angles",
+      "width": 1920,
+      "youtube": null
+    },
+    {
+      "asset": "RedLine.mp4",
+      "audio": false,
+      "bytes": 5714129,
+      "download": null,
+      "github": null,
+      "height": 936,
+      "id": "horizon-arms-and-the-dark-patch-at-half-speed",
+      "paths": [
+        "Claims/data/RedLine.mp4"
+      ],
+      "poster": "Media/posters/horizon-arms-and-the-dark-patch-at-half-speed.jpg",
+      "poster_bytes": 73609,
+      "poster_sha256": "d893d4255ab6e6ef8ea694ef8057e9c46d0b31e635719de61e8633a8a14d4a68",
+      "seconds": 14.748067,
+      "sha256": "f7c709eb9279e0b6a290a4f80a5a0a7d94de3780038d90fdbc5cd01457142edc",
+      "title": "Horizon arms and the dark patch at half speed",
+      "width": 1440,
+      "youtube": null
+    },
+    {
+      "asset": "Coryat.mp4",
+      "audio": false,
+      "bytes": 866810,
+      "download": null,
+      "github": null,
+      "height": 1080,
+      "id": "straightening-the-observing-flight-path",
+      "paths": [
+        "Claims/data/Coryat.mp4"
+      ],
+      "poster": "Media/posters/straightening-the-observing-flight-path.jpg",
+      "poster_bytes": 64683,
+      "poster_sha256": "07867f560836c15ff1a4fa5f9dee8f6d241dee51cb991894c7f80a156dfe7763",
+      "seconds": 17.0,
+      "sha256": "e547fef40381b3fadbe9a8f69033d4a7bd3f49959dd78d0009b7bff6509c331d",
+      "title": "Straightening the observing flight path",
+      "width": 1920,
+      "youtube": null
+    },
+    {
+      "asset": "SourceViewingCopy.mp4",
+      "audio": false,
+      "bytes": 13490796,
+      "download": null,
+      "github": null,
+      "height": 480,
+      "id": "the-analyzed-recording-without-sound",
+      "paths": [
+        "Studies/Reconstruction/survey/media/SourceViewingCopy.mp4"
+      ],
+      "poster": "Media/posters/the-analyzed-recording-without-sound.jpg",
+      "poster_bytes": 30214,
+      "poster_sha256": "790dfac92af2d7e8995e8f3277eaa59bb29025066b89de4212c1aecade89aee2",
+      "seconds": 34.401033,
+      "sha256": "543becd4cb3b822c4621f8d107f0e108bad31e6d1f681cd12d1087f03f0f1987",
+      "title": "The analyzed recording without sound",
+      "width": 640,
+      "youtube": null
+    },
+    {
+      "asset": "ConditionalPaths.mp4",
+      "audio": false,
+      "bytes": 664791,
+      "download": null,
+      "github": null,
+      "height": 880,
+      "id": "the-conditional-flight-paths",
+      "paths": [
+        "Studies/Reconstruction/survey/media/ConditionalPaths.mp4"
+      ],
+      "poster": "Media/posters/the-conditional-flight-paths.jpg",
+      "poster_bytes": 77142,
+      "poster_sha256": "f261ecd1cda152f0fa48e5aff140a6064aed08089b4bcfa9b1b379607d48e23c",
+      "seconds": 34.401033,
+      "sha256": "3113c23cd98e62c7797e65d96e9559ced8dfba66524e2a75986ad632218ff788",
+      "title": "The conditional flight paths",
+      "width": 1540,
+      "youtube": null
+    },
+    {
+      "asset": "CloudParallax.mp4",
+      "audio": false,
+      "bytes": 2798725,
+      "download": null,
+      "github": null,
+      "height": 1080,
+      "id": "the-effect-of-cloud-parallax",
+      "paths": [
+        "Claims/data/CloudParallax.mp4"
+      ],
+      "poster": "Media/posters/the-effect-of-cloud-parallax.jpg",
+      "poster_bytes": 74417,
+      "poster_sha256": "a4c01fee225043084640b063d26da9c8bedb090454fc4742298478bd67f591d3",
+      "seconds": 19.6196,
+      "sha256": "02adbc0db2138f81ae250c45d401e3f6beefac47b09cc7f51535988df759cdf3",
+      "title": "The effect of cloud parallax",
+      "width": 1920,
+      "youtube": null
+    },
+    {
+      "asset": "KatanaPivots.mp4",
+      "audio": false,
+      "bytes": 2657665,
+      "download": null,
+      "github": null,
+      "height": 1080,
+      "id": "the-image-pivot-across-four-panoramas",
+      "paths": [
+        "Claims/data/KatanaPivots.mp4"
+      ],
+      "poster": "Media/posters/the-image-pivot-across-four-panoramas.jpg",
+      "poster_bytes": 78356,
+      "poster_sha256": "dc670808eba5a88f9f4a99a6610da968fe681f47640e7b3f61d0b5903f6a3a33",
+      "seconds": 30.4304,
+      "sha256": "368ebd96e567da61ae90ef2332b49faf4aa3d4102b5de38284e85870489e0188",
+      "title": "The image pivot across four panoramas",
+      "width": 1920,
+      "youtube": null
+    },
+    {
+      "asset": "three-methods.mp4",
+      "audio": false,
+      "bytes": 8861926,
+      "download": null,
+      "github": null,
+      "height": 1080,
+      "id": "three-ways-to-level-the-panorama",
+      "paths": [
+        "Studies/Katana/figures/three-methods.mp4"
+      ],
+      "poster": "Media/posters/three-ways-to-level-the-panorama.jpg",
+      "poster_bytes": 94021,
+      "poster_sha256": "6f39c103110044871d1afb72a4312336693a26709a585ac1c72e475578447f48",
+      "seconds": 20.27025,
+      "sha256": "ce27586eb904aab0365bd85774e8483e66fee7f17dfd056ec01d685e1c041759",
+      "title": "Three ways to level the panorama",
+      "width": 1920,
+      "youtube": null
+    },
+    {
+      "asset": "cloud-tracking.mp4",
+      "audio": false,
+      "bytes": 29631198,
+      "download": null,
+      "github": null,
+      "height": 1080,
+      "id": "tracking-the-clouds",
+      "paths": [
+        "Studies/Katana/figures/cloud-tracking.mp4"
+      ],
+      "poster": "Media/posters/tracking-the-clouds.jpg",
+      "poster_bytes": 83012,
+      "poster_sha256": "c23e31ebf49ab0dad7f51a2fcefc89249044b3005083ee375cc0181e0ee73cc4",
+      "seconds": 55.622233,
+      "sha256": "ae48d1d5f19684b8c2efd8bde80ac88b3d3091c8442a0ed168679d954a002f8a",
+      "title": "Tracking the clouds",
+      "width": 1920,
+      "youtube": null
+    },
+    {
+      "asset": "leveled-clouds.mp4",
+      "audio": false,
+      "bytes": 38485450,
+      "download": null,
+      "github": null,
+      "height": 1080,
+      "id": "two-views-of-the-leveled-clouds",
+      "paths": [
+        "Studies/Katana/figures/leveled-clouds.mp4"
+      ],
+      "poster": "Media/posters/two-views-of-the-leveled-clouds.jpg",
+      "poster_bytes": 96293,
+      "poster_sha256": "de76f1b33da9af9bc709dc90e90648e3223b49670ae40c4aaa072255fc2e8644",
+      "seconds": 55.622233,
+      "sha256": "47d9b35c6a3c05048d10e85e63c1fc5504eb53ce600f49c493d5a0211b2d38cf",
+      "title": "Two views of the leveled clouds",
+      "width": 1920,
+      "youtube": null
+    },
+    {
+      "asset": "records-matchedlhs00.zip",
+      "bytes": 39622615,
+      "download": null,
+      "github": null,
+      "id": "survey-records-for-matched-sample-00",
+      "paths": [
+        "Studies/Reconstruction/survey/results/survey/records-matchedlhs00.zip"
+      ],
+      "poster": null,
+      "sha256": "c0a8ea581647290d09ec7d82098b61d452cfd7061a9a7bcc22f05beaeb09fd17",
+      "title": "Survey records for matched sample 00",
+      "youtube": null
+    },
+    {
+      "asset": "records-matchedlhs01.zip",
+      "bytes": 39662999,
+      "download": null,
+      "github": null,
+      "id": "survey-records-for-matched-sample-01",
+      "paths": [
+        "Studies/Reconstruction/survey/results/survey/records-matchedlhs01.zip"
+      ],
+      "poster": null,
+      "sha256": "970222ad9e8701661744d688620b8651ac5c107a6ecd3cf9423a5acf6ad7bcc0",
+      "title": "Survey records for matched sample 01",
+      "youtube": null
+    },
+    {
+      "asset": "records-matchedlhs02.zip",
+      "bytes": 39624802,
+      "download": null,
+      "github": null,
+      "id": "survey-records-for-matched-sample-02",
+      "paths": [
+        "Studies/Reconstruction/survey/results/survey/records-matchedlhs02.zip"
+      ],
+      "poster": null,
+      "sha256": "fafe24056ce40f55bb7ed373e8a7a20fc4195fb8594f2ac25548aaf225e8e248",
+      "title": "Survey records for matched sample 02",
+      "youtube": null
+    },
+    {
+      "asset": "records-nominal.zip",
+      "bytes": 39586569,
+      "download": null,
+      "github": null,
+      "id": "survey-records-for-nominal-conditions",
+      "paths": [
+        "Studies/Reconstruction/survey/results/survey/records-nominal.zip"
+      ],
+      "poster": null,
+      "sha256": "e2c369fb8fdda992cd2ac89539f0ffe3d122d3bb52c4844b4e3d7ec78c3211cb",
+      "title": "Survey records for nominal conditions",
+      "youtube": null
+    },
+    {
+      "asset": "records-zerowind.zip",
+      "bytes": 39253431,
+      "download": null,
+      "github": null,
+      "id": "survey-records-for-zero-wind",
+      "paths": [
+        "Studies/Reconstruction/survey/results/survey/records-zerowind.zip"
+      ],
+      "poster": null,
+      "sha256": "a38d7f9b7d52b4d877a6864d82d4a7a8f98331f03989dac08d8dfe83580901ad",
+      "title": "Survey records for zero wind",
+      "youtube": null
+    }
+  ],
+  "repository": "MickWest/Gimbal-Analysis",
+  "tag": "media-v1"
+}

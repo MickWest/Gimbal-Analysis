@@ -1,0 +1,178 @@
+{
+  "bundled_survey_files_checked": 343,
+  "survey": {
+    "reversals": {
+      "distinct_fits": 45,
+      "success": 43,
+      "touching_a_bound": 45,
+      "stop_time_at_bound": 11
+    },
+    "turn_32": {
+      "distinct_fits": 15,
+      "success": 11,
+      "touching_a_bound": 0,
+      "stop_time_at_bound": 0
+    },
+    "turn_8_lower_both_than_stop_8": 12,
+    "pairs": 45,
+    "turn_lower_both": 45,
+    "both_success": 32,
+    "both_success_and_lower": 32,
+    "median_over_15": {
+      "stop_climb_4": {
+        "all_local_rms_px": 9.30734771498507,
+        "geometry_path_rms_px": 368.47247762151756
+      },
+      "stop_climb_6": {
+        "all_local_rms_px": 5.4805192370036355,
+        "geometry_path_rms_px": 260.44837064379607
+      },
+      "stop_climb_8": {
+        "all_local_rms_px": 3.6292448042701477,
+        "geometry_path_rms_px": 180.0834632359472
+      },
+      "turn_8": {
+        "all_local_rms_px": 2.89861862157979,
+        "geometry_path_rms_px": 63.75809789928802
+      },
+      "turn_20": {
+        "all_local_rms_px": 2.116668909742566,
+        "geometry_path_rms_px": 33.469644401961155
+      },
+      "turn_32": {
+        "all_local_rms_px": 1.9550836816883614,
+        "geometry_path_rms_px": 33.8050816374764
+      }
+    }
+  },
+  "image": {
+    "axis_sha256": "c05b835875d0bcf158612839f7383ca130ba1230733ba07a757c9e95f09fea8b",
+    "before": [
+      835,
+      855
+    ],
+    "after": [
+      950,
+      970
+    ],
+    "runs": [
+      {
+        "column": "angle_deg",
+        "before_deg": 24.08678,
+        "after_deg": -41.136696,
+        "crossings": {
+          "10": 868,
+          "50": 891,
+          "90": 925
+        },
+        "fraction_at_label": 0.50076929355927,
+        "fraction_at_center": 0.9696866508617235,
+        "center_after_half_frames": 40
+      },
+      {
+        "column": "angle_deg_run2",
+        "before_deg": 24.22903,
+        "after_deg": -40.794256,
+        "crossings": {
+          "10": 870,
+          "50": 892,
+          "90": 927
+        },
+        "fraction_at_label": 0.49623542556738826,
+        "fraction_at_center": 0.9685484058741664,
+        "center_after_half_frames": 39
+      },
+      {
+        "column": "angle_deg_run3",
+        "before_deg": 23.893715,
+        "after_deg": -40.521488,
+        "crossings": {
+          "10": 866,
+          "50": 891,
+          "90": 924
+        },
+        "fraction_at_label": 0.5033706095748857,
+        "fraction_at_center": 0.9981671252359477,
+        "center_after_half_frames": 40
+      },
+      {
+        "column": "angle_deg_run4",
+        "before_deg": 24.075052,
+        "after_deg": -40.307444,
+        "crossings": {
+          "10": 868,
+          "50": 893,
+          "90": 926
+        },
+        "fraction_at_label": 0.4842451277440377,
+        "fraction_at_center": 0.9804275683875319,
+        "center_after_half_frames": 38
+      },
+      {
+        "column": "angle_deg_run5",
+        "before_deg": 24.127147,
+        "after_deg": -40.34234,
+        "crossings": {
+          "10": 869,
+          "50": 895,
+          "90": 926
+        },
+        "fraction_at_label": 0.4629396073835674,
+        "fraction_at_center": 0.9746539475333501,
+        "center_after_half_frames": 36
+      },
+      {
+        "column": "angle_deg_run6",
+        "before_deg": 24.89214,
+        "after_deg": -40.31063,
+        "crossings": {
+          "10": 867,
+          "50": 891,
+          "90": 920
+        },
+        "fraction_at_label": 0.5113405304713282,
+        "fraction_at_center": 0.9736024711833562,
+        "center_after_half_frames": 40
+      },
+      {
+        "column": "angle_deg_run7",
+        "before_deg": 24.291555,
+        "after_deg": -41.5337,
+        "crossings": {
+          "10": 868,
+          "50": 891,
+          "90": 926
+        },
+        "fraction_at_label": 0.5141392008280105,
+        "fraction_at_center": 0.9597138514693182,
+        "center_after_half_frames": 40
+      },
+      {
+        "column": "angle_deg_run8",
+        "before_deg": 24.855606,
+        "after_deg": -41.667982,
+        "crossings": {
+          "10": 867,
+          "50": 891,
+          "90": 927
+        },
+        "fraction_at_label": 0.5142622042575333,
+        "fraction_at_center": 0.942380407984007,
+        "center_after_half_frames": 40
+      },
+      {
+        "column": "angle_deg_run9",
+        "before_deg": 23.697479,
+        "after_deg": -40.86012,
+        "crossings": {
+          "10": 867,
+          "50": 891,
+          "90": 925
+        },
+        "fraction_at_label": 0.5129787432150318,
+        "fraction_at_center": 0.9944578329190958,
+        "center_after_half_frames": 40
+      }
+    ]
+  }
+}

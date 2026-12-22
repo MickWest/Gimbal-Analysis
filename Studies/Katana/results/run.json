@@ -1,0 +1,10 @@
+{
+  "python": "3.11.13",
+  "numpy": "2.4.6",
+  "scipy": "1.16.0",
+  "opencv": "5.1.0",
+  "ffmpeg": "7.1.1",
+  "video_sha256": "78a347be1bd12e28b26ca435d7bd30f4c746e20b34586d3ff1bd074a62e386cd",
+  "azimuth_sha256": "e6bda216614f36daa5efdaebaba97f53832a8f890c5c2bee3144122d6772fa2c",
+  "decoded_gray_sha256": "64f65c41be30f506f1655f63742f97285888db2badc6424a46d4bf31f98fe6b2"
+}

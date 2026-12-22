@@ -1,0 +1,1849 @@
+{
+  "source_commit": "0ed79b37dafc5f263ee24102ba7cc41310e5180f",
+  "wind_kt": 120,
+  "rotation_band": [
+    861,
+    920
+  ],
+  "counts": {
+    "cases": 48,
+    "in_range_reduction_band": 32,
+    "ground_axis": {
+      "exactly_one_in_subset": 21,
+      "any_change_in_rotation_band_in_subset": 0,
+      "sole_change_in_rotation_band_in_subset": 0,
+      "grid_and_intersection_agree_all_cases_count": 48
+    },
+    "air_axis": {
+      "exactly_one_in_subset": 23,
+      "any_change_in_rotation_band_in_subset": 15,
+      "sole_change_in_rotation_band_in_subset": 6,
+      "grid_and_intersection_agree_all_cases_count": 47
+    },
+    "air_upwind": {
+      "exactly_one_in_subset": 26,
+      "any_change_in_rotation_band_in_subset": 12,
+      "sole_change_in_rotation_band_in_subset": 6,
+      "grid_and_intersection_agree_all_cases_count": 47
+    },
+    "air_min_midpoint_in_rotation_band_in_subset": 13
+  },
+  "cases": [
+    {
+      "start_nm": 7,
+      "wind_from_deg": -40,
+      "offset_deg": 5,
+      "finish_nm": 7.0736,
+      "range_reduction_pct": -1.051429,
+      "climb_ft_11_to_1031": 30.615917,
+      "grid": {
+        "ground_axis": [
+          791
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 886,
+        "air_min_kt": 11.436886
+      },
+      "intersection": {
+        "ground_axis": [
+          791
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 886,
+        "air_min_kt": 11.447966
+      },
+      "max_range_difference_nm": 0.000609
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -40,
+      "offset_deg": 10,
+      "finish_nm": 6.6684,
+      "range_reduction_pct": 4.737143,
+      "climb_ft_11_to_1031": 111.784492,
+      "grid": {
+        "ground_axis": [
+          791
+        ],
+        "air_axis": [
+          901,
+          911,
+          931
+        ],
+        "air_upwind": [
+          931
+        ],
+        "air_min_midpoint": 926,
+        "air_min_kt": 21.008263
+      },
+      "intersection": {
+        "ground_axis": [
+          791
+        ],
+        "air_axis": [
+          901,
+          911,
+          931
+        ],
+        "air_upwind": [
+          931
+        ],
+        "air_min_midpoint": 926,
+        "air_min_kt": 20.87524
+      },
+      "max_range_difference_nm": 0.000168
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -40,
+      "offset_deg": 15,
+      "finish_nm": 6.3822,
+      "range_reduction_pct": 8.825714,
+      "climb_ft_11_to_1031": 169.233676,
+      "grid": {
+        "ground_axis": [
+          791
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          961
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 30.863669
+      },
+      "intersection": {
+        "ground_axis": [
+          791
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          961
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 31.170006
+      },
+      "max_range_difference_nm": 0.000537
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -40,
+      "offset_deg": 20,
+      "finish_nm": 6.1678,
+      "range_reduction_pct": 11.888571,
+      "climb_ft_11_to_1031": 212.300664,
+      "grid": {
+        "ground_axis": [
+          801
+        ],
+        "air_axis": [
+          971
+        ],
+        "air_upwind": [
+          991
+        ],
+        "air_min_midpoint": 966,
+        "air_min_kt": 40.820306
+      },
+      "intersection": {
+        "ground_axis": [
+          801
+        ],
+        "air_axis": [
+          971
+        ],
+        "air_upwind": [
+          991
+        ],
+        "air_min_midpoint": 966,
+        "air_min_kt": 41.063564
+      },
+      "max_range_difference_nm": 0.000178
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -35,
+      "offset_deg": 5,
+      "finish_nm": 6.4483,
+      "range_reduction_pct": 7.881429,
+      "climb_ft_11_to_1031": 156.793477,
+      "grid": {
+        "ground_axis": [
+          771
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          891
+        ],
+        "air_min_midpoint": 886,
+        "air_min_kt": 10.552231
+      },
+      "intersection": {
+        "ground_axis": [
+          771
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          891
+        ],
+        "air_min_midpoint": 886,
+        "air_min_kt": 10.482762
+      },
+      "max_range_difference_nm": 0.000203
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -35,
+      "offset_deg": 10,
+      "finish_nm": 6.1977,
+      "range_reduction_pct": 11.461429,
+      "climb_ft_11_to_1031": 206.965202,
+      "grid": {
+        "ground_axis": [
+          771
+        ],
+        "air_axis": [
+          901,
+          911,
+          931
+        ],
+        "air_upwind": [
+          931
+        ],
+        "air_min_midpoint": 906,
+        "air_min_kt": 20.724926
+      },
+      "intersection": {
+        "ground_axis": [
+          771
+        ],
+        "air_axis": [
+          901,
+          911,
+          931
+        ],
+        "air_upwind": [
+          931
+        ],
+        "air_min_midpoint": 926,
+        "air_min_kt": 20.847416
+      },
+      "max_range_difference_nm": 0.000542
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -35,
+      "offset_deg": 15,
+      "finish_nm": 6.0086,
+      "range_reduction_pct": 14.162857,
+      "climb_ft_11_to_1031": 244.863623,
+      "grid": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          961
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 31.095412
+      },
+      "intersection": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          961
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 31.064837
+      },
+      "max_range_difference_nm": 0.000253
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -35,
+      "offset_deg": 20,
+      "finish_nm": 5.8596,
+      "range_reduction_pct": 16.291429,
+      "climb_ft_11_to_1031": 274.765964,
+      "grid": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          961
+        ],
+        "air_upwind": [
+          991
+        ],
+        "air_min_midpoint": 966,
+        "air_min_kt": 41.165708
+      },
+      "intersection": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          961
+        ],
+        "air_upwind": [
+          991
+        ],
+        "air_min_midpoint": 966,
+        "air_min_kt": 41.072642
+      },
+      "max_range_difference_nm": 0.000287
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -30,
+      "offset_deg": 5,
+      "finish_nm": 6.0096,
+      "range_reduction_pct": 14.148571,
+      "climb_ft_11_to_1031": 245.441227,
+      "grid": {
+        "ground_axis": [
+          731,
+          741,
+          751
+        ],
+        "air_axis": [
+          891
+        ],
+        "air_upwind": [
+          891
+        ],
+        "air_min_midpoint": 886,
+        "air_min_kt": 10.574553
+      },
+      "intersection": {
+        "ground_axis": [
+          731,
+          741,
+          751
+        ],
+        "air_axis": [
+          891
+        ],
+        "air_upwind": [
+          891
+        ],
+        "air_min_midpoint": 886,
+        "air_min_kt": 10.498414
+      },
+      "max_range_difference_nm": 0.00054
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -30,
+      "offset_deg": 10,
+      "finish_nm": 5.8454,
+      "range_reduction_pct": 16.494286,
+      "climb_ft_11_to_1031": 278.253802,
+      "grid": {
+        "ground_axis": [
+          731,
+          741,
+          761
+        ],
+        "air_axis": [
+          901,
+          911,
+          921
+        ],
+        "air_upwind": [
+          931
+        ],
+        "air_min_midpoint": 926,
+        "air_min_kt": 20.625831
+      },
+      "intersection": {
+        "ground_axis": [
+          731,
+          741,
+          761
+        ],
+        "air_axis": [
+          901,
+          911,
+          921
+        ],
+        "air_upwind": [
+          931
+        ],
+        "air_min_midpoint": 926,
+        "air_min_kt": 20.840365
+      },
+      "max_range_difference_nm": 0.000138
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -30,
+      "offset_deg": 15,
+      "finish_nm": 5.7164,
+      "range_reduction_pct": 18.337143,
+      "climb_ft_11_to_1031": 304.062443,
+      "grid": {
+        "ground_axis": [
+          731,
+          741,
+          761
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          961
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 30.776162
+      },
+      "intersection": {
+        "ground_axis": [
+          731,
+          741,
+          761
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          961
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 31.089339
+      },
+      "max_range_difference_nm": 0.00034
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -30,
+      "offset_deg": 20,
+      "finish_nm": 5.6106,
+      "range_reduction_pct": 19.848571,
+      "climb_ft_11_to_1031": 325.242809,
+      "grid": {
+        "ground_axis": [
+          731,
+          741,
+          761
+        ],
+        "air_axis": [
+          961
+        ],
+        "air_upwind": [
+          991
+        ],
+        "air_min_midpoint": 956,
+        "air_min_kt": 41.37472
+      },
+      "intersection": {
+        "ground_axis": [
+          731,
+          741,
+          761
+        ],
+        "air_axis": [
+          961
+        ],
+        "air_upwind": [
+          991
+        ],
+        "air_min_midpoint": 956,
+        "air_min_kt": 41.049001
+      },
+      "max_range_difference_nm": 0.000573
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -25,
+      "offset_deg": 5,
+      "finish_nm": 5.6797,
+      "range_reduction_pct": 18.861429,
+      "climb_ft_11_to_1031": 312.160994,
+      "grid": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          891
+        ],
+        "air_upwind": [
+          891
+        ],
+        "air_min_midpoint": 886,
+        "air_min_kt": 10.580025
+      },
+      "intersection": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          891
+        ],
+        "air_upwind": [
+          891
+        ],
+        "air_min_midpoint": 886,
+        "air_min_kt": 10.565912
+      },
+      "max_range_difference_nm": 0.000274
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -25,
+      "offset_deg": 10,
+      "finish_nm": 5.5698,
+      "range_reduction_pct": 20.431429,
+      "climb_ft_11_to_1031": 334.062059,
+      "grid": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          901,
+          911,
+          921
+        ],
+        "air_upwind": [
+          931
+        ],
+        "air_min_midpoint": 926,
+        "air_min_kt": 20.956926
+      },
+      "intersection": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          901,
+          911,
+          921
+        ],
+        "air_upwind": [
+          931
+        ],
+        "air_min_midpoint": 926,
+        "air_min_kt": 20.887694
+      },
+      "max_range_difference_nm": 0.000214
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -25,
+      "offset_deg": 15,
+      "finish_nm": 5.4796,
+      "range_reduction_pct": 21.72,
+      "climb_ft_11_to_1031": 352.058667,
+      "grid": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 936,
+        "air_min_kt": 30.99061
+      },
+      "intersection": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 936,
+        "air_min_kt": 31.101639
+      },
+      "max_range_difference_nm": 0.000458
+    },
+    {
+      "start_nm": 7,
+      "wind_from_deg": -25,
+      "offset_deg": 20,
+      "finish_nm": 5.4023,
+      "range_reduction_pct": 22.824286,
+      "climb_ft_11_to_1031": 367.47229,
+      "grid": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          981
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 40.729497
+      },
+      "intersection": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          981
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 41.104877
+      },
+      "max_range_difference_nm": 0.000296
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -40,
+      "offset_deg": 5,
+      "finish_nm": 7.9344,
+      "range_reduction_pct": 0.82,
+      "climb_ft_11_to_1031": 64.049325,
+      "grid": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 876,
+        "air_min_kt": 10.863977
+      },
+      "intersection": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 876,
+        "air_min_kt": 10.693804
+      },
+      "max_range_difference_nm": 0.000392
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -40,
+      "offset_deg": 10,
+      "finish_nm": 7.5584,
+      "range_reduction_pct": 5.52,
+      "climb_ft_11_to_1031": 139.306394,
+      "grid": {
+        "ground_axis": [
+          791
+        ],
+        "air_axis": [
+          901,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          931
+        ],
+        "air_min_midpoint": 926,
+        "air_min_kt": 20.691278
+      },
+      "intersection": {
+        "ground_axis": [
+          791
+        ],
+        "air_axis": [
+          901,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          931
+        ],
+        "air_min_midpoint": 926,
+        "air_min_kt": 20.89016
+      },
+      "max_range_difference_nm": 0.000666
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -40,
+      "offset_deg": 15,
+      "finish_nm": 7.293,
+      "range_reduction_pct": 8.8375,
+      "climb_ft_11_to_1031": 192.538834,
+      "grid": {
+        "ground_axis": [
+          791
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          961
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 31.292516
+      },
+      "intersection": {
+        "ground_axis": [
+          791
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          961
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 31.059299
+      },
+      "max_range_difference_nm": 0.000707
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -40,
+      "offset_deg": 20,
+      "finish_nm": 7.0927,
+      "range_reduction_pct": 11.34125,
+      "climb_ft_11_to_1031": 232.753471,
+      "grid": {
+        "ground_axis": [
+          791
+        ],
+        "air_axis": [
+          961
+        ],
+        "air_upwind": [
+          991
+        ],
+        "air_min_midpoint": 966,
+        "air_min_kt": 41.189094
+      },
+      "intersection": {
+        "ground_axis": [
+          791
+        ],
+        "air_axis": [
+          961
+        ],
+        "air_upwind": [
+          991
+        ],
+        "air_min_midpoint": 966,
+        "air_min_kt": 41.050363
+      },
+      "max_range_difference_nm": 0.000188
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -35,
+      "offset_deg": 5,
+      "finish_nm": 7.3374,
+      "range_reduction_pct": 8.2825,
+      "climb_ft_11_to_1031": 184.501503,
+      "grid": {
+        "ground_axis": [
+          731,
+          741,
+          771
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 876,
+        "air_min_kt": 11.895697
+      },
+      "intersection": {
+        "ground_axis": [
+          731,
+          741,
+          771
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 876,
+        "air_min_kt": 11.50152
+      },
+      "max_range_difference_nm": 0.000488
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -35,
+      "offset_deg": 10,
+      "finish_nm": 7.1068,
+      "range_reduction_pct": 11.165,
+      "climb_ft_11_to_1031": 230.621929,
+      "grid": {
+        "ground_axis": [
+          771
+        ],
+        "air_axis": [
+          901,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          931
+        ],
+        "air_min_midpoint": 896,
+        "air_min_kt": 20.796744
+      },
+      "intersection": {
+        "ground_axis": [
+          771
+        ],
+        "air_axis": [
+          901,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          931
+        ],
+        "air_min_midpoint": 926,
+        "air_min_kt": 20.911169
+      },
+      "max_range_difference_nm": 0.000287
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -35,
+      "offset_deg": 15,
+      "finish_nm": 6.9329,
+      "range_reduction_pct": 13.33875,
+      "climb_ft_11_to_1031": 265.440513,
+      "grid": {
+        "ground_axis": [
+          771
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          961
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 30.87281
+      },
+      "intersection": {
+        "ground_axis": [
+          771
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          961
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 31.093994
+      },
+      "max_range_difference_nm": 0.000494
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -35,
+      "offset_deg": 20,
+      "finish_nm": 6.7964,
+      "range_reduction_pct": 15.045,
+      "climb_ft_11_to_1031": 292.800192,
+      "grid": {
+        "ground_axis": [
+          771
+        ],
+        "air_axis": [
+          961
+        ],
+        "air_upwind": [
+          981
+        ],
+        "air_min_midpoint": 956,
+        "air_min_kt": 40.945801
+      },
+      "intersection": {
+        "ground_axis": [
+          771
+        ],
+        "air_axis": [
+          961
+        ],
+        "air_upwind": [
+          991
+        ],
+        "air_min_midpoint": 956,
+        "air_min_kt": 41.096248
+      },
+      "max_range_difference_nm": 0.000255
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -30,
+      "offset_deg": 5,
+      "finish_nm": 6.9181,
+      "range_reduction_pct": 13.52375,
+      "climb_ft_11_to_1031": 269.222036,
+      "grid": {
+        "ground_axis": [
+          721,
+          741,
+          751
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 886,
+        "air_min_kt": 11.1276
+      },
+      "intersection": {
+        "ground_axis": [
+          721,
+          741,
+          751
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 886,
+        "air_min_kt": 11.151765
+      },
+      "max_range_difference_nm": 0.000746
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -30,
+      "offset_deg": 10,
+      "finish_nm": 6.7705,
+      "range_reduction_pct": 15.36875,
+      "climb_ft_11_to_1031": 298.665249,
+      "grid": {
+        "ground_axis": [
+          721,
+          741,
+          751
+        ],
+        "air_axis": [
+          901,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          931
+        ],
+        "air_min_midpoint": 896,
+        "air_min_kt": 20.781493
+      },
+      "intersection": {
+        "ground_axis": [
+          721,
+          741,
+          751
+        ],
+        "air_axis": [
+          901,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          931
+        ],
+        "air_min_midpoint": 896,
+        "air_min_kt": 20.96912
+      },
+      "max_range_difference_nm": 0.000159
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -30,
+      "offset_deg": 15,
+      "finish_nm": 6.6532,
+      "range_reduction_pct": 16.835,
+      "climb_ft_11_to_1031": 322.096671,
+      "grid": {
+        "ground_axis": [
+          721,
+          741,
+          751
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 31.160339
+      },
+      "intersection": {
+        "ground_axis": [
+          721,
+          741,
+          751
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 936,
+        "air_min_kt": 31.136291
+      },
+      "max_range_difference_nm": 0.000191
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -30,
+      "offset_deg": 20,
+      "finish_nm": 6.557,
+      "range_reduction_pct": 18.0375,
+      "climb_ft_11_to_1031": 341.334109,
+      "grid": {
+        "ground_axis": [
+          721,
+          741,
+          751
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          981
+        ],
+        "air_min_midpoint": 956,
+        "air_min_kt": 40.709276
+      },
+      "intersection": {
+        "ground_axis": [
+          721,
+          741,
+          751
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          981
+        ],
+        "air_min_midpoint": 956,
+        "air_min_kt": 41.055857
+      },
+      "max_range_difference_nm": 0.000379
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -25,
+      "offset_deg": 5,
+      "finish_nm": 6.6044,
+      "range_reduction_pct": 17.445,
+      "climb_ft_11_to_1031": 332.655163,
+      "grid": {
+        "ground_axis": [
+          701
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 886,
+        "air_min_kt": 10.898771
+      },
+      "intersection": {
+        "ground_axis": [
+          701
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 886,
+        "air_min_kt": 10.819268
+      },
+      "max_range_difference_nm": 0.00065
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -25,
+      "offset_deg": 10,
+      "finish_nm": 6.5067,
+      "range_reduction_pct": 18.66625,
+      "climb_ft_11_to_1031": 352.075607,
+      "grid": {
+        "ground_axis": [
+          701
+        ],
+        "air_axis": [
+          901,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          931
+        ],
+        "air_min_midpoint": 896,
+        "air_min_kt": 21.005313
+      },
+      "intersection": {
+        "ground_axis": [
+          701
+        ],
+        "air_axis": [
+          901,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          931
+        ],
+        "air_min_midpoint": 896,
+        "air_min_kt": 20.890945
+      },
+      "max_range_difference_nm": 0.000239
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -25,
+      "offset_deg": 15,
+      "finish_nm": 6.4261,
+      "range_reduction_pct": 19.67375,
+      "climb_ft_11_to_1031": 368.108086,
+      "grid": {
+        "ground_axis": [
+          701
+        ],
+        "air_axis": [
+          931
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 936,
+        "air_min_kt": 31.062411
+      },
+      "intersection": {
+        "ground_axis": [
+          701
+        ],
+        "air_axis": [
+          931
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 936,
+        "air_min_kt": 31.05861
+      },
+      "max_range_difference_nm": 0.000228
+    },
+    {
+      "start_nm": 8,
+      "wind_from_deg": -25,
+      "offset_deg": 20,
+      "finish_nm": 6.3572,
+      "range_reduction_pct": 20.535,
+      "climb_ft_11_to_1031": 381.848148,
+      "grid": {
+        "ground_axis": [
+          701
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          981
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 40.651592
+      },
+      "intersection": {
+        "ground_axis": [
+          701
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          981
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 41.046656
+      },
+      "max_range_difference_nm": 0.000419
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -40,
+      "offset_deg": 5,
+      "finish_nm": 8.7956,
+      "range_reduction_pct": 2.271111,
+      "climb_ft_11_to_1031": 97.400011,
+      "grid": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          871
+        ],
+        "air_upwind": [
+          871
+        ],
+        "air_min_midpoint": 876,
+        "air_min_kt": 11.284367
+      },
+      "intersection": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          871
+        ],
+        "air_upwind": [
+          871
+        ],
+        "air_min_midpoint": 876,
+        "air_min_kt": 11.281482
+      },
+      "max_range_difference_nm": 0.000268
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -40,
+      "offset_deg": 10,
+      "finish_nm": 8.4473,
+      "range_reduction_pct": 6.141111,
+      "climb_ft_11_to_1031": 167.055781,
+      "grid": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          891,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          921
+        ],
+        "air_min_midpoint": 896,
+        "air_min_kt": 21.00777
+      },
+      "intersection": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          891,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          921
+        ],
+        "air_min_midpoint": 896,
+        "air_min_kt": 21.055481
+      },
+      "max_range_difference_nm": 0.000234
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -40,
+      "offset_deg": 15,
+      "finish_nm": 8.2021,
+      "range_reduction_pct": 8.865556,
+      "climb_ft_11_to_1031": 216.195561,
+      "grid": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 31.274274
+      },
+      "intersection": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 31.131137
+      },
+      "max_range_difference_nm": 0.000217
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -40,
+      "offset_deg": 20,
+      "finish_nm": 8.0179,
+      "range_reduction_pct": 10.912222,
+      "climb_ft_11_to_1031": 253.144237,
+      "grid": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          961
+        ],
+        "air_upwind": [
+          981
+        ],
+        "air_min_midpoint": 966,
+        "air_min_kt": 41.033751
+      },
+      "intersection": {
+        "ground_axis": [
+          781
+        ],
+        "air_axis": [
+          961
+        ],
+        "air_upwind": [
+          981
+        ],
+        "air_min_midpoint": 966,
+        "air_min_kt": 41.147365
+      },
+      "max_range_difference_nm": 0.000529
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -35,
+      "offset_deg": 5,
+      "finish_nm": 8.2269,
+      "range_reduction_pct": 8.59,
+      "climb_ft_11_to_1031": 212.126807,
+      "grid": {
+        "ground_axis": [
+          721,
+          741,
+          761
+        ],
+        "air_axis": [
+          871
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 876,
+        "air_min_kt": 10.483904
+      },
+      "intersection": {
+        "ground_axis": [
+          721,
+          741,
+          761
+        ],
+        "air_axis": [
+          871
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 876,
+        "air_min_kt": 10.481811
+      },
+      "max_range_difference_nm": 0.00046
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -35,
+      "offset_deg": 10,
+      "finish_nm": 8.0161,
+      "range_reduction_pct": 10.932222,
+      "climb_ft_11_to_1031": 254.237294,
+      "grid": {
+        "ground_axis": [
+          731,
+          741,
+          761
+        ],
+        "air_axis": [
+          891,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          921
+        ],
+        "air_min_midpoint": 896,
+        "air_min_kt": 21.140079
+      },
+      "intersection": {
+        "ground_axis": [
+          731,
+          741,
+          761
+        ],
+        "air_axis": [
+          891,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          921
+        ],
+        "air_min_midpoint": 896,
+        "air_min_kt": 20.930192
+      },
+      "max_range_difference_nm": 0.000618
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -35,
+      "offset_deg": 15,
+      "finish_nm": 7.8585,
+      "range_reduction_pct": 12.683333,
+      "climb_ft_11_to_1031": 285.748557,
+      "grid": {
+        "ground_axis": [
+          731,
+          741,
+          761
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 936,
+        "air_min_kt": 31.003512
+      },
+      "intersection": {
+        "ground_axis": [
+          731,
+          741,
+          761
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 936,
+        "air_min_kt": 31.161578
+      },
+      "max_range_difference_nm": 0.000277
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -35,
+      "offset_deg": 20,
+      "finish_nm": 7.7331,
+      "range_reduction_pct": 14.076667,
+      "climb_ft_11_to_1031": 310.855101,
+      "grid": {
+        "ground_axis": [
+          731,
+          741,
+          761
+        ],
+        "air_axis": [
+          961
+        ],
+        "air_upwind": [
+          981
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 41.025566
+      },
+      "intersection": {
+        "ground_axis": [
+          731,
+          741,
+          761
+        ],
+        "air_axis": [
+          961
+        ],
+        "air_upwind": [
+          981
+        ],
+        "air_min_midpoint": 956,
+        "air_min_kt": 41.042722
+      },
+      "max_range_difference_nm": 0.000102
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -30,
+      "offset_deg": 5,
+      "finish_nm": 7.8282,
+      "range_reduction_pct": 13.02,
+      "climb_ft_11_to_1031": 292.671958,
+      "grid": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 876,
+        "air_min_kt": 10.560219
+      },
+      "intersection": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 876,
+        "air_min_kt": 10.483566
+      },
+      "max_range_difference_nm": 0.000222
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -30,
+      "offset_deg": 10,
+      "finish_nm": 7.6951,
+      "range_reduction_pct": 14.498889,
+      "climb_ft_11_to_1031": 319.180098,
+      "grid": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          891,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          921
+        ],
+        "air_min_midpoint": 896,
+        "air_min_kt": 20.881392
+      },
+      "intersection": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          891,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          921
+        ],
+        "air_min_midpoint": 896,
+        "air_min_kt": 20.9265
+      },
+      "max_range_difference_nm": 0.000176
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -30,
+      "offset_deg": 15,
+      "finish_nm": 7.5898,
+      "range_reduction_pct": 15.668889,
+      "climb_ft_11_to_1031": 340.17226,
+      "grid": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          931
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 936,
+        "air_min_kt": 30.721803
+      },
+      "intersection": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 936,
+        "air_min_kt": 31.05939
+      },
+      "max_range_difference_nm": 0.000224
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -30,
+      "offset_deg": 20,
+      "finish_nm": 7.5038,
+      "range_reduction_pct": 16.624444,
+      "climb_ft_11_to_1031": 357.342687,
+      "grid": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          981
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 40.81759
+      },
+      "intersection": {
+        "ground_axis": [
+          711
+        ],
+        "air_axis": [
+          951
+        ],
+        "air_upwind": [
+          981
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 41.100993
+      },
+      "max_range_difference_nm": 0.000445
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -25,
+      "offset_deg": 5,
+      "finish_nm": 7.5294,
+      "range_reduction_pct": 16.34,
+      "climb_ft_11_to_1031": 353.066089,
+      "grid": {
+        "ground_axis": [
+          691
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 876,
+        "air_min_kt": 10.599495
+      },
+      "intersection": {
+        "ground_axis": [
+          691
+        ],
+        "air_axis": [
+          881
+        ],
+        "air_upwind": [
+          881
+        ],
+        "air_min_midpoint": 876,
+        "air_min_kt": 10.527269
+      },
+      "max_range_difference_nm": 0.000434
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -25,
+      "offset_deg": 10,
+      "finish_nm": 7.4435,
+      "range_reduction_pct": 17.294444,
+      "climb_ft_11_to_1031": 370.109835,
+      "grid": {
+        "ground_axis": [
+          691
+        ],
+        "air_axis": [
+          891,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          921
+        ],
+        "air_min_midpoint": 916,
+        "air_min_kt": 20.658866
+      },
+      "intersection": {
+        "ground_axis": [
+          691
+        ],
+        "air_axis": [
+          891,
+          911,
+          921
+        ],
+        "air_upwind": [
+          901,
+          911,
+          921
+        ],
+        "air_min_midpoint": 916,
+        "air_min_kt": 20.84713
+      },
+      "max_range_difference_nm": 0.00038
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -25,
+      "offset_deg": 15,
+      "finish_nm": 7.373,
+      "range_reduction_pct": 18.077778,
+      "climb_ft_11_to_1031": 384.095984,
+      "grid": {
+        "ground_axis": [
+          691
+        ],
+        "air_axis": [
+          901,
+          911,
+          931
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 926,
+        "air_min_kt": 31.204169
+      },
+      "intersection": {
+        "ground_axis": [
+          691
+        ],
+        "air_axis": [
+          901,
+          911,
+          931
+        ],
+        "air_upwind": [
+          951
+        ],
+        "air_min_midpoint": 906,
+        "air_min_kt": 31.058716
+      },
+      "max_range_difference_nm": 0.000268
+    },
+    {
+      "start_nm": 9,
+      "wind_from_deg": -25,
+      "offset_deg": 20,
+      "finish_nm": 7.3129,
+      "range_reduction_pct": 18.745556,
+      "climb_ft_11_to_1031": 396.037361,
+      "grid": {
+        "ground_axis": [
+          691
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          971
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 40.645138
+      },
+      "intersection": {
+        "ground_axis": [
+          691
+        ],
+        "air_axis": [
+          941
+        ],
+        "air_upwind": [
+          971
+        ],
+        "air_min_midpoint": 946,
+        "air_min_kt": 41.056627
+      },
+      "max_range_difference_nm": 0.00024
+    }
+  ]
+}

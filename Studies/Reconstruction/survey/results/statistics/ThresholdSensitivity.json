@@ -1,0 +1,2326 @@
+{
+  "completed_scene_count": 450,
+  "scope": "Complete 450-cell primary protocol grid; historical protocol inventories are provenance, not missing final cells.",
+  "complete_primary_protocol": true,
+  "meaning": "CHOSEN DESCRIPTIVE BENCHMARKS, NOT calibrated compatibility/exclusion thresholds. Counts depend on searched grid, nuisance settings, candidate selection and convergence. No model probabilities or independent-trial rates.",
+  "axes": {
+    "motion": "RMS of 2D endpoint error over all8120accepted patch matches (both fit and repeatedly inspected excluded blocks)",
+    "hud": "Fraction of selected HUD training samples inside bins plus existing0.01degree tolerance; not independent telemetry updates",
+    "shape": "RMS of full207point chord-aligned source versus model registered centerpath, no scale; derived from sameclouds"
+  },
+  "rows": [
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 2.0,
+      "hud_training_bin_fraction_min": 0.9,
+      "geometry_fullpath_rms_max_px": 10.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 2.0,
+      "hud_training_bin_fraction_min": 0.9,
+      "geometry_fullpath_rms_max_px": 25.0,
+      "eligible_physical_count": 450,
+      "pass_count": 2,
+      "passing_cells": [
+        "matchedlhs01_r20_turn_smooth6",
+        "matchedlhs01_r32_turn_smooth6"
+      ],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 1,
+          "passing_ranges_nm": [
+            32
+          ]
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        }
+      },
+      "all_local_rms_max_px": 2.0,
+      "hud_training_bin_fraction_min": 0.9,
+      "geometry_fullpath_rms_max_px": 50.0,
+      "eligible_physical_count": 450,
+      "pass_count": 7,
+      "passing_cells": [
+        "matchedlhs01_r20_turn_smooth6",
+        "matchedlhs01_r32_turn_smooth6",
+        "matchedlhs02_r32_turn_smooth6",
+        "nominal_r20_turn_smooth6",
+        "nominal_r32_turn_smooth6",
+        "zerowind_r20_turn_smooth6",
+        "zerowind_r32_turn_smooth6"
+      ],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 7,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 2.0,
+      "hud_training_bin_fraction_min": 0.95,
+      "geometry_fullpath_rms_max_px": 10.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 2.0,
+      "hud_training_bin_fraction_min": 0.95,
+      "geometry_fullpath_rms_max_px": 25.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 2.0,
+      "hud_training_bin_fraction_min": 0.95,
+      "geometry_fullpath_rms_max_px": 50.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 2.0,
+      "hud_training_bin_fraction_min": 1.0,
+      "geometry_fullpath_rms_max_px": 10.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 2.0,
+      "hud_training_bin_fraction_min": 1.0,
+      "geometry_fullpath_rms_max_px": 25.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 2.0,
+      "hud_training_bin_fraction_min": 1.0,
+      "geometry_fullpath_rms_max_px": 50.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 3.0,
+      "hud_training_bin_fraction_min": 0.9,
+      "geometry_fullpath_rms_max_px": 10.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 3.0,
+      "hud_training_bin_fraction_min": 0.9,
+      "geometry_fullpath_rms_max_px": 25.0,
+      "eligible_physical_count": 450,
+      "pass_count": 2,
+      "passing_cells": [
+        "matchedlhs01_r20_turn_smooth6",
+        "matchedlhs01_r32_turn_smooth6"
+      ],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            32
+          ]
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        }
+      },
+      "all_local_rms_max_px": 3.0,
+      "hud_training_bin_fraction_min": 0.9,
+      "geometry_fullpath_rms_max_px": 50.0,
+      "eligible_physical_count": 450,
+      "pass_count": 8,
+      "passing_cells": [
+        "matchedlhs01_r20_turn_smooth6",
+        "matchedlhs01_r32_turn_smooth6",
+        "matchedlhs02_r32_constant_vector",
+        "matchedlhs02_r32_turn_smooth6",
+        "nominal_r20_turn_smooth6",
+        "nominal_r32_turn_smooth6",
+        "zerowind_r20_turn_smooth6",
+        "zerowind_r32_turn_smooth6"
+      ],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 1,
+          "passing_ranges_nm": [
+            32
+          ]
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 7,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 3.0,
+      "hud_training_bin_fraction_min": 0.95,
+      "geometry_fullpath_rms_max_px": 10.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 3.0,
+      "hud_training_bin_fraction_min": 0.95,
+      "geometry_fullpath_rms_max_px": 25.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 3.0,
+      "hud_training_bin_fraction_min": 0.95,
+      "geometry_fullpath_rms_max_px": 50.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 3.0,
+      "hud_training_bin_fraction_min": 1.0,
+      "geometry_fullpath_rms_max_px": 10.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 3.0,
+      "hud_training_bin_fraction_min": 1.0,
+      "geometry_fullpath_rms_max_px": 25.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 3.0,
+      "hud_training_bin_fraction_min": 1.0,
+      "geometry_fullpath_rms_max_px": 50.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 5.0,
+      "hud_training_bin_fraction_min": 0.9,
+      "geometry_fullpath_rms_max_px": 10.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 5.0,
+      "hud_training_bin_fraction_min": 0.9,
+      "geometry_fullpath_rms_max_px": 25.0,
+      "eligible_physical_count": 450,
+      "pass_count": 2,
+      "passing_cells": [
+        "matchedlhs01_r20_turn_smooth6",
+        "matchedlhs01_r32_turn_smooth6"
+      ],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            32
+          ]
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 2,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        }
+      },
+      "all_local_rms_max_px": 5.0,
+      "hud_training_bin_fraction_min": 0.9,
+      "geometry_fullpath_rms_max_px": 50.0,
+      "eligible_physical_count": 450,
+      "pass_count": 8,
+      "passing_cells": [
+        "matchedlhs01_r20_turn_smooth6",
+        "matchedlhs01_r32_turn_smooth6",
+        "matchedlhs02_r32_constant_vector",
+        "matchedlhs02_r32_turn_smooth6",
+        "nominal_r20_turn_smooth6",
+        "nominal_r32_turn_smooth6",
+        "zerowind_r20_turn_smooth6",
+        "zerowind_r32_turn_smooth6"
+      ],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 1,
+          "passing_ranges_nm": [
+            32
+          ]
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 7,
+          "passing_ranges_nm": [
+            20,
+            32
+          ]
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 5.0,
+      "hud_training_bin_fraction_min": 0.95,
+      "geometry_fullpath_rms_max_px": 10.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 5.0,
+      "hud_training_bin_fraction_min": 0.95,
+      "geometry_fullpath_rms_max_px": 25.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 5.0,
+      "hud_training_bin_fraction_min": 0.95,
+      "geometry_fullpath_rms_max_px": 50.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 5.0,
+      "hud_training_bin_fraction_min": 1.0,
+      "geometry_fullpath_rms_max_px": 10.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 5.0,
+      "hud_training_bin_fraction_min": 1.0,
+      "geometry_fullpath_rms_max_px": 25.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    },
+    {
+      "by_nuisance_profile": {
+        "matchedlhs00": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs01": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "matchedlhs02": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "nominal": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "zerowind": {
+          "eligible_count": 90,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      },
+      "all_local_rms_max_px": 5.0,
+      "hud_training_bin_fraction_min": 1.0,
+      "geometry_fullpath_rms_max_px": 50.0,
+      "eligible_physical_count": 450,
+      "pass_count": 0,
+      "passing_cells": [],
+      "by_family_camera": {
+        "constant/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "constant/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "turn/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/vector": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/bankpitch": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        },
+        "stop_climb/smooth6": {
+          "eligible_count": 50,
+          "pass_count": 0,
+          "passing_ranges_nm": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "Gallaudet.pdf": {
+    "url": "https://oversight.house.gov/wp-content/uploads/2024/11/Updated-Testimony-Gallaudet.pdf",
+    "final_url": "https://oversight.house.gov/wp-content/uploads/2024/11/Updated-Testimony-Gallaudet.pdf",
+    "utc": "2026-12-21T19:32:26.585894+00:00",
+    "size": 221590,
+    "sha256": "89127458a642a04a7bcfba2aad34b71f4b898bf064522c007d72bea78b351bb9"
+  },
+  "GoFast-archive.pdf": {
+    "url": "https://www.uap-archive.org/uap/docs/aaro-gofast-case-resolution.pdf",
+    "final_url": "https://www.uap-archive.org/uap/docs/aaro-gofast-case-resolution.pdf",
+    "utc": "2026-12-21T19:32:26.674993+00:00",
+    "size": 2227770,
+    "sha256": "e18c3e6bd8ba94e96e0bb77160134ff01d3978f595d3b425ecb4ebd8523cc834"
+  },
+  "NASA.pdf": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+    "final_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+    "utc": "2026-12-21T19:32:26.618114+00:00",
+    "size": 9637265,
+    "sha256": "52487de0c36317b728c6d4aece9fb82040e4fae2b19bda8d9b9d69c06d5a123c"
+  },
+  "Senate.pdf": {
+    "url": "https://www.armed-services.senate.gov/imo/media/doc/aaro_slides.pdf",
+    "final_url": "https://www.armed-services.senate.gov/imo/media/doc/aaro_slides.pdf",
+    "utc": "2026-12-21T19:33:25.893650+00:00",
+    "size": 1116235,
+    "sha256": "cd5575fe53353e300790835357b7e672a3374abc7895cdb8160cdc75dd0f770b"
+  },
+  "SenateCases.pdf": {
+    "url": "https://www.armed-services.senate.gov/imo/media/doc/aaro_case_slides.pdf",
+    "final_url": "https://www.armed-services.senate.gov/imo/media/doc/aaro_case_slides.pdf",
+    "utc": "2026-12-21T19:33:25.928757+00:00",
+    "size": 1359697,
+    "sha256": "8c3e2143cfd630a3664be7c2e89bb7d5d71ee00cd18edaf6ccb31ff38a322652"
+  },
+  "RangeFouler.pdf": {
+    "url": "https://documents3.theblackvault.com/documents/navy/RFReportsRedacted(202301).pdf",
+    "final_url": "https://documents3.theblackvault.com/documents/navy/RFReportsRedacted(202301).pdf",
+    "utc": "2026-12-21T19:11:10.040354+00:00",
+    "size": 8184522,
+    "sha256": "e4989365a58c25528a25f9264b9f3c9880b5972b0aec451d1349fc353633d1f9"
+  },
+  "Brief.pdf": {
+    "url": "https://documents2.theblackvault.com/documents/navy/DON-NAVY-2022-001613.pdf",
+    "final_url": "https://documents2.theblackvault.com/documents/navy/DON-NAVY-2022-001613.pdf",
+    "utc": "2026-12-21T19:10:57.175437+00:00",
+    "size": 879794,
+    "sha256": "f9b734d897bf36c5b35a35c2e4fce0a371b88e1dfb51027778e81e7b010d43c1"
+  }
+}

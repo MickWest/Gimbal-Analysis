@@ -1,0 +1,40 @@
+{
+  "Gimbal-Katana": {
+    "question": "Does the cloud panorama require a downward pan?",
+    "result": "The same cloud matches give a drop of 0.361° or 0.035° depending on how the images are leveled.",
+    "evidence": {
+      "results/paths.csv": "aeb78c01fdda80565026a3caa56b9fe98c363d8e6dbc87436afda58cdae31d0e",
+      "results/orientation_paths.csv": "04366ca38b34d60e1377d459b05cc0fa810be142fa5abdd458dc0c7907448055"
+    },
+    "directory": "Studies/Katana"
+  },
+  "Gimbal-Reconstruction": {
+    "question": "Does the long rotation coincide with a vertical U-turn?",
+    "result": "A nearby model slows during the rotation. The timing depends on how speed is averaged. A turn starting at 32 nautical miles fits both cloud measures better than nearby reversals in all 45 comparisons. Every reversal fit reached a parameter limit, so the comparison cannot rule out reversals.",
+    "evidence": {
+      "timing/results/model.csv": "4eb74c74081125555e6c9590a0676fd889e3e7c334a74498d19cd7481398e02b",
+      "results/comparison.json": "4cd15d510672c7d3cfd9ca15999554f08122cfb3cb6e9a6b5c4f6480d41e7466",
+      "data/axis.csv": "c05b835875d0bcf158612839f7383ca130ba1230733ba07a757c9e95f09fea8b"
+    },
+    "directory": "Studies/Reconstruction"
+  },
+  "Gimbal-Rotation": {
+    "question": "Do the pixels rule out rotating glare?",
+    "result": "The long axis turns about 65° in the third change. The measured angle alone cannot distinguish a rotating source from an optical effect.",
+    "evidence": {
+      "results/axis.csv": "c05b835875d0bcf158612839f7383ca130ba1230733ba07a757c9e95f09fea8b",
+      "results/summary.json": "ddbdccbef77194749d1929fa22d689fbc2976b6e35198c135c5f208386f826e5"
+    },
+    "directory": "Studies/Rotation"
+  },
+  "Gimbal-IB6830-Attenuation": {
+    "question": "Was the air unusually favorable to seeing the known airliner?",
+    "result": "The modeled clear air passed a smaller fraction of the signal on the IB6830 paths than on the Gimbal paths at 32 nautical miles.",
+    "commit": "207ec50b37659af2457e29f902be7fdbdc65c71e",
+    "evidence": {
+      "results/clouds_contrails.json": "1a3cd7683dc498fc4cc4ecda71163e8a92c2870c78fea297366877c951a72fc3",
+      "results/paths.json": "331341a44d35853243a8f58c386a178b42c6b673f1669da02da4684933974b56"
+    },
+    "directory": "data/IB6830"
+  }
+}

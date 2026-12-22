@@ -1,0 +1,179 @@
+{
+  "edit_turn_zero": {
+    "angle_deg": [
+      160,
+      170,
+      217
+    ],
+    "angle_26": [
+      161,
+      170,
+      218
+    ],
+    "angle_50": [
+      160,
+      173,
+      217
+    ]
+  },
+  "edit_medians": {
+    "130": {
+      "seconds": 4.33333,
+      "red_peak_y": 320.5,
+      "patch_y": 353.65657,
+      "patch_y_26": 353.53571,
+      "patch_y_50": 353.66393,
+      "left_luma": 319.99071,
+      "right_luma": 319.72057,
+      "arms_luma": 319.83541,
+      "arms_green": 319.73908,
+      "gap": 33.73399
+    },
+    "150": {
+      "seconds": 5.0,
+      "red_peak_y": 320.5,
+      "patch_y": 352.62264,
+      "patch_y_26": 352.4878,
+      "patch_y_50": 352.6281,
+      "left_luma": 319.5845,
+      "right_luma": 319.10035,
+      "arms_luma": 319.32557,
+      "arms_green": 319.17643,
+      "gap": 33.43052
+    },
+    "160": {
+      "seconds": 5.33333,
+      "red_peak_y": 320.5,
+      "patch_y": 351.65385,
+      "patch_y_26": 351.6,
+      "patch_y_50": 351.76724,
+      "left_luma": 319.72439,
+      "right_luma": 319.14233,
+      "arms_luma": 319.42156,
+      "arms_green": 319.59138,
+      "gap": 32.30618
+    },
+    "162": {
+      "seconds": 5.4,
+      "red_peak_y": 320.5,
+      "patch_y": 351.65385,
+      "patch_y_26": 351.6,
+      "patch_y_50": 351.76724,
+      "left_luma": 319.69742,
+      "right_luma": 319.12435,
+      "arms_luma": 319.41089,
+      "arms_green": 319.4364,
+      "gap": 32.30618
+    },
+    "185": {
+      "seconds": 6.16667,
+      "red_peak_y": 320.5,
+      "patch_y": 351.06593,
+      "patch_y_26": 351.05333,
+      "patch_y_50": 351.0625,
+      "left_luma": 317.91612,
+      "right_luma": 318.12911,
+      "arms_luma": 318.04785,
+      "arms_green": 317.96784,
+      "gap": 32.90172
+    },
+    "217": {
+      "seconds": 7.23333,
+      "red_peak_y": 320.5,
+      "patch_y": 349.62637,
+      "patch_y_26": 349.45714,
+      "patch_y_50": 349.47664,
+      "left_luma": 315.01796,
+      "right_luma": 315.06425,
+      "arms_luma": 315.03744,
+      "arms_green": 315.06338,
+      "gap": 34.58569
+    },
+    "220": {
+      "seconds": 7.33333,
+      "red_peak_y": 320.5,
+      "patch_y": 349.62637,
+      "patch_y_26": 349.35211,
+      "patch_y_50": 349.47222,
+      "left_luma": 315.01702,
+      "right_luma": 315.02057,
+      "arms_luma": 315.01879,
+      "arms_green": 315.04818,
+      "gap": 34.58569
+    },
+    "237": {
+      "seconds": 7.9,
+      "red_peak_y": 320.5,
+      "patch_y": 348.83333,
+      "patch_y_26": 348.875,
+      "patch_y_50": 348.85981,
+      "left_luma": 314.13813,
+      "right_luma": 314.84139,
+      "arms_luma": 314.48605,
+      "arms_green": 314.46279,
+      "gap": 34.34729
+    }
+  },
+  "paper": {
+    "low_label": 281,
+    "gain_ft": 38.58243,
+    "fixed_el_gain_ft": 36.46249
+  },
+  "linear_depth": {
+    "min_ground_along_kt": 50.98127,
+    "min_air_along_kt": 166.89237,
+    "gain_ft": 14.60176
+  },
+  "projected": {
+    "leveled_turn_zero": [
+      867,
+      888,
+      926
+    ],
+    "center_up": 2.98738,
+    "ring_up": 7.5169,
+    "arms_10_up": 5.37269,
+    "arms_up": 5.36855,
+    "left_up": 5.36682,
+    "right_up": 5.37027,
+    "arms_20_up": 5.36519,
+    "patch_10_up": 2.35951,
+    "patch_up": 2.63907,
+    "patch_x": -99.38733,
+    "patch_30_up": 2.45517,
+    "gap": 2.72948,
+    "arms_relative_center": 2.38117,
+    "gain_ft": 39.8265,
+    "fixed_el_ft": 37.93641,
+    "angle_ft": 1.89009,
+    "linear_gain_ft": 14.88702,
+    "level_opening_m": 16.60414,
+    "tilt_to_flatten_patch_deg": 1.52104
+  },
+  "additive": {
+    "leveled_turn_zero": [
+      867,
+      888,
+      926
+    ],
+    "center_up": 3.14596,
+    "ring_up": 7.76019,
+    "arms_10_up": 5.6151,
+    "arms_up": 5.61082,
+    "left_up": 5.7482,
+    "right_up": 5.47343,
+    "arms_20_up": 5.6073,
+    "patch_10_up": 2.52475,
+    "patch_up": 2.80421,
+    "patch_x": -99.01175,
+    "patch_30_up": 2.62016,
+    "gap": 2.80661,
+    "arms_relative_center": 2.46485,
+    "gain_ft": 46.02594,
+    "fixed_el_ft": 44.03464,
+    "angle_ft": 1.9913,
+    "linear_gain_ft": 17.08428,
+    "level_opening_m": 15.06898,
+    "tilt_to_flatten_patch_deg": 1.6223
+  }
+}

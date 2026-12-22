@@ -1,0 +1,516 @@
+cue,seconds,chapter,ids
+1,0.72,Introduction,C01
+2,3.64,Introduction,C01
+3,6.599,Introduction,C01 C02
+4,9.199,Introduction,C01 C02
+5,12.08,Introduction,C02
+6,13.279,Introduction,C03
+7,16.239,Introduction,C03
+8,20.559,Introduction,C03
+9,22.92,Introduction,C03
+10,25.8,Introduction,C04
+11,28.12,Introduction,C04
+12,31.16,Introduction,C04
+13,34.0,Overview,C04
+14,35.64,Overview,C04
+15,38.359,Overview,C04
+16,41.759,Overview,C04
+17,44.52,Overview,C04
+18,46.479,Overview,C04
+19,49.479,Overview,C04
+20,51.84,Overview,C04
+21,54.039,Overview,C04
+22,56.88,Overview,C04a
+23,59.719,Overview,C04a
+24,62.0,Overview,C04a
+25,64.079,Overview,C04a
+26,66.4,Overview,C04a
+27,69.2,Overview,C04 C50
+28,71.319,Overview,C04 C50
+29,73.599,Overview,C04 C50
+30,75.84,Overview,C04 C50
+31,78.68,Overview,C04 C50
+32,81.76,Overview,C04 C50
+33,83.959,Overview,C04 C50
+34,86.519,Overview,C04 C50
+35,88.719,Overview,C04 C50
+36,91.4,"The ""Distant Jet"" Theory",C04a
+37,93.799,"The ""Distant Jet"" Theory",C04a
+38,96.12,"The ""Distant Jet"" Theory",C04a
+39,98.75999999999999,"The ""Distant Jet"" Theory",C04a
+40,101.2,"The ""Distant Jet"" Theory",C04a C04b V01 V02
+41,104.07900000000001,"The ""Distant Jet"" Theory",C04b V01 V02
+42,106.75999999999999,"The ""Distant Jet"" Theory",C04b V01 V02
+43,109.12,"The ""Distant Jet"" Theory",C04b V01 V02
+44,113.12,"The ""Distant Jet"" Theory",C04b V01 V02
+45,116.2,"The ""Distant Jet"" Theory",C04b V01 V02
+46,118.959,"The ""Distant Jet"" Theory",C04b V01 V02 C13
+47,121.56,"The ""Distant Jet"" Theory",C13
+48,123.879,"The ""Distant Jet"" Theory",C13
+49,127.0,"The ""Distant Jet"" Theory",C13
+50,130.24,"The ""Distant Jet"" Theory",C13 C05
+51,133.439,Context Ignored by Skeptics,C05
+52,136.12,Context Ignored by Skeptics,C05
+53,139.039,Context Ignored by Skeptics,C05 C06
+54,141.639,Context Ignored by Skeptics,C05 C06
+55,144.039,Context Ignored by Skeptics,C13 C07
+56,146.12,Context Ignored by Skeptics,C13 C07
+57,149.039,Context Ignored by Skeptics,C07
+58,151.599,Context Ignored by Skeptics,C07 C08
+59,154.199,Context Ignored by Skeptics,C07 C08
+60,157.31900000000002,Context Ignored by Skeptics,C08 V03
+61,160.4,Context Ignored by Skeptics,C08 V03
+62,162.96,Context Ignored by Skeptics,C08 V03
+63,166.24,Context Ignored by Skeptics,C13 C09
+64,168.36,Context Ignored by Skeptics,C13 C09
+65,170.639,Context Ignored by Skeptics,C13 C09
+66,173.84,Context Ignored by Skeptics,C13 C09 V04
+67,176.52,Context Ignored by Skeptics,C09 V04
+68,179.75900000000001,Context Ignored by Skeptics,C09 V04
+69,182.36,Context Ignored by Skeptics,C09 V04
+70,185.479,Context Ignored by Skeptics,C13 C09 V04 C10 E01
+71,188.8,Context Ignored by Skeptics,C13 C10 E01
+72,191.24,Context Ignored by Skeptics,C13 C10 E01
+73,194.159,Context Ignored by Skeptics,C10 E01
+74,196.639,Context Ignored by Skeptics,C10 E01
+75,199.8,Context Ignored by Skeptics,C13 C10 E01 C11
+76,202.719,Context Ignored by Skeptics,C13 C11
+77,204.47899999999998,Context Ignored by Skeptics,C11
+78,207.24,Context Ignored by Skeptics,C11
+79,209.719,Context Ignored by Skeptics,C11
+80,211.719,Context Ignored by Skeptics,C11
+81,214.039,Context Ignored by Skeptics,C11
+82,215.84,Context Ignored by Skeptics,C11 C12
+83,218.24,Context Ignored by Skeptics,C12
+84,220.47899999999998,Context Ignored by Skeptics,C12
+85,223.719,Context Ignored by Skeptics,C04
+86,225.91899999999998,Context Ignored by Skeptics,C04
+87,228.75900000000001,Context Ignored by Skeptics,C04
+88,233.159,"Falsifying the ""Distant Jet"" Theory",C14
+89,235.68,"Falsifying the ""Distant Jet"" Theory",C14
+90,237.719,"Falsifying the ""Distant Jet"" Theory",C14
+91,240.52,"Falsifying the ""Distant Jet"" Theory",C14
+92,242.199,"Falsifying the ""Distant Jet"" Theory",C14
+93,244.96,"Falsifying the ""Distant Jet"" Theory",C14
+94,247.719,"Falsifying the ""Distant Jet"" Theory",C14
+95,250.879,"Falsifying the ""Distant Jet"" Theory",C14
+96,252.28,"Falsifying the ""Distant Jet"" Theory",C15
+97,255.039,"Falsifying the ""Distant Jet"" Theory",C15
+98,257.92,"Falsifying the ""Distant Jet"" Theory",C15
+99,260.358,"Falsifying the ""Distant Jet"" Theory",C15
+100,261.839,"Falsifying the ""Distant Jet"" Theory",C15
+101,263.68,"Falsifying the ""Distant Jet"" Theory",C15 C16
+102,266.839,"Falsifying the ""Distant Jet"" Theory",C16
+103,269.399,"Falsifying the ""Distant Jet"" Theory",C16
+104,272.56,"Falsifying the ""Distant Jet"" Theory",C16
+105,275.92,"Falsifying the ""Distant Jet"" Theory",C16
+106,280.639,"Falsifying the ""Distant Jet"" Theory",C17
+107,283.079,"Falsifying the ""Distant Jet"" Theory",C17
+108,285.6,"Falsifying the ""Distant Jet"" Theory",C17
+109,287.959,"Falsifying the ""Distant Jet"" Theory",C17
+110,290.199,"Falsifying the ""Distant Jet"" Theory",C17 C18
+111,294.04,"Falsifying the ""Distant Jet"" Theory",C18
+112,297.92,"Falsifying the ""Distant Jet"" Theory",C18
+113,300.639,"Falsifying the ""Distant Jet"" Theory",C18 C19
+114,302.0,"Falsifying the ""Distant Jet"" Theory",C19
+115,304.639,"Falsifying the ""Distant Jet"" Theory",C19 C20
+116,308.319,"Falsifying the ""Distant Jet"" Theory",C20
+117,311.639,"Falsifying the ""Distant Jet"" Theory",C20
+118,313.879,"Falsifying the ""Distant Jet"" Theory",C20
+119,316.8,"Falsifying the ""Distant Jet"" Theory",C18
+120,318.959,"Falsifying the ""Distant Jet"" Theory",C18
+121,321.839,"Falsifying the ""Distant Jet"" Theory",C18
+122,324.16,"Falsifying the ""Distant Jet"" Theory",C21
+123,326.6,"Falsifying the ""Distant Jet"" Theory",C21
+124,329.16,"Falsifying the ""Distant Jet"" Theory",C21
+125,331.959,"Falsifying the ""Distant Jet"" Theory",C21
+126,334.639,"Falsifying the ""Distant Jet"" Theory",C18 C21
+127,337.319,"Falsifying the ""Distant Jet"" Theory",C18
+128,339.04,"Falsifying the ""Distant Jet"" Theory",C18
+129,341.279,"Falsifying the ""Distant Jet"" Theory",C18 C22
+130,343.839,"Falsifying the ""Distant Jet"" Theory",C18 C22
+131,347.279,"Falsifying the ""Distant Jet"" Theory",C22
+132,349.959,"Falsifying the ""Distant Jet"" Theory",C22
+133,353.15999999999997,"Falsifying the ""Distant Jet"" Theory",C22
+134,355.399,"Falsifying the ""Distant Jet"" Theory",C22
+135,357.439,"Falsifying the ""Distant Jet"" Theory",C22 C23
+136,360.16,"Falsifying the ""Distant Jet"" Theory",C23
+137,363.12,"Falsifying the ""Distant Jet"" Theory",C23
+138,365.519,"Falsifying the ""Distant Jet"" Theory",C23
+139,368.199,"Falsifying the ""Distant Jet"" Theory",C21 C22 C23
+140,370.839,"Falsifying the ""Distant Jet"" Theory",C21 C22 C23
+141,373.0,"Falsifying the ""Distant Jet"" Theory",C21 C22 C23
+142,376.439,"Falsifying the ""Distant Jet"" Theory",C22 C23
+143,378.6,"Falsifying the ""Distant Jet"" Theory",C22 C23
+144,380.8,"Falsifying the ""Distant Jet"" Theory",C22 C23
+145,381.879,"Falsifying the ""Distant Jet"" Theory",C22 C23
+146,383.92,"Falsifying the ""Distant Jet"" Theory",C22 C23
+147,387.24,"Falsifying the ""Distant Jet"" Theory",C22 C23
+148,389.319,"Falsifying the ""Distant Jet"" Theory",C23
+149,391.8,"Falsifying the ""Distant Jet"" Theory",C23
+150,395.04,The Radar Tracks,C24
+151,397.56,The Radar Tracks,C24
+152,399.519,The Radar Tracks,C24
+153,401.519,The Radar Tracks,C24
+154,404.639,The Radar Tracks,C24
+155,407.24,The Radar Tracks,C24 V05
+156,410.36,The Radar Tracks,C24 V05
+157,412.639,The Radar Tracks,C24 V05
+158,416.12,The Radar Tracks,V05
+159,418.319,The Radar Tracks,V05
+160,421.92,The Radar Tracks,V05
+161,424.56,The Radar Tracks,V05 C25
+162,427.519,The Radar Tracks,C25
+163,431.279,The Radar Tracks,C25
+164,435.319,The Radar Tracks,C25 C26
+165,437.439,The Radar Tracks,C26
+166,440.519,The Radar Tracks,C26
+167,443.04,The Radar Tracks,C26
+168,445.72,The Radar Tracks,C27
+169,449.279,3D Flight Path Reconstructions,C27
+170,452.639,3D Flight Path Reconstructions,C27
+171,454.8,3D Flight Path Reconstructions,C27
+172,457.04,3D Flight Path Reconstructions,C27 C28
+173,461.24,3D Flight Path Reconstructions,C28
+174,463.279,3D Flight Path Reconstructions,C28
+175,466.24,3D Flight Path Reconstructions,C28 C29
+176,468.92,3D Flight Path Reconstructions,C29
+177,471.079,3D Flight Path Reconstructions,C29
+178,473.04,3D Flight Path Reconstructions,C29
+179,475.56,3D Flight Path Reconstructions,C29
+180,478.15999999999997,3D Flight Path Reconstructions,C29
+181,480.0,3D Flight Path Reconstructions,C29
+182,482.439,3D Flight Path Reconstructions,C27 C29
+183,484.959,3D Flight Path Reconstructions,C27
+184,487.079,3D Flight Path Reconstructions,C27
+185,489.8,3D Flight Path Reconstructions,C27
+186,492.079,3D Flight Path Reconstructions,C27 C30 E09
+187,493.92,3D Flight Path Reconstructions,C30 E09
+188,496.68,3D Flight Path Reconstructions,C30 E09 C31
+189,498.36,3D Flight Path Reconstructions,E09 C31
+190,501.36,3D Flight Path Reconstructions,E09 C31
+191,503.959,3D Flight Path Reconstructions,E09 C31
+192,505.759,3D Flight Path Reconstructions,E09 C31 C32
+193,508.16,3D Flight Path Reconstructions,E09 C32
+194,510.759,3D Flight Path Reconstructions,C04 E09 C32
+195,514.918,3D Flight Path Reconstructions,C04 C18 C19
+196,517.559,3D Flight Path Reconstructions,C04 C18 C19
+197,520.399,3D Flight Path Reconstructions,C04 C19
+198,523.36,3D Flight Path Reconstructions,C04 C19
+199,526.32,3D Flight Path Reconstructions,C04 C19
+200,528.399,3D Flight Path Reconstructions,C04
+201,531.2,3D Flight Path Reconstructions,C04 C27
+202,533.039,3D Flight Path Reconstructions,C27
+203,535.72,3D Flight Path Reconstructions,C27
+204,538.96,3D Flight Path Reconstructions,C27
+205,542.48,3D Flight Path Reconstructions,C27
+206,545.36,3D Flight Path Reconstructions,C27
+207,547.96,3D Flight Path Reconstructions,C27 C29
+208,550.48,3D Flight Path Reconstructions,C29
+209,552.96,3D Flight Path Reconstructions,C29
+210,554.2,3D Flight Path Reconstructions,C23 C29
+211,556.919,3D Flight Path Reconstructions,C23 C29
+212,560.12,3D Flight Path Reconstructions,C23 C29
+213,563.32,3D Flight Path Reconstructions,C23 C28 C29
+214,566.36,3D Flight Path Reconstructions,C28 C29
+215,569.159,3D Flight Path Reconstructions,C28
+216,571.96,3D Flight Path Reconstructions,C28
+217,574.84,3D Flight Path Reconstructions,C28
+218,577.759,3D Flight Path Reconstructions,C28 C31
+219,580.32,3D Flight Path Reconstructions,C30 C31
+220,583.32,3D Flight Path Reconstructions,C30 C31
+221,585.48,3D Flight Path Reconstructions,C30 C31
+222,587.879,3D Flight Path Reconstructions,C31 C32
+223,591.2,3D Flight Path Reconstructions,C32
+224,593.039,3D Flight Path Reconstructions,C32
+225,597.279,Why is the Video So Perplexing?,C04a
+226,599.32,Why is the Video So Perplexing?,C04a
+227,602.559,Why is the Video So Perplexing?,C04a
+228,605.559,Why is the Video So Perplexing?,C04a
+229,608.48,Why is the Video So Perplexing?,C04a C33
+230,611.48,Why is the Video So Perplexing?,C33
+231,613.559,Why is the Video So Perplexing?,C33
+232,616.48,Why is the Video So Perplexing?,C33
+233,618.36,Why is the Video So Perplexing?,C33
+234,621.159,Why is the Video So Perplexing?,C33
+235,623.799,Why is the Video So Perplexing?,C33
+236,626.08,Why is the Video So Perplexing?,C33
+237,629.0,Why is the Video So Perplexing?,C33
+238,630.679,Why is the Video So Perplexing?,C33
+239,633.559,Why is the Video So Perplexing?,C33 C34
+240,635.679,Why is the Video So Perplexing?,C34
+241,637.6,Why is the Video So Perplexing?,C34
+242,640.48,Why is the Video So Perplexing?,C34
+243,642.72,Why is the Video So Perplexing?,C34
+244,645.559,Why is the Video So Perplexing?,C34
+245,647.48,Why is the Video So Perplexing?,C34
+246,650.32,Why is the Video So Perplexing?,C34 C35 V06 V07
+247,652.399,Why is the Video So Perplexing?,C35 V06 V07
+248,654.559,Why is the Video So Perplexing?,C35 V06 V07
+249,657.159,Why is the Video So Perplexing?,C35 V06 V07
+250,659.36,Why is the Video So Perplexing?,C35 V06 V07
+251,663.0,Why is the Video So Perplexing?,C36 V08 V09
+252,666.279,Why is the Video So Perplexing?,C36 V08 V09
+253,668.159,Why is the Video So Perplexing?,C36 V08 V09
+254,670.879,Why is the Video So Perplexing?,C36 V08 V09
+255,673.679,UAP Rotation,C37
+256,676.8389999999999,UAP Rotation,C37
+257,679.279,UAP Rotation,C37 V10
+258,682.48,UAP Rotation,C37 V10
+259,684.799,UAP Rotation,C37 V10
+260,687.799,UAP Rotation,C37 V10
+261,690.32,UAP Rotation,C37 V10
+262,693.72,UAP Rotation,C37 V10
+263,696.36,UAP Rotation,C37 C38 V10
+264,697.96,UAP Rotation,C38 V10
+265,701.2,UAP Rotation,C38 V10
+266,703.399,UAP Rotation,C38 V10
+267,705.44,UAP Rotation,C38 V10
+268,707.639,UAP Rotation,C38 V10
+269,710.48,UAP Rotation,C38 V10
+270,713.679,"The ""Rotating Glare"" Theory",C03 C39
+271,716.12,"The ""Rotating Glare"" Theory",C03 C39
+272,718.36,"The ""Rotating Glare"" Theory",C03 C39
+273,720.72,"The ""Rotating Glare"" Theory",C03 C39
+274,723.559,"The ""Rotating Glare"" Theory",C03 C39
+275,724.759,"The ""Rotating Glare"" Theory",C39
+276,726.879,"The ""Rotating Glare"" Theory",C39
+277,729.839,"The ""Rotating Glare"" Theory",C39
+278,731.759,"The ""Rotating Glare"" Theory",C39
+279,735.519,"The ""Rotating Glare"" Theory",C39
+280,738.159,"The ""Rotating Glare"" Theory",C39
+281,740.679,"The ""Rotating Glare"" Theory",C39
+282,742.0,"The ""Rotating Glare"" Theory",C40
+283,744.48,"The ""Rotating Glare"" Theory",C40
+284,747.559,"The ""Rotating Glare"" Theory",C40
+285,749.72,"The ""Rotating Glare"" Theory",C40
+286,751.96,"The ""Rotating Glare"" Theory",C40
+287,753.159,"The ""Rotating Glare"" Theory",C40 V11
+288,755.519,"The ""Rotating Glare"" Theory",C40 V11
+289,757.96,"The ""Rotating Glare"" Theory",C40 V11
+290,759.559,"The ""Rotating Glare"" Theory",C40 V11
+291,762.639,"The ""Rotating Glare"" Theory",C40 V11
+292,764.96,"The ""Rotating Glare"" Theory",C40
+293,767.279,"The ""Rotating Glare"" Theory",C40
+294,770.159,"The ""Rotating Glare"" Theory",C40
+295,773.279,Falsifying the “Rotating Glare” Theory,C17 C41
+296,775.919,Falsifying the “Rotating Glare” Theory,C17 C41
+297,778.36,Falsifying the “Rotating Glare” Theory,C17 C41
+298,781.2,Falsifying the “Rotating Glare” Theory,C17 C41
+299,784.2,Falsifying the “Rotating Glare” Theory,C17 C41
+300,786.96,Falsifying the “Rotating Glare” Theory,C17 C41
+301,788.919,Falsifying the “Rotating Glare” Theory,C17 C41
+302,791.639,Falsifying the “Rotating Glare” Theory,C17 C41 V12
+303,793.48,Falsifying the “Rotating Glare” Theory,C41 V12
+304,795.559,Falsifying the “Rotating Glare” Theory,C41 V12
+305,798.0,Falsifying the “Rotating Glare” Theory,C41 V12
+306,801.48,Falsifying the “Rotating Glare” Theory,C41 V12
+307,805.8389999999999,Falsifying the “Rotating Glare” Theory,V12 C42
+308,807.519,Falsifying the “Rotating Glare” Theory,V12 C42
+309,809.12,Falsifying the “Rotating Glare” Theory,V12 C42
+310,811.559,Falsifying the “Rotating Glare” Theory,V12 C42
+311,814.159,Falsifying the “Rotating Glare” Theory,V12 C42 C43
+312,816.759,Falsifying the “Rotating Glare” Theory,C43
+313,820.399,Falsifying the “Rotating Glare” Theory,C43
+314,823.08,Falsifying the “Rotating Glare” Theory,C43
+315,825.759,Falsifying the “Rotating Glare” Theory,C43
+316,826.8389999999999,Falsifying the “Rotating Glare” Theory,C44
+317,829.6,Falsifying the “Rotating Glare” Theory,C44
+318,831.44,Falsifying the “Rotating Glare” Theory,C44
+319,835.08,Falsifying the “Rotating Glare” Theory,C44
+320,837.399,Falsifying the “Rotating Glare” Theory,C44
+321,839.48,Falsifying the “Rotating Glare” Theory,C44 C45
+322,843.159,Falsifying the “Rotating Glare” Theory,C45
+323,845.6,Falsifying the “Rotating Glare” Theory,C45
+324,848.759,Falsifying the “Rotating Glare” Theory,C45
+325,851.72,Falsifying the “Rotating Glare” Theory,C45
+326,854.919,Falsifying the “Rotating Glare” Theory,C45 V13
+327,856.958,Falsifying the “Rotating Glare” Theory,C45 V13
+328,860.24,Falsifying the “Rotating Glare” Theory,C45 C46 V13
+329,863.159,Falsifying the “Rotating Glare” Theory,C46 V13
+330,865.958,Falsifying the “Rotating Glare” Theory,C46 V13
+331,868.8389999999999,Falsifying the “Rotating Glare” Theory,C46 V13
+332,871.6,Falsifying the “Rotating Glare” Theory,C46 V13 C49
+333,874.279,Falsifying the “Rotating Glare” Theory,C46 V13 C49
+334,877.0,Falsifying the “Rotating Glare” Theory,C46 V13 C49
+335,879.519,Falsifying the “Rotating Glare” Theory,C46 V13 C49
+336,881.519,Falsifying the “Rotating Glare” Theory,C46 V13 C49
+337,883.8389999999999,Falsifying the “Rotating Glare” Theory,C46 V13 C49
+338,886.559,Falsifying the “Rotating Glare” Theory,C46 V13 C49
+339,889.72,Falsifying the “Rotating Glare” Theory,C17 C41
+340,891.919,Falsifying the “Rotating Glare” Theory,C17 C41
+341,894.36,Falsifying the “Rotating Glare” Theory,C17 C41
+342,897.0,Falsifying the “Rotating Glare” Theory,C17 C41
+343,899.559,Falsifying the “Rotating Glare” Theory,C17 C41 C47
+344,902.24,Falsifying the “Rotating Glare” Theory,C47
+345,904.48,Falsifying the “Rotating Glare” Theory,C47
+346,906.919,Falsifying the “Rotating Glare” Theory,C47
+347,909.958,Falsifying the “Rotating Glare” Theory,C47
+348,911.879,Falsifying the “Rotating Glare” Theory,C47
+349,914.679,Falsifying the “Rotating Glare” Theory,C47 C48
+350,918.12,Falsifying the “Rotating Glare” Theory,C48
+351,921.639,Falsifying the “Rotating Glare” Theory,C48
+352,923.12,Falsifying the “Rotating Glare” Theory,C48
+353,925.679,Falsifying the “Rotating Glare” Theory,C48 V14
+354,928.879,Falsifying the “Rotating Glare” Theory,V14
+355,932.039,Falsifying the “Rotating Glare” Theory,V14
+356,934.679,Falsifying the “Rotating Glare” Theory,C46 V14 C49
+357,937.639,Falsifying the “Rotating Glare” Theory,C46 C49
+358,940.72,Falsifying the “Rotating Glare” Theory,C46 C49
+359,943.159,Falsifying the “Rotating Glare” Theory,C46 C49
+360,946.759,Falsifying the “Rotating Glare” Theory,C46 C49
+361,949.32,Falsifying the “Rotating Glare” Theory,C46 C49
+362,952.919,Falsifying the “Rotating Glare” Theory,C49 C50
+363,955.8389999999999,Falsifying the “Rotating Glare” Theory,C43 C50
+364,959.24,Falsifying the “Rotating Glare” Theory,C42 C43 C50
+365,962.32,Falsifying the “Rotating Glare” Theory,C42 C43 C50
+366,965.12,Falsifying the “Rotating Glare” Theory,C42 C43 C50
+367,967.2,Falsifying the “Rotating Glare” Theory,C42 C43 C49 C50
+368,970.039,Falsifying the “Rotating Glare” Theory,C49 C50
+369,972.519,Falsifying the “Rotating Glare” Theory,C49 C50
+370,974.519,Falsifying the “Rotating Glare” Theory,C49 C50
+371,977.279,Falsifying the “Rotating Glare” Theory,C49 C50
+372,979.799,Falsifying the “Rotating Glare” Theory,C50
+373,982.24,Falsifying the “Rotating Glare” Theory,C50
+374,984.679,Falsifying the “Rotating Glare” Theory,C50
+375,987.799,Falsifying the “Rotating Glare” Theory,C50
+376,989.759,Falsifying the “Rotating Glare” Theory,C04 V15
+377,992.519,Falsifying the “Rotating Glare” Theory,C04 V15
+378,994.72,Falsifying the “Rotating Glare” Theory,C04 V15
+379,997.279,Falsifying the “Rotating Glare” Theory,C04 V15
+380,1000.12,Falsifying the “Rotating Glare” Theory,C04 V15
+381,1003.279,Falsifying the “Rotating Glare” Theory,C04 C37 V15
+382,1005.958,Falsifying the “Rotating Glare” Theory,C04 C37 V15
+383,1009.559,Falsifying the “Rotating Glare” Theory,C04 C37 V15
+384,1012.2,Falsifying the “Rotating Glare” Theory,C04 C37 V15
+385,1014.879,Falsifying the “Rotating Glare” Theory,C04 C37 V15
+386,1016.679,Targeting Pods,C51 D01
+387,1019.399,Targeting Pods,C44 C51 D01
+388,1022.72,Targeting Pods,C44 C51 D01
+389,1024.959,Targeting Pods,C44 C51 D01
+390,1027.199,Targeting Pods,C44 C51 D01
+391,1030.319,Targeting Pods,C51 C52 D01
+392,1033.16,Targeting Pods,C52 D01
+393,1035.48,Targeting Pods,C52 D01
+394,1037.88,Targeting Pods,C52 D01
+395,1041.959,Targeting Pods,C51 C52 D01
+396,1045.359,Targeting Pods,C51 C52 D01
+397,1048.4,Targeting Pods,C51 C52 D01
+398,1050.88,Targeting Pods,C53
+399,1054.279,Targeting Pods,C53
+400,1056.88,Targeting Pods,C53
+401,1059.599,Targeting Pods,C53
+402,1061.92,Targeting Pods,C53
+403,1063.92,Targeting Pods,C53
+404,1067.0,Targeting Pods,C53
+405,1069.44,Targeting Pods,C53
+406,1072.279,Targeting Pods,C53
+407,1075.92,Targeting Pods,C53
+408,1078.48,Targeting Pods,C53
+409,1082.079,Targeting Pods,C53
+410,1084.72,Targeting Pods,C53
+411,1087.559,Targeting Pods,C53
+412,1089.88,Targeting Pods,C53
+413,1090.88,Targeting Pods,C53
+414,1093.119,Targeting Pods,C53
+415,1095.16,Targeting Pods,C53
+416,1097.319,Targeting Pods,C53
+417,1099.079,Targeting Pods,C53
+418,1102.119,Targeting Pods,D01 C53 E02 C54
+419,1104.679,Targeting Pods,D01 E02 C54
+420,1108.4,Targeting Pods,D01 E02 C54
+421,1111.119,Targeting Pods,D01 E02 C54 E03 C55
+422,1114.559,Targeting Pods,E03 C55
+423,1117.519,Targeting Pods,E03 C55
+424,1120.519,Targeting Pods,E03 C55
+425,1122.96,Targeting Pods,E03 C55
+426,1124.599,Targeting Pods,C55 C56
+427,1127.319,Targeting Pods,C55 C56
+428,1130.0,Targeting Pods,C55 C56
+429,1133.039,Targeting Pods,C56
+430,1136.079,Targeting Pods,C56 C57
+431,1139.559,Targeting Pods,C56 C57
+432,1143.159,Targeting Pods,C56 C57
+433,1145.519,Targeting Pods,C57
+434,1148.759,Targeting Pods,C58
+435,1151.0,Targeting Pods,C58
+436,1153.159,Targeting Pods,C58
+437,1156.4,Targeting Pods,C58
+438,1159.559,Targeting Pods,C58
+439,1161.96,Targeting Pods,C58
+440,1165.0,Targeting Pods,C58
+441,1168.599,Targeting Pods,C59 E04 E05 E06 E07 E08 V16 V17
+442,1171.279,Targeting Pods,C59 E04 E05 E06 E07 E08 V16 V17
+443,1174.559,Targeting Pods,C59 E04 E05 E06 E07 E08 V16 V17
+444,1177.319,Targeting Pods,C59 E04 E05 E06 E07 E08 V16 V17
+445,1179.2,Targeting Pods,C59 E04 E05 E06 E07 E08 V16 V17
+446,1182.919,Targeting Pods,C59 E04 E05 E06 E07 E08 V16 V17
+447,1184.96,Targeting Pods,C59 E04 E05 E06 E07 E08 V16 V17
+448,1186.44,Summary,C09 C10 C60
+449,1188.799,Summary,C09 C10 C26 C60
+450,1191.839,Summary,C09 C10 C26 C60
+451,1194.96,Summary,C09 C10 C26 C60
+452,1197.72,Summary,C09 C10 C26 C60
+453,1201.039,Summary,C09 C10 C26 C27 C60
+454,1203.72,Summary,C26 C27 C60
+455,1207.24,Summary,C27 C60
+456,1210.48,Summary,C27 C60
+457,1212.92,Summary,C27 C60
+458,1215.44,Summary,C27 C60
+459,1219.0,Summary,C27 C60
+460,1222.4,Summary,C04 C60
+461,1225.24,Summary,C04 C60
+462,1228.039,Summary,C04 C18 C60
+463,1229.16,Summary,C04 C18 C60
+464,1232.48,Summary,C04 C18 C60
+465,1235.079,Summary,C04 C18 C19 C60
+466,1239.279,Summary,C04 C18 C19 C60
+467,1242.759,Summary,C04 C19 C60
+468,1245.079,Summary,C04 C19 C60
+469,1248.44,Summary,C04 C60
+470,1251.064,Summary,C22 C23 C29 C60
+471,1254.16,Summary,C22 C23 C29 C60
+472,1257.72,Summary,C22 C23 C29 C60
+473,1260.44,Summary,C22 C23 C29 C60
+474,1263.24,Summary,C22 C23 C29 C60
+475,1265.96,Summary,C22 C23 C29 C60
+476,1268.72,Summary,C23 C29 C38 C60 V18
+477,1271.72,Summary,C38 C60 V18
+478,1275.24,Summary,C38 C60 V18
+479,1278.839,Summary,C38 C60 V18
+480,1282.279,Summary,C38 C60 V18
+481,1284.88,Summary,C60 V18
+482,1287.92,Summary,C60 V18
+483,1289.759,Summary,C04 C50 V18
+484,1292.039,Summary,C04 C50 V18
+485,1295.319,Summary,C04 C50 V18
+486,1298.279,Summary,C04 C50 V18
+487,1300.48,Summary,C04 C50 V18
+488,1303.88,Summary,C04 C04a C50 V18
+489,1306.799,Summary,C04a
+490,1309.599,Summary,C04a
+491,1312.559,Summary,C04a C61
+492,1315.079,Summary,C61
+493,1317.48,Summary,C61
+494,1318.64,Summary,C61
+495,1321.44,Summary,C61
+496,1324.4,Summary,C61
+497,1326.88,Summary,C34 C61
+498,1329.2,Summary,C34 C61
+499,1331.359,Summary,C34 C61
+500,1334.559,Summary,C34 C61 C62
+501,1338.119,Summary,C34 C62
+502,1340.599,Summary,C34 C50 C62
+503,1342.679,Summary,C50 C62
+504,1345.92,Summary,C50 C62
+505,1348.519,Summary,C50 C62 C63
+506,1352.079,Summary,C63
+507,1354.799,Summary,C63
+508,1357.519,Summary,C63 V19
+509,1360.279,Summary,V19
+510,1363.48,Summary,V19
+511,1366.359,Summary,V19
+512,1368.599,Summary,V19
+513,1371.92,Summary,V19
+514,1374.599,Summary,V19
+515,1376.88,Summary,V19

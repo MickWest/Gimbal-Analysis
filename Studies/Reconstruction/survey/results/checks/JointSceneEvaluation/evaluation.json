@@ -1,0 +1,10 @@
+{
+  "scope": "Saved-scene geometry and local-motion evaluation only; not global-objective reproduction.",
+  "parameters": 25,
+  "matches": 8120,
+  "local_motion_rms_px": 1.6829084843066484,
+  "minimum_matched_ray_clearance_m": 49.66283090040088,
+  "angles_max_abs_difference_rad": 0.0,
+  "platform_max_abs_difference_m": 0.0,
+  "target_max_abs_difference_m": 0.0
+}

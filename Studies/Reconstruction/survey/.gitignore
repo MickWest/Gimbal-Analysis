@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+scratch/
+generated/
+.env
+.env.*
+*.pem
+*.key
+# Recreated from the five explicitly published archives.
+results/survey/cells/
+code/checks/
+code/PortableCheck.json

@@ -1,0 +1,60 @@
+{
+  "sources": [
+    {
+      "module": "joint_validation.py",
+      "source_sha256": "bd77c5fe1ce12ad4776d5791294c4defc9966df1d5a63834c5038d0d04b4c20d",
+      "module_sha256": "91d7702b5e018b0231fb5ce5db47c545508214d7a9f747f6dbd45e1af9f1e4d3"
+    },
+    {
+      "module": "near_problem.py",
+      "source_sha256": "2590eab9b6b544ff3c66861e1189885aed5ee128a6eaafd6ca2153e07ffabe01",
+      "module_sha256": "16ea11161e3934c6674c5a9b72e665f41c0c591b01419d7ec4da950f92880962"
+    },
+    {
+      "module": "airdata_observations.py",
+      "source_sha256": "68d2bf91c7d44c1b4bb9c66135b6a49ebe9df22a1020ea2ce85d8cb7215efd32",
+      "module_sha256": "32ebd15e2594c0349e660d073e07716a1bf462ca6e43fe270eb92ad0dd43d294"
+    },
+    {
+      "module": "airdata.py",
+      "source_sha256": "81e73c311ca43ea4245e5ce44682a58b9021a8700568f6c6a9e0c62117e28410",
+      "module_sha256": "81e73c311ca43ea4245e5ce44682a58b9021a8700568f6c6a9e0c62117e28410"
+    },
+    {
+      "module": "camera_models.py",
+      "source_sha256": "e261f58c2497943ec4fee171eafd4f2ad6d862efd53dd5769d17c4072efec9f1",
+      "module_sha256": "c21dbdabc48707be37d6e5173d5a0b6755a79609449d18518b4defc295158582"
+    },
+    {
+      "module": "geometry.py",
+      "source_sha256": "b929e762dfa1182bc9d3e0715bd2b72db2983f90fc8f5242e1ae3e327e0d0c90",
+      "module_sha256": "70502259a70201cfcd827633914bac35e5248b1f15b52735091a0cf41add8fae"
+    },
+    {
+      "module": "sitrec_scene.py",
+      "source_sha256": "0a340948557fc4cb4884586e90f7fc98dc6859da16e216a1b7a0c76b9084ed9b",
+      "module_sha256": "968220c32c84d8f2d519a362888f38fad293e817afce8b06343056ce9deb100c"
+    },
+    {
+      "module": "hud_pixels.py",
+      "source_sha256": "5e99e0b3695a0baffb2fae8849dc32ddff5417f5d1f3bbd34d294c0426a447d3",
+      "module_sha256": "33221777d07667bbbbbcfd961d91eb753cfee5190928779dafa1c43ac921c706"
+    },
+    {
+      "module": "panorama.py",
+      "source_sha256": "045f092abac14e858bfdfb674916657afdd12770920e29f41f54e01ca27f26c3",
+      "module_sha256": "e2160a6e1a60380269bababce3dcc733ec87f1024bf624c7a701f2a9f076e030"
+    },
+    {
+      "module": "fit_driver.py",
+      "source_sha256": "b6933ba7049e02881b21d48297dac76510216e6a84690c1001bacd007a40add7",
+      "module_sha256": "0b6fa97065c90726823572642930d6c7779facd21331dd929b8c9d51bc7bdb55"
+    },
+    {
+      "module": "joint_shape_outer.py",
+      "source_sha256": "9587bea0bdde2ed39705645cdcd2125ef3bc822fa45f3c35d7e4d94a6859394a",
+      "module_sha256": "c13abc0f57e7b4e697b031194cad173aafb6e0f0162187d2013c911f35a40577"
+    }
+  ],
+  "scope": "Each module is in this directory. module_sha256 identifies the code here. source_sha256 identifies the earlier input to the port. Run the engine with the supplied observation tables, including the documented HUD correction."
+}

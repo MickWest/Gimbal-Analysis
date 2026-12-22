@@ -1,0 +1,116 @@
+{
+  "pitch3.6": {
+    "extra_alignment_deg": -24.930364102379894,
+    "5": {
+      "pairs": 206,
+      "matches": 2879,
+      "negative_cross_sum": 106,
+      "max_layout_condition": 4.883835971281052,
+      "mean": {
+        "horizontal_turn_deg": 0.10259448697614203,
+        "vertical_turn_deg": 0.16000500104729948,
+        "rigid_turn_deg": 0.12102118496300923,
+        "polar_turn_deg": 0.1326275664809431,
+        "similarity_scale": 1.0019475014068937,
+        "dx_per_100_right": 0.17995822427077113,
+        "dx_per_100_down": -0.2822126027085194,
+        "dy_per_100_right": 0.17891550846061421,
+        "dy_per_100_down": 0.11976334026744666,
+        "cross_sum_per_100": -0.10329709424790516
+      }
+    },
+    "10": {
+      "pairs": 205,
+      "matches": 2837,
+      "negative_cross_sum": 139,
+      "max_layout_condition": 4.472608704713065,
+      "mean": {
+        "horizontal_turn_deg": 0.18616411161998353,
+        "vertical_turn_deg": 0.5245426697539811,
+        "rigid_turn_deg": 0.26288320850313307,
+        "polar_turn_deg": 0.3567160162413139,
+        "similarity_scale": 1.0038076059704528,
+        "dx_per_100_right": 0.16276925338974682,
+        "dx_per_100_down": -0.9201600167919501,
+        "dy_per_100_right": 0.32510885252737004,
+        "dy_per_100_down": 0.2808773622800027,
+        "cross_sum_per_100": -0.5950511642645799
+      }
+    },
+    "15": {
+      "pairs": 202,
+      "matches": 2463,
+      "negative_cross_sum": 144,
+      "max_layout_condition": 3.83673758584987,
+      "mean": {
+        "horizontal_turn_deg": 0.28030846088461897,
+        "vertical_turn_deg": 0.8900104782790086,
+        "rigid_turn_deg": 0.4015293871399592,
+        "polar_turn_deg": 0.5874307448611755,
+        "similarity_scale": 1.0043672669653532,
+        "dx_per_100_right": 0.09014939573269778,
+        "dx_per_100_down": -1.5619874304055508,
+        "dy_per_100_right": 0.4890610606615456,
+        "dy_per_100_down": 0.3107732042162917,
+        "cross_sum_per_100": -1.0729263697440052
+      }
+    }
+  },
+  "projected": {
+    "extra_alignment_deg": -15.623995949302302,
+    "5": {
+      "pairs": 206,
+      "matches": 2879,
+      "negative_cross_sum": 104,
+      "max_layout_condition": 4.88383597128105,
+      "mean": {
+        "horizontal_turn_deg": 0.05500507595080599,
+        "vertical_turn_deg": 0.1180331320373472,
+        "rigid_turn_deg": 0.07584464053059367,
+        "polar_turn_deg": 0.087451022048528,
+        "similarity_scale": 1.0019475014068937,
+        "dx_per_100_right": 0.21420068123546482,
+        "dx_per_100_down": -0.20678538939542318,
+        "dy_per_100_right": 0.09641864972260857,
+        "dy_per_100_down": 0.08613857176542439,
+        "cross_sum_per_100": -0.11036673967281464
+      }
+    },
+    "10": {
+      "pairs": 205,
+      "matches": 2837,
+      "negative_cross_sum": 137,
+      "max_layout_condition": 4.472608704713062,
+      "mean": {
+        "horizontal_turn_deg": 0.08817849195929559,
+        "vertical_turn_deg": 0.4402876813958852,
+        "rigid_turn_deg": 0.1712452459915619,
+        "polar_turn_deg": 0.26507805372974275,
+        "similarity_scale": 1.0038076059704528,
+        "dx_per_100_right": 0.2225415458425066,
+        "dx_per_100_down": -0.7704844426585564,
+        "dy_per_100_right": 0.15435872496887565,
+        "dy_per_100_down": 0.22370386070643242,
+        "cross_sum_per_100": -0.6161257176896807
+      }
+    },
+    "15": {
+      "pairs": 202,
+      "matches": 2463,
+      "negative_cross_sum": 145,
+      "max_layout_condition": 3.8367375858498693,
+      "mean": {
+        "horizontal_turn_deg": 0.12260155385411299,
+        "vertical_turn_deg": 0.7717271670696689,
+        "rigid_turn_deg": 0.26261541811003564,
+        "polar_turn_deg": 0.44851677583125155,
+        "similarity_scale": 1.0043672669653532,
+        "dx_per_100_right": 0.1996535740242892,
+        "dx_per_100_down": -1.3504465984534946,
+        "dy_per_100_right": 0.2147859479698661,
+        "dy_per_100_down": 0.20632377375175073,
+        "cross_sum_per_100": -1.1356606504836284
+      }
+    }
+  }
+}

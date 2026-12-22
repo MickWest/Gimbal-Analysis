@@ -1,0 +1,16 @@
+{
+  "survey_cells": 450,
+  "survey_geometrically_admissible": 450,
+  "survey_solver_success_count": 287,
+  "survey_bound_contact_count": 312,
+  "survey_selected_start_rule_pass_count": 450,
+  "survey_early_target_gate_retrospective_only_count": 17,
+  "survey_projection_max_difference_px": 3.456079866737127e-11,
+  "joint_cells": 18,
+  "joint_projection_max_difference_px": 1.9241497284383513e-11,
+  "joint_exact_objective_max_abs_difference": 1.3649696484208107e-08,
+  "joint_exact_path_rms_max_abs_difference_px": 1.1944223388127284e-11,
+  "joint_hud_error_max_abs_difference_deg": 0.0,
+  "joint_all_seed_and_pass_selection_checks_pass": true,
+  "interpretation": "Numerical and conditional geometric verification only. No noise/model recovery calibration, target-range probability, all-channel closure, or ordinary-aircraft feasibility is implied."
+}

@@ -1,0 +1,8 @@
+# Keep observation tables and hashed result files byte-identical across checkouts.
+*.csv -text
+*.json -text
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.zip binary
+*.npz binary

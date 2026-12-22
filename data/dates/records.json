@@ -1,0 +1,34 @@
+{
+  "RangeFouler.pdf": {
+    "url": "https://documents3.theblackvault.com/documents/navy/RFReportsRedacted(202301).pdf",
+    "final_url": "https://documents3.theblackvault.com/documents/navy/RFReportsRedacted(202301).pdf",
+    "utc": "2026-12-21T19:11:10.040354+00:00",
+    "size": 8184522,
+    "sha256": "e4989365a58c25528a25f9264b9f3c9880b5972b0aec451d1349fc353633d1f9",
+    "location": "2015-002, PDF pp. 27\u201328"
+  },
+  "Brief.pdf": {
+    "url": "https://documents2.theblackvault.com/documents/navy/DON-NAVY-2022-001613.pdf",
+    "final_url": "https://documents2.theblackvault.com/documents/navy/DON-NAVY-2022-001613.pdf",
+    "utc": "2026-12-21T19:10:57.175437+00:00",
+    "size": 879794,
+    "sha256": "f9b734d897bf36c5b35a35c2e4fce0a371b88e1dfb51027778e81e7b010d43c1",
+    "location": "DON-NAVY-2022-001613, PDF pp. 5\u20137"
+  },
+  "email.jpg": {
+    "url": "https://pbs.twimg.com/media/FRhSaz2VcAAqep4.jpg?name=orig",
+    "final_url": "https://pbs.twimg.com/media/FRhSaz2VcAAqep4.jpg?name=orig",
+    "utc": "2026-12-21T19:13:39.831823+00:00",
+    "size": 47264,
+    "sha256": "ce76730c0513d22047a03f0d02c7a79c1d283afcc2da25fb88b381863207bcd6",
+    "location": "Public crop, connection to Gimbal uncertain"
+  },
+  "GoFast-archive.pdf": {
+    "url": "https://www.uap-archive.org/uap/docs/aaro-gofast-case-resolution.pdf",
+    "final_url": "https://www.uap-archive.org/uap/docs/aaro-gofast-case-resolution.pdf",
+    "utc": "2026-12-21T19:24:53.743170+00:00",
+    "size": 2227770,
+    "sha256": "e18c3e6bd8ba94e96e0bb77160134ff01d3978f595d3b425ecb4ebd8523cc834",
+    "location": "AARO GoFast, PDF pp. 17\u201318 and 26"
+  }
+}

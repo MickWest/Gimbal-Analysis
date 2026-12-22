@@ -1,0 +1,6 @@
+# Preserve checksummed inputs and generated results byte for byte.
+* -text
+*.csv whitespace=cr-at-eol
+*.png binary
+# The supplied SRT ends with a cue separator. Preserve its original hash.
+*.srt whitespace=-blank-at-eof

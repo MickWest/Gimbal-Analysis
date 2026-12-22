@@ -1,0 +1,958 @@
+{
+ "frozen": {
+  "pitch_form": "turn",
+  "release_in": "psi",
+  "aoa1g_deg": 4.176569259399272,
+  "az_lead_frames": 0.17316398951571088,
+  "trigger_deg": 2.011616128481308,
+  "landing_deg": 0.3260129359578807,
+  "release_deg": 0.23813125306722804,
+  "psi0_deg": -59.1870941701693,
+  "rms_window_deg": 1.6922893346343941,
+  "onset_frames": [
+   44.5,
+   716.75,
+   815.75,
+   865.75,
+   978.13
+  ],
+  "release_frames": [
+   53.12,
+   725.12,
+   825.62,
+   938.38,
+   987.75
+  ],
+  "law": "vector",
+  "servo_wn_rad_s": 11.3,
+  "servo_zeta": 0.76,
+  "early_event_frame": 44.5,
+  "fit_window_frames": [
+   690,
+   1030
+  ],
+  "fit_excluded_frames": [
+   985,
+   997
+  ],
+  "choice_rule": "lowest RMS in the fit window; within 0.03 deg prefer turn form and release in psi",
+  "candidates": [
+   {
+    "pitch_form": "turn",
+    "release_in": "psi",
+    "rms_window_deg": 1.6922893346343941,
+    "trigger_deg": 2.011616128481308,
+    "landing_deg": 0.3260129359578807,
+    "release_deg": 0.23813125306722804,
+    "aoa1g_deg": 4.176569259399272
+   },
+   {
+    "pitch_form": "turn",
+    "release_in": "ring",
+    "rms_window_deg": 1.7190142897021874,
+    "trigger_deg": 2.0038780336269664,
+    "landing_deg": 0.41797902361025885,
+    "release_deg": 2.179604158496842,
+    "aoa1g_deg": 4.214273069491073
+   },
+   {
+    "pitch_form": "sec_bank",
+    "release_in": "psi",
+    "rms_window_deg": 1.7358535324253974,
+    "trigger_deg": 2.293835033712984,
+    "landing_deg": -0.026582790212375307,
+    "release_deg": 0.2423411174076517,
+    "aoa1g_deg": 3.5685226731345203
+   },
+   {
+    "pitch_form": "sec_bank",
+    "release_in": "ring",
+    "rms_window_deg": 2.1530854242042055,
+    "trigger_deg": 2.647798606785936,
+    "landing_deg": -0.1384950151944584,
+    "release_deg": 1.8666160367377684,
+    "aoa1g_deg": 4.006502887488366
+   }
+  ]
+ },
+ "A_step_times": {
+  "note": "same detector on both series; rule values, angle of attack and azimuth lead were fitted on frames 690-1030, so these times are fitted, not predicted",
+  "detections_measured": [
+   {
+    "threshold": 721.0,
+    "refined": 720.5
+   },
+   {
+    "threshold": 817.5,
+    "refined": 817.0
+   },
+   {
+    "threshold": 867.0,
+    "refined": 866.0
+   },
+   {
+    "threshold": 902.0,
+    "refined": 892.0
+   },
+   {
+    "threshold": 937.0,
+    "refined": 928.5
+   },
+   {
+    "threshold": 981.0,
+    "refined": 980.5
+   }
+  ],
+  "detections_model": [
+   {
+    "threshold": 720.5,
+    "refined": 719.0
+   },
+   {
+    "threshold": 818.5,
+    "refined": 817.5
+   },
+   {
+    "threshold": 868.0,
+    "refined": 867.0
+   },
+   {
+    "threshold": 903.0,
+    "refined": 893.0
+   },
+   {
+    "threshold": 938.0,
+    "refined": 928.0
+   },
+   {
+    "threshold": 980.0,
+    "refined": 979.5
+   }
+  ],
+  "events": {
+   "E1": {
+    "vd_axis_onset": 720.0,
+    "shift_onset": 717.5,
+    "measured_refined": 720.5,
+    "model_refined": 719.0,
+    "model_minus_measured": -1.5
+   },
+   "E2": {
+    "vd_axis_onset": 817.0,
+    "shift_onset": 813.0,
+    "measured_refined": 817.0,
+    "model_refined": 817.5,
+    "model_minus_measured": 0.5
+   },
+   "E3": {
+    "vd_axis_onset": 866.0,
+    "shift_onset": 863.5,
+    "measured_refined": 866.0,
+    "model_refined": 867.0,
+    "model_minus_measured": 1.0
+   },
+   "E4": {
+    "vd_axis_onset": 980.5,
+    "shift_onset": 977.5,
+    "measured_refined": 980.5,
+    "model_refined": 979.5,
+    "model_minus_measured": -1.0
+   }
+  },
+  "model_trigger_frames": [
+   44.5,
+   716.75,
+   815.75,
+   865.75,
+   978.13
+  ],
+  "model_release_frames": [
+   53.12,
+   725.12,
+   825.62,
+   938.38,
+   987.75
+  ]
+ },
+ "B_levels_and_steps": {
+  "note": "levels are medians over the hold windows; one psi0 for frames 690-1030",
+  "levels": {
+   "H0a": {
+    "frames": [
+     8.0,
+     40.0
+    ],
+    "measured": 45.560544507088146,
+    "measured_sd": 0.7113283770642741,
+    "model": 41.1725244636217,
+    "model_minus_measured": -4.388020043466447
+   },
+   "H0b": {
+    "frames": [
+     60.0,
+     110.0
+    ],
+    "measured": 47.81975396101272,
+    "measured_sd": 0.7119556774150472,
+    "model": 44.04721241185844,
+    "model_minus_measured": -3.7725415491542833
+   },
+   "H1": {
+    "frames": [
+     690.0,
+     716.0
+    ],
+    "measured": 50.223972246932036,
+    "measured_sd": 0.7073411198076949,
+    "model": 50.38094595668501,
+    "model_minus_measured": 0.1569737097529753
+   },
+   "H2": {
+    "frames": [
+     732.0,
+     812.0
+    ],
+    "measured": 41.392783613836,
+    "measured_sd": 0.5899921315746393,
+    "model": 41.66111371525423,
+    "model_minus_measured": 0.2683301014182291
+   },
+   "H3": {
+    "frames": [
+     828.0,
+     862.0
+    ],
+    "measured": 24.656667116351795,
+    "measured_sd": 1.0602640108938803,
+    "model": 24.250391401557295,
+    "model_minus_measured": -0.4062757147945
+   },
+   "H4": {
+    "frames": [
+     940.0,
+     976.0
+    ],
+    "measured": -41.09697427188909,
+    "measured_sd": 1.046805029079303,
+    "model": -41.668617325757154,
+    "model_minus_measured": -0.5716430538680655
+   },
+   "H5": {
+    "frames": [
+     1008.0,
+     1030.0
+    ],
+    "measured": -64.75317762863665,
+    "measured_sd": 0.6267009792712102,
+    "model": -64.90231629712025,
+    "model_minus_measured": -0.14913866848360158
+   }
+  },
+  "steps_between_holds": {
+   "E0": {
+    "measured": 2.2592094539245764,
+    "model": 2.8746879482367405,
+    "model_minus_measured": 0.6154784943121641
+   },
+   "E1": {
+    "measured": -8.831188633096033,
+    "model": -8.71983224143078,
+    "model_minus_measured": 0.1113563916652538
+   },
+   "E2": {
+    "measured": -16.736116497484208,
+    "model": -17.410722313696937,
+    "model_minus_measured": -0.6746058162127291
+   },
+   "E3_and_ramp": {
+    "measured": -65.75364138824088,
+    "model": -65.91900872731445,
+    "model_minus_measured": -0.16536733907356904
+   },
+   "E4": {
+    "measured": -23.65620335674756,
+    "model": -23.233698971363097,
+    "model_minus_measured": 0.4225043853844639
+   }
+  },
+  "order": [
+   "H0a",
+   "H0b",
+   "H1",
+   "H2",
+   "H3",
+   "H4",
+   "H5"
+  ]
+ },
+ "C_hold_slopes": {
+  "note": "no rule value enters the airframe-fixed, ideal-ring and inertial columns; the standard error treats fields as independent, so it is a lower limit",
+  "holds": {
+   "H0b": {
+    "frames": [
+     60.0,
+     110.0
+    ],
+    "measured_deg_s": 0.6890304675207936,
+    "measured_se": 0.12979157747359754,
+    "airframe_fixed_ring": 0.3822808154279614,
+    "ideal_ring": 0.3970143965227589,
+    "inertial_hold": 0.4575761851525259,
+    "model": 0.3752217858714701
+   },
+   "H2": {
+    "frames": [
+     732.0,
+     812.0
+    ],
+    "measured_deg_s": 0.24173540472689,
+    "measured_se": 0.05721836260503354,
+    "airframe_fixed_ring": 0.08224422380377047,
+    "ideal_ring": -3.9648730078240506,
+    "inertial_hold": 1.3949163135453329,
+    "model": 0.09557530311551543
+   },
+   "H3": {
+    "frames": [
+     828.0,
+     862.0
+    ],
+    "measured_deg_s": -2.038984701957688,
+    "measured_se": 0.2998662755968996,
+    "airframe_fixed_ring": -0.0314154127023904,
+    "ideal_ring": -13.924507342804343,
+    "inertial_hold": -0.49253777283978106,
+    "model": 0.006762162345375759
+   },
+   "H4": {
+    "frames": [
+     940.0,
+     976.0
+    ],
+    "measured_deg_s": 0.9714285568956179,
+    "measured_se": 0.33406279529038446,
+    "airframe_fixed_ring": -0.18206770125053107,
+    "ideal_ring": -14.74929279848138,
+    "inertial_hold": 0.4441002916660465,
+    "model": -0.5134353670292454
+   },
+   "H5": {
+    "frames": [
+     1008.0,
+     1030.0
+    ],
+    "measured_deg_s": 0.782671246952327,
+    "measured_se": 0.4246360754254417,
+    "airframe_fixed_ring": -0.2653127863794558,
+    "ideal_ring": -9.238305644162212,
+    "inertial_hold": -0.9165957371492653,
+    "model": -0.2712558139046273
+   }
+  }
+ },
+ "D_early_event": {
+  "note": "the time of the early step is an input (it sets the unknown start state); its sign and size follow from the trigger and the landing fitted on frames 690-1030",
+  "model_ring_step_deg": 3.3615283903868725,
+  "model_axis_step_between_holds_deg": 2.8746879482367405,
+  "measured_axis_step_between_holds_deg": 2.2592094539245764,
+  "measured_step_from_step_plus_line_fit_deg": 1.3378409757963712,
+  "se": 0.23574392923995596,
+  "measured_slope_deg_per_100_frames": 1.127398371843201,
+  "model_psi_min_60_700": -1.518021780035778,
+  "model_psi_max_60_700": 1.7089837673703117,
+  "trigger_deg": 2.011616128481308,
+  "margin_to_a_step_60_700_deg": 0.30263236111099623,
+  "model_onsets_frames": [
+   44.5,
+   716.75,
+   815.75,
+   865.75,
+   978.13
+  ],
+  "start_on_ideal_ring_onsets_frames": [
+   42.12,
+   718.12,
+   816.38,
+   866.25,
+   978.13
+  ]
+ },
+ "F_shift_direction": {
+  "note": "predicted direction = opposite to the motion of the boresight when the ring turns in the direction of the step; image angle, clockwise positive, x right, y down; no free value. Measured: first lobe of the target shift.",
+  "events": {
+   "E1": {
+    "measured_shift_px": [
+     0.5214287542294187,
+     -3.344111632063857
+    ],
+    "measured_size_px": 3.3845192499736263,
+    "measured_direction_deg": -81.1375500732646,
+    "predicted_direction_deg": -77.42792261725657,
+    "difference_deg": -3.709627456008036,
+    "ring_direction": -1.0,
+    "nod_deg": 16.006708611000295
+   },
+   "E2": {
+    "measured_shift_px": [
+     0.03624868071079845,
+     -2.85204857431836
+    ],
+    "measured_size_px": 2.8522789199383465,
+    "measured_direction_deg": -89.27182705943974,
+    "predicted_direction_deg": -90.36559235853105,
+    "difference_deg": 1.0937652990913023,
+    "ring_direction": -1.0,
+    "nod_deg": 9.666026573709692
+   },
+   "E3": {
+    "measured_shift_px": [
+     -0.7750555373545467,
+     -3.720306397783048
+    ],
+    "measured_size_px": 3.8001829928793462,
+    "measured_direction_deg": -101.76816648856393,
+    "predicted_direction_deg": -111.99521705907182,
+    "difference_deg": 10.227050570507885,
+    "ring_direction": -1.0,
+    "nod_deg": 7.045846528602513
+   },
+   "E4": {
+    "measured_shift_px": [
+     -3.1526292200964576,
+     -1.04234812037123
+    ],
+    "measured_size_px": 3.3204759603778844,
+    "measured_direction_deg": -161.70465771246924,
+    "predicted_direction_deg": -178.640801659366,
+    "difference_deg": 16.93614394689675,
+    "ring_direction": -1.0,
+    "nod_deg": 7.121325159795321
+   }
+  }
+ },
+ "G_ramp": {
+  "measured": {
+   "ramp_887_935_deg_s": -24.36499950845489,
+   "se": 0.31023819214156273,
+   "slow_part_875_883_deg_s": -17.927623560918292,
+   "se_slow": 2.2460063603932334
+  },
+  "model": {
+   "ramp_887_935_deg_s": -19.527615270816995,
+   "se": 0.06919968944103452,
+   "slow_part_875_883_deg_s": -21.117733984653547,
+   "se_slow": 0.5681041525098549
+  },
+  "rms_model_minus_measured_887_935": 2.6356667865819636,
+  "model_ideal_ring_rate_887_935_deg_s": -19.03107844583854,
+  "model_release_frame": 938.375,
+  "measured_ramp_end_frame": 936.0,
+  "note": "the release value was fitted on frames 690-1030; the ramp is one episode, so the release rule is fitted, not tested"
+ },
+ "H_slow_early_rotation": {
+  "note": "ring held from frame 60 at the model value; psi0 from frames 60-110; the angle of the axis from the horizon needs no display law, but it needs a horizon: three references",
+  "blocks": [
+   {
+    "frames": [
+     60,
+     110
+    ],
+    "axis": 47.85026118373814,
+    "horizon_vector_law": 20.300340540206008,
+    "cloud_flow_direction": 19.725398348322372,
+    "cloud_texture_direction": 17.27321445240694,
+    "model_axis_minus_horizon": 27.581643996497572,
+    "residual_vs_vector_law": -0.03172335296543949,
+    "residual_vs_cloud_flow": 0.5432188389181967,
+    "residual_vs_cloud_texture": 2.995402734833629
+   },
+   {
+    "frames": [
+     110,
+     210
+    ],
+    "axis": 48.22960922920452,
+    "horizon_vector_law": 21.407276824395023,
+    "cloud_flow_direction": 19.91660923118635,
+    "cloud_texture_direction": 22.331354953274868,
+    "model_axis_minus_horizon": 27.361486429399783,
+    "residual_vs_vector_law": -0.5391540245902853,
+    "residual_vs_cloud_flow": 0.9515135686183882,
+    "residual_vs_cloud_texture": -1.4632321534701305
+   },
+   {
+    "frames": [
+     210,
+     300
+    ],
+    "axis": 48.72278494707367,
+    "horizon_vector_law": 23.749570310446387,
+    "cloud_flow_direction": 21.89177752570202,
+    "cloud_texture_direction": 23.793481009347097,
+    "model_axis_minus_horizon": 26.14554535173864,
+    "residual_vs_vector_law": -1.1723307151113573,
+    "residual_vs_cloud_flow": 0.685462069633008,
+    "residual_vs_cloud_texture": -1.2162414140120674
+   },
+   {
+    "frames": [
+     300,
+     372
+    ],
+    "axis": 48.8443872576283,
+    "horizon_vector_law": 27.385752983316518,
+    "cloud_flow_direction": 24.008025454220267,
+    "cloud_texture_direction": 27.82828553082192,
+    "model_axis_minus_horizon": 23.600678795374225,
+    "residual_vs_vector_law": -2.142044521062445,
+    "residual_vs_cloud_flow": 1.2356830080338064,
+    "residual_vs_cloud_texture": -2.584577068567846
+   },
+   {
+    "frames": [
+     380,
+     450
+    ],
+    "axis": 49.338486630868864,
+    "horizon_vector_law": 28.78177480741124,
+    "cloud_flow_direction": 27.30735595684535,
+    "cloud_texture_direction": 26.636175451144368,
+    "model_axis_minus_horizon": 23.04118110719506,
+    "residual_vs_vector_law": -2.484469283737436,
+    "residual_vs_cloud_flow": -1.0100504331715463,
+    "residual_vs_cloud_texture": -0.3388699274705651
+   },
+   {
+    "frames": [
+     450,
+     520
+    ],
+    "axis": 49.76305030714696,
+    "horizon_vector_law": 29.596973073385488,
+    "cloud_flow_direction": 25.779013030837927,
+    "cloud_texture_direction": 30.8157212163361,
+    "model_axis_minus_horizon": 22.870025630027364,
+    "residual_vs_vector_law": -2.70394839626589,
+    "residual_vs_cloud_flow": 1.1140116462816714,
+    "residual_vs_cloud_texture": -3.9226965392165027
+   },
+   {
+    "frames": [
+     520,
+     600
+    ],
+    "axis": 50.140769475130014,
+    "horizon_vector_law": 32.04829400487747,
+    "cloud_flow_direction": 31.443060649297465,
+    "cloud_texture_direction": 32.803102846498845,
+    "model_axis_minus_horizon": 21.103092948820805,
+    "residual_vs_vector_law": -3.0106174785682605,
+    "residual_vs_cloud_flow": -2.4053841229882558,
+    "residual_vs_cloud_texture": -3.7654263201896363
+   },
+   {
+    "frames": [
+     600,
+     660
+    ],
+    "axis": 50.07120157843061,
+    "horizon_vector_law": 34.42533130572081,
+    "cloud_flow_direction": 32.23127500240598,
+    "cloud_texture_direction": 33.115642485071405,
+    "model_axis_minus_horizon": 19.32957731175929,
+    "residual_vs_vector_law": -3.683707039049491,
+    "residual_vs_cloud_flow": -1.48965073573466,
+    "residual_vs_cloud_texture": -2.374018218400085
+   },
+   {
+    "frames": [
+     660,
+     712
+    ],
+    "axis": 50.25753987583516,
+    "horizon_vector_law": 34.944097932099645,
+    "cloud_flow_direction": 31.94382528989869,
+    "cloud_texture_direction": 35.58751592096293,
+    "model_axis_minus_horizon": 19.1873231436568,
+    "residual_vs_vector_law": -3.873881199921289,
+    "residual_vs_cloud_flow": -0.8736085577203347,
+    "residual_vs_cloud_texture": -4.517299188784573
+   }
+  ],
+  "change_60_110_to_660_712": {
+   "measured_axis": 2.407278692097016,
+   "model_axis_vector_law": 6.249436539052866,
+   "residual_vs_vector_law": -3.8421578469558497,
+   "residual_vs_cloud_flow": -1.4168273966385314,
+   "residual_vs_cloud_texture": -7.512701923618202
+  }
+ },
+ "E_leave_one_out": {
+  "note": "geometry inputs (angle of attack, azimuth lead) stay at the values fitted on all four events, so this is a test of the rule values only",
+  "events": {
+   "E1": {
+    "left_out_frames": [
+     700.0,
+     760.0
+    ],
+    "trigger_deg": 1.9951197562341454,
+    "landing_deg": 0.36753258146749224,
+    "release_deg": 0.23824331885076938,
+    "rms_kept_deg": 1.8254804035556964,
+    "model_trigger_frames_near_event": [
+     714.88
+    ],
+    "frozen_model_trigger_frame": 716.75,
+    "shift_onset": 717.5,
+    "axis_onset": 720.0,
+    "all_onsets": [
+     44.5,
+     714.88,
+     815.12,
+     865.62,
+     978.25
+    ]
+   },
+   "E2": {
+    "left_out_frames": [
+     800.0,
+     845.0
+    ],
+    "trigger_deg": 2.0210284303931605,
+    "landing_deg": 0.32205798052477097,
+    "release_deg": 0.23837293906022428,
+    "rms_kept_deg": 1.7078221997983187,
+    "model_trigger_frames_near_event": [
+     816.25,
+     866.25
+    ],
+    "frozen_model_trigger_frame": 815.75,
+    "shift_onset": 813.0,
+    "axis_onset": 817.0,
+    "all_onsets": [
+     44.5,
+     717.38,
+     816.25,
+     866.25,
+     978.13
+    ]
+   },
+   "E3": {
+    "left_out_frames": [
+     850.0,
+     940.0
+    ],
+    "trigger_deg": 1.9840141763777899,
+    "landing_deg": 0.16207428146740555,
+    "release_deg": 0.5972061960049176,
+    "rms_kept_deg": 1.88167762956332,
+    "model_trigger_frames_near_event": [
+     858.0,
+     895.0,
+     935.12
+    ],
+    "frozen_model_trigger_frame": 865.75,
+    "shift_onset": 863.5,
+    "axis_onset": 866.0,
+    "all_onsets": [
+     44.5,
+     719.88,
+     812.5,
+     858.0,
+     895.0,
+     935.12,
+     978.38,
+     1026.0
+    ]
+   },
+   "E4": {
+    "left_out_frames": [
+     960.0,
+     1030.0
+    ],
+    "trigger_deg": 2.0111053935391103,
+    "landing_deg": 0.3085376983279785,
+    "release_deg": 0.2391462572044989,
+    "rms_kept_deg": 1.623177557223462,
+    "model_trigger_frames_near_event": [
+     976.87
+    ],
+    "frozen_model_trigger_frame": 978.13,
+    "shift_onset": 977.5,
+    "axis_onset": 980.5,
+    "all_onsets": [
+     44.5,
+     717.12,
+     815.62,
+     865.5,
+     976.87
+    ]
+   }
+  }
+ },
+ "I_sensitivity": {
+  "note": "rule values refitted for each input choice; \"frozen_rule_rms\" keeps the frozen rule values",
+  "rows": [
+   {
+    "case": "frozen",
+    "trigger_deg": 2.014595103363887,
+    "landing_deg": 0.30582946511035936,
+    "release_deg": 0.23803725554564253,
+    "rms_690_1030_deg": 1.690836174197533,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.125,
+     "E1": -0.25,
+     "E2": 2.75,
+     "E3": 2.125,
+     "E4": 0.6250000000001137
+    },
+    "extra_onsets": [],
+    "frozen_rule_rms_deg": 1.6922893346343941
+   },
+   {
+    "case": "law bank_plus_pitch",
+    "trigger_deg": 2.0166263587663495,
+    "landing_deg": 0.2977539416493471,
+    "release_deg": 0.23802934971844197,
+    "rms_690_1030_deg": 1.816406490473093,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.0,
+     "E1": 0.125,
+     "E2": 2.875,
+     "E3": 2.125,
+     "E4": 0.6250000000001137
+    },
+    "extra_onsets": [],
+    "frozen_rule_rms_deg": 1.8231673976502563
+   },
+   {
+    "case": "aoa -0.5",
+    "trigger_deg": 1.7470810910604824,
+    "landing_deg": 0.390874564249844,
+    "release_deg": 0.2339154488157524,
+    "rms_690_1030_deg": 2.6437597305099185,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.125,
+     "E1": 3.25,
+     "E2": 3.625,
+     "E3": 0.875,
+     "E4": -0.6250000000001137
+    },
+    "extra_onsets": [
+     1030.0
+    ],
+    "frozen_rule_rms_deg": 5.077548261005323
+   },
+   {
+    "case": "aoa +0.5",
+    "trigger_deg": 2.286890740357964,
+    "landing_deg": 0.21186955461645307,
+    "release_deg": 0.2412524243336728,
+    "rms_690_1030_deg": 2.581626632001798,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.0,
+     "E1": -2.875,
+     "E2": 2.25,
+     "E3": 3.625,
+     "E4": 1.7500000000001137
+    },
+    "extra_onsets": [],
+    "frozen_rule_rms_deg": 5.215556151814059
+   },
+   {
+    "case": "aoa 3.6 (case default)",
+    "trigger_deg": 1.7127688241169574,
+    "landing_deg": 0.39370506330389,
+    "release_deg": 0.23295821800446964,
+    "rms_690_1030_deg": 2.911344736849365,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.125,
+     "E1": 4.375,
+     "E2": 4.125,
+     "E3": 1.0,
+     "E4": -0.5000000000001137
+    },
+    "extra_onsets": [
+     1029.9
+    ],
+    "frozen_rule_rms_deg": 5.539272268282171
+   },
+   {
+    "case": "pitch form sec_bank",
+    "trigger_deg": 2.5990431614655694,
+    "landing_deg": -0.03931170474742607,
+    "release_deg": 0.2285207596988009,
+    "rms_690_1030_deg": 2.928056354520965,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.125,
+     "E1": -6.875,
+     "E2": 0.125,
+     "E3": 3.5,
+     "E4": 11.625
+    },
+    "extra_onsets": [],
+    "frozen_rule_rms_deg": 5.818885218063166
+   },
+   {
+    "case": "az lead 12",
+    "trigger_deg": 2.23351444251887,
+    "landing_deg": 0.14900516000104502,
+    "release_deg": 0.23287169966892815,
+    "rms_690_1030_deg": 2.8149925269924663,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.125,
+     "E1": 3.125,
+     "E2": 2.5,
+     "E3": 1.5,
+     "E4": 0.5000000000001137
+    },
+    "extra_onsets": [],
+    "frozen_rule_rms_deg": 5.545996616830247
+   },
+   {
+    "case": "az lead 24",
+    "trigger_deg": 1.179965876515904,
+    "landing_deg": -0.499050092087872,
+    "release_deg": 0.5995799941014167,
+    "rms_690_1030_deg": 5.237935813671858,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.0,
+     "E1": 3.375,
+     "E2": 2.625,
+     "E3": -5.375,
+     "E4": -3.75
+    },
+    "extra_onsets": [
+     264.6,
+     285.1,
+     529.2,
+     652.8,
+     690.4,
+     749.2,
+     777.0,
+     798.5,
+     830.6,
+     844.6,
+     871.3,
+     884.0,
+     897.0,
+     910.8,
+     925.4,
+     940.9,
+     957.1,
+     990.8,
+     1008.6,
+     1027.4
+    ],
+    "frozen_rule_rms_deg": 7.989034791038041
+   },
+   {
+    "case": "az offset +1",
+    "trigger_deg": 1.554640497834194,
+    "landing_deg": -0.4955773018017857,
+    "release_deg": 0.2469886741299556,
+    "rms_690_1030_deg": 4.640161131437625,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.0,
+     "E1": 0.625,
+     "E2": -3.125,
+     "E3": 2.625,
+     "E4": 1.1368683772161603e-13
+    },
+    "extra_onsets": [
+     276.6,
+     657.6,
+     771.6,
+     838.1,
+     948.9,
+     1007.4
+    ],
+    "frozen_rule_rms_deg": 5.736283584934149
+   },
+   {
+    "case": "az offset -1",
+    "trigger_deg": 1.680005883110097,
+    "landing_deg": 0.7825551621622386,
+    "release_deg": 0.2408799967230692,
+    "rms_690_1030_deg": 3.2217491026505187,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.0,
+     "E1": -16.875,
+     "E2": 0.125,
+     "E3": 3.375,
+     "E4": 1.5000000000001137
+    },
+    "extra_onsets": [],
+    "frozen_rule_rms_deg": 6.012597691679587
+   },
+   {
+    "case": "elevation -1",
+    "trigger_deg": 1.43468564383399,
+    "landing_deg": 0.5095315844837576,
+    "release_deg": 0.22988321615476875,
+    "rms_690_1030_deg": 4.715568605151787,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.0,
+     "E1": 13.5,
+     "E2": 5.375,
+     "E3": -0.25,
+     "E4": -1.3750000000001137
+    },
+    "extra_onsets": [
+     295.0,
+     502.4,
+     1027.0
+    ],
+    "frozen_rule_rms_deg": 9.519707262870154
+   },
+   {
+    "case": "elevation -3",
+    "trigger_deg": 2.4593264884279415,
+    "landing_deg": 0.19329899162315134,
+    "release_deg": 0.23449577914010633,
+    "rms_690_1030_deg": 3.2991002524659883,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.0,
+     "E1": -7.25,
+     "E2": 1.0,
+     "E3": 4.125,
+     "E4": 14.0
+    },
+    "extra_onsets": [],
+    "frozen_rule_rms_deg": 6.449275398996253
+   },
+   {
+    "case": "bank +1",
+    "trigger_deg": 2.0075152876037787,
+    "landing_deg": 0.32311791070511264,
+    "release_deg": 0.2395549015011676,
+    "rms_690_1030_deg": 1.679300081894749,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.0,
+     "E1": -1.0,
+     "E2": 2.625,
+     "E3": 2.25,
+     "E4": 0.5000000000001137
+    },
+    "extra_onsets": [],
+    "frozen_rule_rms_deg": 1.7994428219729781
+   },
+   {
+    "case": "bank -1",
+    "trigger_deg": 2.0127250225257765,
+    "landing_deg": 0.3206576998000882,
+    "release_deg": 0.2366265595685949,
+    "rms_690_1030_deg": 1.706891239251043,
+    "onset_error_frames_vs_shift": {
+     "E0": 0.0,
+     "E1": -0.5,
+     "E2": 2.625,
+     "E3": 2.125,
+     "E4": 0.7500000000001137
+    },
+    "extra_onsets": [],
+    "frozen_rule_rms_deg": 1.852660840819252
+   }
+  ]
+ }
+}

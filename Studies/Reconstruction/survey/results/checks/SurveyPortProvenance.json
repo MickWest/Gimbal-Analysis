@@ -1,0 +1,6 @@
+{
+  "driver_source": "fit_survey.py (analysis survey implementation)",
+  "driver_source_sha256": "1b73b4923c7331eecfe65ad4dbfa14fff8c152c25d2fe52630a5b3e9bb34d043",
+  "source_katana_sha256": "9d323cf214336869afc28536bdec8aeea8f487c0406f0d12936b6549c7fa23ba",
+  "scope": "The survey uses the source objective, bounds, feasibility gates, seeds and grid. It fits the panorama from tables, using make_problem and full_graph_path to share the model construction and explicit handling of empty nuisance samples."
+}

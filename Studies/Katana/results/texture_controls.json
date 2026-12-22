@@ -1,0 +1,508 @@
+{
+  "drift": {
+    "additive": {
+      "base": {
+        "raw_rms_deg": 5.359794369913391,
+        "constant_offset_deg": -3.4894361097744833,
+        "constant_rms_deg": 4.068320454875354,
+        "trend_intercept_deg": 1.2224921967567528,
+        "trend_deg_per_az_deg": 0.1805236275128568,
+        "trend_rms_deg": 2.3823461189026114
+      },
+      "fine": {
+        "raw_rms_deg": 4.962328094920017,
+        "constant_offset_deg": -3.026427108397101,
+        "constant_rms_deg": 3.932612246229175,
+        "trend_intercept_deg": 1.2714007079351135,
+        "trend_deg_per_az_deg": 0.16465858929868007,
+        "trend_rms_deg": 2.5332515206159743
+      },
+      "coarse": {
+        "raw_rms_deg": 5.791416457124385,
+        "constant_offset_deg": -3.8582063306371372,
+        "constant_rms_deg": 4.31911431778353,
+        "trend_intercept_deg": 1.3785154535428987,
+        "trend_deg_per_az_deg": 0.20062954087086188,
+        "trend_rms_deg": 2.28508616131152
+      },
+      "even": {
+        "raw_rms_deg": 5.222955755372262,
+        "constant_offset_deg": -3.2519554859531734,
+        "constant_rms_deg": 4.0870591309589965,
+        "trend_intercept_deg": 1.441394102170112,
+        "trend_deg_per_az_deg": 0.1798118387454229,
+        "trend_rms_deg": 2.431869341399901
+      },
+      "odd": {
+        "raw_rms_deg": 5.390362853204261,
+        "constant_offset_deg": -3.4843855674161652,
+        "constant_rms_deg": 4.1127933216715755,
+        "trend_intercept_deg": 1.2927861448489657,
+        "trend_deg_per_az_deg": 0.18302323606124035,
+        "trend_rms_deg": 2.3950255354501557
+      }
+    },
+    "projected": {
+      "base": {
+        "raw_rms_deg": 2.250768598448542,
+        "constant_offset_deg": 0.610425236277498,
+        "constant_rms_deg": 2.1664118525057914,
+        "trend_intercept_deg": 0.5608577733647631,
+        "trend_deg_per_az_deg": -0.0018990310610653594,
+        "trend_rms_deg": 2.1661340677479
+      },
+      "fine": {
+        "raw_rms_deg": 2.5479087913138443,
+        "constant_offset_deg": 1.07343423765488,
+        "constant_rms_deg": 2.310752722877258,
+        "trend_intercept_deg": 0.6097662845431249,
+        "trend_deg_per_az_deg": -0.017764069275242152,
+        "trend_rms_deg": 2.287852153995957
+      },
+      "coarse": {
+        "raw_rms_deg": 2.161922558865008,
+        "constant_offset_deg": 0.24165501541484463,
+        "constant_rms_deg": 2.14837427001309,
+        "trend_intercept_deg": 0.7168810301509094,
+        "trend_deg_per_az_deg": 0.01820688229693973,
+        "trend_rms_deg": 2.1224715887166994
+      },
+      "even": {
+        "raw_rms_deg": 2.3809924142608527,
+        "constant_offset_deg": 0.8479058600988092,
+        "constant_rms_deg": 2.224900116674414,
+        "trend_intercept_deg": 0.7797596787781265,
+        "trend_deg_per_az_deg": -0.0026108198284992275,
+        "trend_rms_deg": 2.224388846282981
+      },
+      "odd": {
+        "raw_rms_deg": 2.2506400418496444,
+        "constant_offset_deg": 0.6154757786358155,
+        "constant_rms_deg": 2.164848762359534,
+        "trend_intercept_deg": 0.6311517214569765,
+        "trend_deg_per_az_deg": 0.0006005774873182192,
+        "trend_rms_deg": 2.164820960696272
+      }
+    }
+  },
+  "blur": {
+    "5_to_95": {
+      "samples": 19,
+      "motion_mean_deg": 17.942760581507446,
+      "speed_mean_px_per_frame": 6.312791138780041,
+      "observed_mean_deg": 17.275608682769704,
+      "observed_coherence_mean": 0.7281516082338841,
+      "additive": {
+        "recorded": {
+          "planted_mean_deg": 28.49331017134961,
+          "0": {
+            "recovered_mean_deg": 28.46919543986985,
+            "bias_mean_deg": -0.024114731479761082,
+            "bias_rms_deg": 0.03063873314659865,
+            "change_mean_deg": 0.0,
+            "change_abs_p95_deg": 0.0,
+            "coherence_mean": 0.7374720496401718,
+            "rms_to_observed_deg": 11.244044470856425,
+            "rms_to_motion_deg": 10.534508201942232
+          },
+          "6": {
+            "recovered_mean_deg": 28.0232841919269,
+            "bias_mean_deg": -0.47002597942270835,
+            "bias_rms_deg": 0.48157736960652314,
+            "change_mean_deg": -0.4459112479429435,
+            "change_abs_p95_deg": 0.584203078136643,
+            "coherence_mean": 0.7742870370609924,
+            "rms_to_observed_deg": 10.804140459946932,
+            "rms_to_motion_deg": 10.087952146795683
+          },
+          "12.6": {
+            "recovered_mean_deg": 27.157726791338998,
+            "bias_mean_deg": -1.33558338001061,
+            "bias_rms_deg": 1.3693939889177225,
+            "change_mean_deg": -1.3114686485308453,
+            "change_abs_p95_deg": 1.7826609325568694,
+            "coherence_mean": 0.8221801037395842,
+            "rms_to_observed_deg": 9.955132163819005,
+            "rms_to_motion_deg": 9.22338648349638
+          }
+        },
+        "elongated": {
+          "planted_mean_deg": 28.49331017134961,
+          "0": {
+            "recovered_mean_deg": 28.850464351851304,
+            "bias_mean_deg": 0.3571541805016964,
+            "bias_rms_deg": 2.566322160239482,
+            "change_mean_deg": 0.0,
+            "change_abs_p95_deg": 0.0,
+            "coherence_mean": 0.6773898454310334,
+            "rms_to_observed_deg": 11.896270250991481,
+            "rms_to_motion_deg": 11.222882490601311
+          },
+          "6": {
+            "recovered_mean_deg": 28.30370073750839,
+            "bias_mean_deg": -0.18960943384122012,
+            "bias_rms_deg": 2.549095074174204,
+            "change_mean_deg": -0.5467636143429135,
+            "change_abs_p95_deg": 0.6690269696398289,
+            "coherence_mean": 0.6829594305097922,
+            "rms_to_observed_deg": 11.3652937939223,
+            "rms_to_motion_deg": 10.692761544086135
+          },
+          "12.6": {
+            "recovered_mean_deg": 26.704883192612904,
+            "bias_mean_deg": -1.7884269787367035,
+            "bias_rms_deg": 3.0410717422611224,
+            "change_mean_deg": -2.1455811592383993,
+            "change_abs_p95_deg": 2.6392666772140854,
+            "coherence_mean": 0.7116320654583133,
+            "rms_to_observed_deg": 9.800517155587878,
+            "rms_to_motion_deg": 9.130221467674598
+          }
+        },
+        "weak": {
+          "planted_mean_deg": 28.49331017134961,
+          "0": {
+            "recovered_mean_deg": 29.440528394333025,
+            "bias_mean_deg": 0.9472182229834157,
+            "bias_rms_deg": 7.204856597797108,
+            "change_mean_deg": 0.0,
+            "change_abs_p95_deg": 0.0,
+            "coherence_mean": 0.22826644800261706,
+            "rms_to_observed_deg": 14.19012599744625,
+            "rms_to_motion_deg": 13.561935342454321
+          },
+          "6": {
+            "recovered_mean_deg": 26.942733244546112,
+            "bias_mean_deg": -1.5505769268034988,
+            "bias_rms_deg": 6.428652090029061,
+            "change_mean_deg": -2.4977951497869135,
+            "change_abs_p95_deg": 4.633543098680958,
+            "coherence_mean": 0.2641225425903415,
+            "rms_to_observed_deg": 11.600887904934854,
+            "rms_to_motion_deg": 10.977646084131683
+          },
+          "12.6": {
+            "recovered_mean_deg": 22.665369845870693,
+            "bias_mean_deg": -5.827940325478915,
+            "bias_rms_deg": 7.426967431000145,
+            "change_mean_deg": -6.77515854846233,
+            "change_abs_p95_deg": 12.643702903989404,
+            "coherence_mean": 0.383670005515742,
+            "rms_to_observed_deg": 7.208247064657264,
+            "rms_to_motion_deg": 6.624174838132894
+          }
+        }
+      },
+      "projected": {
+        "recorded": {
+          "planted_mean_deg": 18.942471478943187,
+          "0": {
+            "recovered_mean_deg": 18.93115943605927,
+            "bias_mean_deg": -0.011312042883914549,
+            "bias_rms_deg": 0.027474657332219363,
+            "change_mean_deg": 0.0,
+            "change_abs_p95_deg": 0.0,
+            "coherence_mean": 0.736070700658367,
+            "rms_to_observed_deg": 1.9189916910053362,
+            "rms_to_motion_deg": 1.051427075240299
+          },
+          "6": {
+            "recovered_mean_deg": 18.81555633977237,
+            "bias_mean_deg": -0.1269151391708147,
+            "bias_rms_deg": 0.15875459342398254,
+            "change_mean_deg": -0.11560309628689867,
+            "change_abs_p95_deg": 0.2533096998298673,
+            "coherence_mean": 0.7739865561586547,
+            "rms_to_observed_deg": 1.8405644744148166,
+            "rms_to_motion_deg": 0.9413895971469726
+          },
+          "12.6": {
+            "recovered_mean_deg": 18.576947565842897,
+            "bias_mean_deg": -0.3655239131002908,
+            "bias_rms_deg": 0.4515878074578666,
+            "change_mean_deg": -0.354211870216377,
+            "change_abs_p95_deg": 0.8040206901159633,
+            "coherence_mean": 0.822905171945254,
+            "rms_to_observed_deg": 1.7020493405284318,
+            "rms_to_motion_deg": 0.7534985695511814
+          }
+        },
+        "elongated": {
+          "planted_mean_deg": 18.942471478943187,
+          "0": {
+            "recovered_mean_deg": 19.318256511531413,
+            "bias_mean_deg": 0.37578503258822665,
+            "bias_rms_deg": 2.5975979802674622,
+            "change_mean_deg": 0.0,
+            "change_abs_p95_deg": 0.0,
+            "coherence_mean": 0.6748146035071747,
+            "rms_to_observed_deg": 3.415610537330608,
+            "rms_to_motion_deg": 2.991068950104475
+          },
+          "6": {
+            "recovered_mean_deg": 19.258781549601732,
+            "bias_mean_deg": 0.3163100706585446,
+            "bias_rms_deg": 2.565088008937828,
+            "change_mean_deg": -0.059474961929679854,
+            "change_abs_p95_deg": 0.13897475996432135,
+            "coherence_mean": 0.6829600478638612,
+            "rms_to_observed_deg": 3.3633224095631618,
+            "rms_to_motion_deg": 2.941819918276295
+          },
+          "12.6": {
+            "recovered_mean_deg": 19.100841234552554,
+            "bias_mean_deg": 0.1583697556093688,
+            "bias_rms_deg": 2.3969634443225663,
+            "change_mean_deg": -0.21741527697885862,
+            "change_abs_p95_deg": 0.559467217865916,
+            "coherence_mean": 0.717982342660277,
+            "rms_to_observed_deg": 3.157178851896937,
+            "rms_to_motion_deg": 2.73551882325511
+          }
+        },
+        "weak": {
+          "planted_mean_deg": 18.942471478943187,
+          "0": {
+            "recovered_mean_deg": 19.913048043385817,
+            "bias_mean_deg": 0.9705765644426296,
+            "bias_rms_deg": 7.28677533021969,
+            "change_mean_deg": 0.0,
+            "change_abs_p95_deg": 0.0,
+            "coherence_mean": 0.22716456224170264,
+            "rms_to_observed_deg": 7.813154503585484,
+            "rms_to_motion_deg": 7.512654945564831
+          },
+          "6": {
+            "recovered_mean_deg": 19.486964178671254,
+            "bias_mean_deg": 0.5444926997280675,
+            "bias_rms_deg": 6.2562120454798436,
+            "change_mean_deg": -0.42608386471456217,
+            "change_abs_p95_deg": 2.3774035534433517,
+            "coherence_mean": 0.2664244865698281,
+            "rms_to_observed_deg": 6.7479773364568745,
+            "rms_to_motion_deg": 6.44404986313555
+          },
+          "12.6": {
+            "recovered_mean_deg": 18.767300395687865,
+            "bias_mean_deg": -0.17517108325532224,
+            "bias_rms_deg": 4.591539669821412,
+            "change_mean_deg": -1.1457476476979505,
+            "change_abs_p95_deg": 6.074600951290215,
+            "coherence_mean": 0.3897317404439513,
+            "rms_to_observed_deg": 4.9805074198145665,
+            "rms_to_motion_deg": 4.682886614266669
+          }
+        }
+      }
+    },
+    "5_to_495": {
+      "samples": 99,
+      "motion_mean_deg": 23.264304988670418,
+      "speed_mean_px_per_frame": 5.557296149706116,
+      "observed_mean_deg": 24.694431557185638,
+      "observed_coherence_mean": 0.7330179988873478,
+      "additive": {
+        "recorded": {
+          "planted_mean_deg": 31.36042884072744,
+          "0": {
+            "recovered_mean_deg": 31.32361761961465,
+            "bias_mean_deg": -0.03681122111278856,
+            "bias_rms_deg": 0.0514815510824161,
+            "change_mean_deg": 0.0,
+            "change_abs_p95_deg": 0.0,
+            "coherence_mean": 0.7291145502044026,
+            "rms_to_observed_deg": 7.370083824523322,
+            "rms_to_motion_deg": 8.255000516096416
+          },
+          "6": {
+            "recovered_mean_deg": 30.933099541760704,
+            "bias_mean_deg": -0.4273292989667353,
+            "bias_rms_deg": 0.44651306693125803,
+            "change_mean_deg": -0.3905180778539465,
+            "change_abs_p95_deg": 0.607359173791491,
+            "coherence_mean": 0.7672328247068864,
+            "rms_to_observed_deg": 7.015489051982439,
+            "rms_to_motion_deg": 7.8631775107542685
+          },
+          "12.6": {
+            "recovered_mean_deg": 30.193522619254644,
+            "bias_mean_deg": -1.1669062214727972,
+            "bias_rms_deg": 1.2196313365077076,
+            "change_mean_deg": -1.1300950003600083,
+            "change_abs_p95_deg": 1.7713370886014528,
+            "coherence_mean": 0.818345711610832,
+            "rms_to_observed_deg": 6.3524629949259745,
+            "rms_to_motion_deg": 7.124935430253151
+          }
+        },
+        "elongated": {
+          "planted_mean_deg": 31.36042884072744,
+          "0": {
+            "recovered_mean_deg": 31.48280062123557,
+            "bias_mean_deg": 0.12237178050812897,
+            "bias_rms_deg": 2.363311359651242,
+            "change_mean_deg": 0.0,
+            "change_abs_p95_deg": 0.0,
+            "coherence_mean": 0.6864642158942189,
+            "rms_to_observed_deg": 7.9078013405767305,
+            "rms_to_motion_deg": 8.726990373585243
+          },
+          "6": {
+            "recovered_mean_deg": 31.07675498942431,
+            "bias_mean_deg": -0.2836738513031302,
+            "bias_rms_deg": 2.3763675530378845,
+            "change_mean_deg": -0.4060456318112599,
+            "change_abs_p95_deg": 0.6349485560519255,
+            "coherence_mean": 0.6931962656807449,
+            "rms_to_observed_deg": 7.5358719291761105,
+            "rms_to_motion_deg": 8.327571816595775
+          },
+          "12.6": {
+            "recovered_mean_deg": 29.91972251227762,
+            "bias_mean_deg": -1.4407063284498205,
+            "bias_rms_deg": 2.7059018338581198,
+            "change_mean_deg": -1.5630781089579493,
+            "change_abs_p95_deg": 2.505008154689351,
+            "coherence_mean": 0.7233765003572321,
+            "rms_to_observed_deg": 6.466047470307941,
+            "rms_to_motion_deg": 7.16923703687494
+          }
+        },
+        "weak": {
+          "planted_mean_deg": 31.36042884072744,
+          "0": {
+            "recovered_mean_deg": 31.173261820788944,
+            "bias_mean_deg": -0.18716701993849622,
+            "bias_rms_deg": 8.206710146079406,
+            "change_mean_deg": 0.0,
+            "change_abs_p95_deg": 0.0,
+            "coherence_mean": 0.25019252022716293,
+            "rms_to_observed_deg": 10.975401032486552,
+            "rms_to_motion_deg": 11.42098760165393
+          },
+          "6": {
+            "recovered_mean_deg": 29.587001729269513,
+            "bias_mean_deg": -1.7734271114579279,
+            "bias_rms_deg": 7.295172117363882,
+            "change_mean_deg": -1.5862600915194305,
+            "change_abs_p95_deg": 3.8602240357907887,
+            "coherence_mean": 0.28821700677055895,
+            "rms_to_observed_deg": 9.113651094061135,
+            "rms_to_motion_deg": 9.466680141201659
+          },
+          "12.6": {
+            "recovered_mean_deg": 26.83642861713517,
+            "bias_mean_deg": -4.524000223592271,
+            "bias_rms_deg": 6.809561206200172,
+            "change_mean_deg": -4.336833203653775,
+            "change_abs_p95_deg": 10.37588944861573,
+            "coherence_mean": 0.4083153915884721,
+            "rms_to_observed_deg": 6.01262693129743,
+            "rms_to_motion_deg": 6.054631333688673
+          }
+        }
+      },
+      "projected": {
+        "recorded": {
+          "planted_mean_deg": 24.154322539941017,
+          "0": {
+            "recovered_mean_deg": 24.150023504985473,
+            "bias_mean_deg": -0.004299034955543056,
+            "bias_rms_deg": 0.04391186728059547,
+            "change_mean_deg": 0.0,
+            "change_abs_p95_deg": 0.0,
+            "coherence_mean": 0.7281509855168103,
+            "rms_to_observed_deg": 2.465176536071156,
+            "rms_to_motion_deg": 1.0198392317056209
+          },
+          "6": {
+            "recovered_mean_deg": 24.026560945667725,
+            "bias_mean_deg": -0.12776159427329273,
+            "bias_rms_deg": 0.16239608706488456,
+            "change_mean_deg": -0.12346255931774924,
+            "change_abs_p95_deg": 0.27061932087188717,
+            "coherence_mean": 0.7669098929439204,
+            "rms_to_observed_deg": 2.500037933607086,
+            "rms_to_motion_deg": 0.9090454276169769
+          },
+          "12.6": {
+            "recovered_mean_deg": 23.784982172533475,
+            "bias_mean_deg": -0.36934036740754045,
+            "bias_rms_deg": 0.4549939891939557,
+            "change_mean_deg": -0.3650413324519977,
+            "change_abs_p95_deg": 0.8416786719544518,
+            "coherence_mean": 0.8186439309181959,
+            "rms_to_observed_deg": 2.579106861135002,
+            "rms_to_motion_deg": 0.7302448454886394
+          }
+        },
+        "elongated": {
+          "planted_mean_deg": 24.154322539941017,
+          "0": {
+            "recovered_mean_deg": 24.326886776203498,
+            "bias_mean_deg": 0.1725642362624807,
+            "bias_rms_deg": 2.383067074375854,
+            "change_mean_deg": 0.0,
+            "change_abs_p95_deg": 0.0,
+            "coherence_mean": 0.6845924378396628,
+            "rms_to_observed_deg": 3.523645037733593,
+            "rms_to_motion_deg": 2.6981434938077387
+          },
+          "6": {
+            "recovered_mean_deg": 24.279459178455838,
+            "bias_mean_deg": 0.12513663851482254,
+            "bias_rms_deg": 2.35938280630889,
+            "change_mean_deg": -0.04742759774765817,
+            "change_abs_p95_deg": 0.16107495783671041,
+            "coherence_mean": 0.6928298744812276,
+            "rms_to_observed_deg": 3.5121812344375365,
+            "rms_to_motion_deg": 2.656004194083384
+          },
+          "12.6": {
+            "recovered_mean_deg": 24.17015087270449,
+            "bias_mean_deg": 0.015828332763473844,
+            "bias_rms_deg": 2.2165821429116965,
+            "change_mean_deg": -0.15673590349900846,
+            "change_abs_p95_deg": 0.6228526689439704,
+            "coherence_mean": 0.7266061179715952,
+            "rms_to_observed_deg": 3.418740526307195,
+            "rms_to_motion_deg": 2.472996571482439
+          }
+        },
+        "weak": {
+          "planted_mean_deg": 24.154322539941017,
+          "0": {
+            "recovered_mean_deg": 24.00310890865628,
+            "bias_mean_deg": -0.15121363128473836,
+            "bias_rms_deg": 8.259907961211786,
+            "change_mean_deg": 0.0,
+            "change_abs_p95_deg": 0.0,
+            "coherence_mean": 0.24921945080363428,
+            "rms_to_observed_deg": 8.850384685060707,
+            "rms_to_motion_deg": 8.33610421434806
+          },
+          "6": {
+            "recovered_mean_deg": 23.85693553160697,
+            "bias_mean_deg": -0.29738700833404885,
+            "bias_rms_deg": 7.004016879972369,
+            "change_mean_deg": -0.14617337704931033,
+            "change_abs_p95_deg": 2.5942989009233517,
+            "coherence_mean": 0.2888681483247125,
+            "rms_to_observed_deg": 7.652970151371509,
+            "rms_to_motion_deg": 7.066171123670341
+          },
+          "12.6": {
+            "recovered_mean_deg": 23.631676065023452,
+            "bias_mean_deg": -0.5226464749175661,
+            "bias_rms_deg": 4.850517898025692,
+            "change_mean_deg": -0.3714328436328267,
+            "change_abs_p95_deg": 7.835242551037914,
+            "coherence_mean": 0.41085493622275937,
+            "rms_to_observed_deg": 5.6608031260527225,
+            "rms_to_motion_deg": 4.876164788683551
+          }
+        }
+      }
+    }
+  }
+}

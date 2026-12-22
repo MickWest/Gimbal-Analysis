@@ -1,0 +1,12 @@
+# What the checks establish
+
+[Claim index](Claims.md) · [Calculation guide](Reproduce.md)
+
+| Question | Observation or calculation | Limit |
+|---|---|---|
+| When was the illustrated sighting? | [Matching the clouds](Graves.md#repeat-the-frame-match) places the picture on slide 10 near WMV frame 514, about 17.15 seconds into the clip. The slide describes an observation within ten nautical miles. | An illustration cannot time a radar range reading or establish closest approach. [Compare the accounts](GravesSources.md). |
+| When does the modeled target turn? | In the 8 [NM](README.md#terms-in-the-tests) example the ground component reverses near label 771. The horizontal airspeed average plotted at 891 covers 881–981 and centers on 931. [Compare image and model clocks](FrameTiming.md). | Ground reversal, minimum airspeed and change of altitude describe different events. Agreement in time depends on the path and on which event is compared. [Change the assumptions](Rise.md). |
+| Does the patch rise? | The patch moves upward relative to the clouds across the long rotation. [Compare the symbol, patch and cloud features](PanoramaRise.md). | The inferred height change depends on the line of sight, cloud distance and range. [Check one path across three intervals](ThreeIntervals.md). |
+| Is the shape simply turning in place? | The [axis ratio](Glare.md) changes and the ends become unequal. A rigid rotation of a fixed outline misses both. | This tests a particular image model. The [optical calculations](Shape.md) use assumed camera properties and cannot identify the source. |
+
+The tests reuse one video. A second calculation on its pixels can expose a processing error. It supplies no independent range measurement.

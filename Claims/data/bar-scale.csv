@@ -1,0 +1,4 @@
+indicator,low_frame,before_ft,during_ft,after_ft,span_531_1031_ft,limit_if_10ft_bin
+centered_offset,917,-0.668139,-0.323026,0.283461,2.859626,3.496961
+raw_offset,917,-0.663272,-0.326143,0.294751,2.824474,3.540482
+nominal_center,914,-0.678084,-0.29753,0.404687,2.70458,3.697432

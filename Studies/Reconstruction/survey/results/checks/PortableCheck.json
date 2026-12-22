@@ -1,0 +1,51 @@
+{
+  "status": "pass",
+  "scope": "Portable import/fit/save/derived-path plumbing; two optimizer evaluations are not convergence or scientific validation.",
+  "neutral_working_directory": true,
+  "private_environment_variables_unset": true,
+  "data_unchanged": true,
+  "input_sha256_before": {
+    "cloud_matches.csv": "78aceedd003eaf621c3078fb2a3118f4cdf70fbcb487505ff12b779bbce94f2d",
+    "cloud_matches.json": "dbdcc491ac8692f2adcc24a404966648634c4087ceaff373034c3d732fc4cf3b",
+    "control_validation/airdata_hud_verified.json": "a5f176063b47075b277b215197db89d070e8a0c1d9b49fe046273e8211153751",
+    "hud_pixels.json": "e4a08afb1e31c9843db69423df4ee858d70294d93e443307ac79370d3db03b3f",
+    "joint_validation/bank_calibration.json": "929077a4919ce7a7e18ce2484739b6537060121bf0b20f3cf1e499df41c36c58",
+    "provenance.json": "25bf9bcf932ee8e49c92587b2e57b58bc52362f98772c1b2e6ff5a16de2bc843",
+    "sitrec_far_snapshot.json": "ea2759d495eeb6717092b8e0b7df5bd6ca14de096319b5b61ec0ad4ff3f7c794",
+    "sitrec_near_snapshot.json": "a6de234d41330f4212ad0446c46827cbe679ca5d19f2d9ded53e746ce9fd08ee",
+    "source_katana.json": "7247e6c1bc491e1e82536097afa45ea8e571cb854682e7f0db8dca734d781f9f",
+    "target_measurements.json": "aed7b55c18ef9983b24d8037b95a6a759284fbc7598f095933999fda5ffbc544"
+  },
+  "input_sha256_after": {
+    "cloud_matches.csv": "78aceedd003eaf621c3078fb2a3118f4cdf70fbcb487505ff12b779bbce94f2d",
+    "cloud_matches.json": "dbdcc491ac8692f2adcc24a404966648634c4087ceaff373034c3d732fc4cf3b",
+    "control_validation/airdata_hud_verified.json": "a5f176063b47075b277b215197db89d070e8a0c1d9b49fe046273e8211153751",
+    "hud_pixels.json": "e4a08afb1e31c9843db69423df4ee858d70294d93e443307ac79370d3db03b3f",
+    "joint_validation/bank_calibration.json": "929077a4919ce7a7e18ce2484739b6537060121bf0b20f3cf1e499df41c36c58",
+    "provenance.json": "25bf9bcf932ee8e49c92587b2e57b58bc52362f98772c1b2e6ff5a16de2bc843",
+    "sitrec_far_snapshot.json": "ea2759d495eeb6717092b8e0b7df5bd6ca14de096319b5b61ec0ad4ff3f7c794",
+    "sitrec_near_snapshot.json": "a6de234d41330f4212ad0446c46827cbe679ca5d19f2d9ded53e746ce9fd08ee",
+    "source_katana.json": "7247e6c1bc491e1e82536097afa45ea8e571cb854682e7f0db8dca734d781f9f",
+    "target_measurements.json": "aed7b55c18ef9983b24d8037b95a6a759284fbc7598f095933999fda5ffbc544"
+  },
+  "custom_module_locations_relative_to_package": {
+    "geometry": "engine/geometry.py",
+    "joint_validation": "engine/joint_validation.py",
+    "near_problem": "engine/near_problem.py",
+    "fit_driver": "engine/fit_driver.py",
+    "joint_shape_outer": "engine/joint_shape_outer.py",
+    "panorama": "engine/panorama.py",
+    "airdata": "engine/airdata.py",
+    "airdata_observations": "engine/airdata_observations.py",
+    "camera_models": "engine/camera_models.py",
+    "sitrec_scene": "engine/sitrec_scene.py",
+    "hud_pixels": "engine/hud_pixels.py",
+    "data_paths": "engine/data_paths.py",
+    "camera": "camera.py"
+  },
+  "shape_rows": 207,
+  "fit_success": false,
+  "fit_nfev": 2,
+  "near_fit_nfev": 2,
+  "near_fit_success": false
+}

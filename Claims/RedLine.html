@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gimbal · Testing the red line</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f7f3;color:#162d39;font:17px/1.5 system-ui,sans-serif}
+main{width:min(1320px,94%);margin:1.7rem auto 3rem}a{color:#056166;text-underline-offset:.2em}
+nav{display:flex;gap:1.2em;flex-wrap:wrap;font-size:.92rem}h1{font:600 clamp(2rem,4vw,3.3rem)/1.1 Georgia,serif;margin:.55em 0 .3em}
+p{max-width:76ch;margin:.6rem 0 1rem}h2{font-size:1.32rem;line-height:1.25;margin:0 0 .7rem}
+section{display:grid;grid-template-columns:2.2fr minmax(285px,1fr);align-items:start;gap:1.6rem;margin:1.5rem 0}
+video,img{display:block;width:100%;background:#0b1620}video{aspect-ratio:1440/936}aside img{aspect-ratio:200/114;max-width:320px;margin:auto}#positions{width:100%;min-width:0;font-size:.9rem}#positions caption{text-align:left}#positions [aria-current="true"]{background:#d9efeb;color:#113c42;font-weight:bold}
+small,figcaption{display:block;color:#425961;margin:.4rem 0 .8rem;font-size:.89rem}figure{margin:0}
+button{font:inherit;font-size:.95rem;padding:.55rem .85rem;color:#144552;background:white;border:1px solid #97adb3;border-radius:.35rem;cursor:pointer}
+button[aria-pressed=true],button:hover{background:#105963;color:white}button:focus-visible{outline:3px solid #ba6923}
+#times{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.6rem}#explain{min-height:4em}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:right;min-width:min(100%,28rem)}
+td,th{border-bottom:1px solid #c7d3d4;padding:.45em .55em}th:first-child,td:first-child{text-align:left}
+article{display:grid;grid-template-columns:1fr 1fr;gap:2rem;border-top:1px solid #aabcbd;padding-top:1.5rem}
+@media(max-width:940px){section,article{grid-template-columns:1fr;gap:1rem}aside{max-width:560px}body{font-size:16px}}
+</style>
+<main>
+<nav><a href="Reader.html#C23">← C23 in the evidence reader</a><a href="RedLine.md">Full analysis and methods</a><a href="../Media/README.md#horizon-arms-and-the-dark-patch-at-half-speed">Open replay</a><a href="Reproduce.md">Run the checks</a></nav>
+<h1>Do the horizon arms follow the patch?</h1>
+<p><strong>Both rise during the long turn. The arms rise about twice as far.</strong> Watch the lower left view. Even with the dark patch held still, the arms move above their starting line.</p>
+<section>
+<figure>
+<video id="movie" controls preload="metadata" playsinline poster="data/RedLine.png" data-src="data/RedLine.mp4" aria-label="Cloud-aligned replay and patch-locked comparison from the released video"></video>
+<p id="restore-hint">To play the local comparison, restore <code>horizon-arms-and-the-dark-patch-at-half-speed</code> from the <a href="../Media/README.md#horizon-arms-and-the-dark-patch-at-half-speed">media catalog</a>. The five buttons also select stills below.</p>
+<figcaption>Our reconstruction from the released WMV. Red marks the arms and blue marks the patch at frame 867. The shading shows the middle 80% of the third image rotation. No flight path was used to place the frames.</figcaption>
+<h2>Compare five moments</h2>
+<div id="times">
+<button data-w="770" data-e="65" aria-pressed="false">Ground reversal</button>
+<button data-w="867" data-e="162" aria-pressed="false">Turn 10%</button>
+<button data-w="890" data-e="185" aria-pressed="false">Turn 50%</button>
+<button data-w="924" data-e="220" aria-pressed="true">Turn 90%</button>
+<button data-w="940" data-e="237" aria-pressed="false">Air sign change</button>
+</div>
+<small>Select a moment to see the crop and highlight the measurements. With the video restored, this also pauses the replay. Model labels and video frames align only approximately.</small>
+</figure>
+<aside>
+<h2>The red-line edit</h2>
+<img id="crop" src="data/red-220.png" alt="Red-line edit at visible label 925"><small>Crop from <a href="https://x.com/MvonRen/status/2135258537400189165">Marik von Rennenkampff’s post</a>. The clip credits <a href="https://x.com/ZaineMichael1">@ZaineMichael1</a>. Original recording courtesy of the <a href="https://www.dvidshub.net/video/956955/gimbal-uap">U.S. Navy</a>. Measurements by Gimbal Analysis.</small>
+<small id="label">Edit 7.33 s · visible label 925 · WMV 924</small>
+<div aria-live="polite" id="explain">By 90% of the turn the gap has increased by 2.73 native pixels. The arms have pulled away from the patch.</div>
+<table id="positions"><caption>Rows in the red-line edit, in pixels</caption>
+<thead><tr><th scope="col">Time</th><th scope="col">Arms</th><th scope="col">Patch</th><th scope="col">Gap</th></tr></thead><tbody>
+<tr data-edit="65"><th scope="row">2.17 s</th><td>319.8</td><td>354.3</td><td>34.5</td></tr>
+<tr data-edit="162"><th scope="row">5.40 s</th><td>319.4</td><td>351.7</td><td>32.3</td></tr>
+<tr data-edit="185"><th scope="row">6.17 s</th><td>318.0</td><td>351.1</td><td>32.9</td></tr>
+<tr data-edit="220" aria-current="true"><th scope="row">7.33 s</th><td>315.0</td><td>349.6</td><td>34.6</td></tr>
+<tr data-edit="237"><th scope="row">7.90 s</th><td>314.5</td><td>348.8</td><td>34.3</td></tr>
+</tbody></table><small>Rows increase downward. The crop shows one frame. Each position and gap is a seven-frame median. The selection stays fixed during playback. <a href="data/red-edit.csv">Frame data</a></small>
+<p><strong>Measure the patch directly.</strong> Between <a href="RedLine.md">the edit’s own 10% and 90% crossings</a> at 5.33 and 7.23 s, the arms rise about 4.4 pixels and the patch rises 2.0. The buttons use the WMV crossings, which fall on slightly different frames. The edit is rescaled. Compare relative motion within each video.</p>
+</aside>
+</section>
+<article><div>
+<h2>How far did each feature rise?</h2>
+<table>
+<thead><tr><th>WMV 867–924</th><th>Projected</th><th>Additive</th></tr></thead>
+<tbody>
+<tr><td>Horizon arms</td><td>5.37</td><td>5.61</td></tr>
+<tr><td>Dark patch</td><td>2.64</td><td>2.80</td></tr>
+<tr><td>Increase in gap</td><td>2.73</td><td>2.81</td></tr>
+<tr><td>Frame center</td><td>2.99</td><td>3.15</td></tr>
+<tr><td>Fixed ring</td><td>7.52</td><td>7.76</td></tr>
+</tbody></table>
+<small>Native pixels under two leveling rules. The player uses the projected rule. Extra digits let you check the arithmetic.</small>
+<p>Leveling rotates a symbol 59 pixels above the frame center toward the vertical. Its height in the panorama changes. The arms also move slightly relative to the ring. Cloud alignment adds a shared shift to all three features.</p>
+</div><div>
+<h2>What does the overlap mean?</h2>
+<p>The apparent rise starts before the third turn. In the nearby model the source is already climbing. Over the turn it gains 38.6 feet. Holding the modeled viewing angle fixed leaves 36.5 feet of gain from the assumed approach.</p>
+<p>The model reaches low airspeed during the turn. Its along-track ground component changes sign about 3.2 seconds before the 10% point. The air component changes sign about half a second after the 90% point. Neither gives an independently timed radar reversal.</p>
+<p>As a check, another path with the same sightlines and endpoint distances climbs 14.6 feet over the turn and never reverses along the chosen direction.</p>
+</div></article>
+<nav><a href="data/red-native.csv">WMV measurements</a><a href="data/red-direct.csv">Direct cloud matches</a><a href="data/red-edit.csv">Edit measurements</a><a href="data/red-summary.json">Checks</a><a href="data/model.csv">Model</a><a href="scripts/redline.py">Code</a></nav>
+</main>
+<script>
+const el=id=>document.getElementById(id), video=el('movie'), buttons=Array.from(document.querySelectorAll('button'));
+video.addEventListener('loadedmetadata',()=>{el('restore-hint').hidden=true;});
+video.addEventListener('error',()=>{el('restore-hint').hidden=false; video.controls=false;});
+if(!video.hasAttribute('src') && video.dataset.src) video.src=video.dataset.src;
+const notes=[
+ 'The modeled ground component changes sign at label 771. The third turn is still about 3.2 seconds away.',
+ 'The two guides are set here. In the red-line edit, the ridge is already close to the upper edge of the red stripe.',
+ 'The image has turned halfway. In the nearby model the source is climbing and moving slowly through the air.',
+ el('explain').textContent,
+ 'The modeled air component along the chosen line changes sign at label 941. The 90% point was about half a second earlier.'
+];
+for (const [i,b] of buttons.entries()) b.addEventListener('click',()=>{
+ const w=Number(b.dataset.w), e=Number(b.dataset.e);
+ if(video.readyState>=1){video.pause(); video.currentTime=(w-750+.25)*1001/15000;}
+ for(const a of buttons)a.setAttribute('aria-pressed',String(a===b));
+ el('crop').src='data/red-'+e+'.png';
+ el('crop').alt='Red-line edit at visible label '+(w+1);
+ for(const row of document.querySelectorAll('#positions [data-edit]')){
+   if(Number(row.dataset.edit)===e)row.setAttribute('aria-current','true');
+   else row.removeAttribute('aria-current');
+ }
+ el('explain').textContent=notes[i];
+ el('label').textContent='Edit '+(e/30).toFixed(2)+' s · visible label '+(w+1)+' · WMV '+w;
+});
+</script>
+</html>

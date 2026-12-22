@@ -1,0 +1,55 @@
+case,half_window_samples,active,beta,matching
+Figure 6,3,79,0.162349,0
+Figure 6,6,79,0.107012,0
+Figure 6,12,79,0.143507,0
+Exact rays at fixed altitude,3,79,0.996415,53
+Exact rays at fixed altitude,6,79,0.680201,38
+Exact rays at fixed altitude,12,79,0.412372,18
+Paper ray approximation,3,80,0.167147,0
+Paper ray approximation,6,80,0.159144,0
+Paper ray approximation,12,80,0.144293,0
+Paper ray approximation chord,3,0,,
+Paper ray approximation chord,6,0,,
+Paper ray approximation chord,12,0,,
+Paper ray approximation fixed ratio,3,80,0.791839,80
+Paper ray approximation fixed ratio,6,80,0.791839,80
+Paper ray approximation fixed ratio,12,80,0.791839,80
+smooth,3,80,0.146121,0
+smooth,6,80,0.139879,0
+smooth,12,80,0.128502,0
+smooth chord,3,0,,
+smooth chord,6,0,,
+smooth chord,12,0,,
+smooth fixed ratio,3,80,0.671137,80
+smooth fixed ratio,6,80,0.671137,80
+smooth fixed ratio,12,80,0.671137,80
+True level source,3,80,-1e-06,0
+True level source,6,80,-1e-06,0
+True level source,12,80,-1e-06,0
+smooth_thirty,3,80,0.158207,0
+smooth_thirty,6,80,0.151034,0
+smooth_thirty,12,80,0.137818,0
+smooth_thirty chord,3,0,,
+smooth_thirty chord,6,0,,
+smooth_thirty chord,12,0,,
+smooth_thirty fixed ratio,3,80,0.733333,80
+smooth_thirty fixed ratio,6,80,0.733333,80
+smooth_thirty fixed ratio,12,80,0.733333,80
+nominal,3,80,0.132263,0
+nominal,6,80,0.12593,0
+nominal,12,80,0.114224,0
+nominal chord,3,0,,
+nominal chord,6,0,,
+nominal chord,12,0,,
+nominal fixed ratio,3,80,0.659791,80
+nominal fixed ratio,6,80,0.659791,80
+nominal fixed ratio,12,80,0.659791,80
+fixed_level,3,80,0.159141,0
+fixed_level,6,80,0.151822,0
+fixed_level,12,80,0.138294,0
+fixed_level chord,3,0,,
+fixed_level chord,6,0,,
+fixed_level chord,12,0,,
+fixed_level fixed ratio,3,80,0.73566,80
+fixed_level fixed ratio,6,80,0.73566,80
+fixed_level fixed ratio,12,80,0.73566,80

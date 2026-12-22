@@ -1,0 +1,2 @@
+100% = -65.2235 degrees. Label 891: 50.077%. Center 931: 96.969%.
+Air minimum: {'plotted_label': 891, 'mean_kt': 33.992184, 'mean_start': 881, 'mean_end': 981, 'mean_center': 931.0, 'interval_kt': 30.87281, 'interval_start': 941, 'interval_end': 951, 'interval_midpoint': 946, 'vertical_kt_at_interval': 12.588969}

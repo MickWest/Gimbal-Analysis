@@ -1,0 +1,47 @@
+{
+  "videos": [
+    {
+      "file": "media/NearCloudComparison.mp4",
+      "width": 856,
+      "height": 476,
+      "frames": 1031,
+      "duration_s": 34.401033,
+      "complete_decode": "pass"
+    },
+    {
+      "file": "media/SourceViewingCopy.mp4",
+      "width": 640,
+      "height": 480,
+      "frames": 1031,
+      "duration_s": 34.401033,
+      "complete_decode": "pass"
+    },
+    {
+      "file": "media/TurningCloudComparison.mp4",
+      "width": 856,
+      "height": 476,
+      "frames": 1031,
+      "duration_s": 34.401033,
+      "complete_decode": "pass"
+    },
+    {
+      "file": "media/StraightCloudComparison.mp4",
+      "width": 856,
+      "height": 476,
+      "frames": 1031,
+      "duration_s": 34.401033,
+      "complete_decode": "pass"
+    },
+    {
+      "file": "media/ConditionalPaths.mp4",
+      "width": 1540,
+      "height": 880,
+      "frames": 345,
+      "duration_s": 34.401033,
+      "complete_decode": "pass"
+    }
+  ],
+  "archived_records_verified": 3150,
+  "broad_cells": 450,
+  "joint_cells": 18
+}

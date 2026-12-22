@@ -1,0 +1,54 @@
+{
+  "direction_tolerance_deg": 30.0,
+  "events": [
+    {
+      "event_frame": 390.2,
+      "frame_window": [
+        369.2,
+        412.8
+      ],
+      "predicted_direction_deg": -116.82254406526984,
+      "detections_in_window": []
+    },
+    {
+      "event_frame": 487.2,
+      "frame_window": [
+        476.0,
+        504.3
+      ],
+      "predicted_direction_deg": 66.38461299738596,
+      "detections_in_window": [
+        {
+          "onset_frame": 502.0,
+          "direction_deg": -113.04613475960524,
+          "size_px": 1.0856454301474308
+        },
+        {
+          "onset_frame": 484.0,
+          "direction_deg": -102.2004687273808,
+          "size_px": 0.6813897563069172
+        }
+      ]
+    },
+    {
+      "event_frame": 1016.0,
+      "frame_window": [
+        1001.2,
+        1024.2
+      ],
+      "predicted_direction_deg": 80.2777855149842,
+      "detections_in_window": [
+        {
+          "onset_frame": 1003.0,
+          "direction_deg": -126.52885536698517,
+          "size_px": 1.0080178569846865
+        },
+        {
+          "onset_frame": 1020.0,
+          "direction_deg": 52.334378801416705,
+          "size_px": 0.5760555528766301
+        }
+      ]
+    }
+  ]
+}

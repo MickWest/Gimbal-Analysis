@@ -1,0 +1,5 @@
+method,low_frame,ground_frame,air_frame,ground_to_mid_s,mid_to_air_s,rise_ft,max_camera_difference_m
+one_frame,285,773,947,3.9372667,1.8685333,38.4305744,19.8183747
+fixed_camera_anchors,282,771,944,4.004,1.7684333,38.5854493,0.0
+video_bank,286,776,951,3.8371667,2.002,38.2142851,32.3057469
+pchip_scan,285,771,939,4.004,1.6016,38.4895614,19.8183747

@@ -1,0 +1,55 @@
+{
+  "videos": [
+    {
+      "file": "media/ConditionalPaths.mp4",
+      "width": 1540,
+      "height": 880,
+      "r_frame_rate": "878129/87561",
+      "duration": "34.401033",
+      "nb_frames": "345",
+      "sha256": "3113c23cd98e62c7797e65d96e9559ced8dfba66524e2a75986ad632218ff788"
+    },
+    {
+      "file": "media/SourceViewingCopy.mp4",
+      "width": 640,
+      "height": 480,
+      "r_frame_rate": "30000/1001",
+      "duration": "34.401033",
+      "nb_frames": "1031",
+      "sha256": "543becd4cb3b822c4621f8d107f0e108bad31e6d1f681cd12d1087f03f0f1987"
+    },
+    {
+      "file": "media/NearCloudComparison.mp4",
+      "width": 856,
+      "height": 476,
+      "r_frame_rate": "30000/1001",
+      "duration": "34.401033",
+      "nb_frames": "1031",
+      "sha256": "ab8b35984fce32045bd89a49b1b37152115f58089d339ebd0681e5103022927b"
+    },
+    {
+      "file": "media/StraightCloudComparison.mp4",
+      "width": 856,
+      "height": 476,
+      "r_frame_rate": "30000/1001",
+      "duration": "34.401033",
+      "nb_frames": "1031",
+      "sha256": "64e4bdf9e53fca12f84032368c1c1b3a446caed633a22fe7ff5a1aa9ff460613"
+    },
+    {
+      "file": "media/TurningCloudComparison.mp4",
+      "width": 856,
+      "height": 476,
+      "r_frame_rate": "30000/1001",
+      "duration": "34.401033",
+      "nb_frames": "1031",
+      "sha256": "67d5b15993f1e5fdb0ec6c0fc0ba35f4ab47b8bfc70b0b28cae65cebbbece349"
+    }
+  ],
+  "baseline_byte_hashes_match": true,
+  "source_selected_frame_hashes_match": true,
+  "notes": [
+    "Video metadata and stored byte hashes are checked here."
+  ],
+  "total_asset_bytes": 78783774
+}

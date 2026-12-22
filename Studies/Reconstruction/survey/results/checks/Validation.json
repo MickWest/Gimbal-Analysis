@@ -1,0 +1,28 @@
+{
+  "standalone_far_saved_scene": {
+    "scope": "Saved-scene geometry and local-motion evaluation only; not global-objective reproduction.",
+    "parameters": 25,
+    "matches": 8120,
+    "local_motion_rms_px": 1.8405007947082825,
+    "minimum_matched_ray_clearance_m": 49.88492536731064,
+    "angles_max_abs_difference_rad": 0.0,
+    "platform_max_abs_difference_m": 0.0,
+    "target_max_abs_difference_m": 0.0
+  },
+  "standalone_near_saved_scene": {
+    "scope": "Saved-scene geometry and local-motion evaluation only; not global-objective reproduction.",
+    "parameters": 25,
+    "matches": 8120,
+    "local_motion_rms_px": 3.186238554063363,
+    "minimum_matched_ray_clearance_m": 1101.7729605445638,
+    "angles_max_abs_difference_rad": 0.0,
+    "platform_max_abs_difference_m": 0.0,
+    "target_max_abs_difference_m": 0.0
+  },
+  "public_vs_prior_cpu_renderer_max_abs_radiance_difference": 4.384902618781439e-08,
+  "radiance_comparison_tolerance": 1e-06,
+  "radiance_roundoff_note": "Direct squared norm differs from squaring a computed Euclidean norm; same geometric kernel.",
+  "render_smoke": "Two exposures rendered without a HUD or target marker.",
+  "survey_smoke": "One cell, two solver evaluations, completed with explicitly false convergence/admissibility; plumbing check only.",
+  "scope": "This check did not rerun the full survey."
+}

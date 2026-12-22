@@ -1,0 +1,22 @@
+date_or_partial_date,time_or_window,time_zone,role,subject,basis,qualification,source_url
+2015,Night,,incident account,2015-002,Navy range fouler report,Date covered. Detection time field marked Z has no visible value. Association with Gimbal inferred.,https://documents3.theblackvault.com/documents/navy/RFReportsRedacted%28202301%29.pdf#page=27
+2015-01,,,capture,Gimbal,release,The month is specified.,https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/
+2015-01-01,,,catalog,Gimbal,Date Taken,No other record here confirms the first day.,https://www.dvidshub.net/video/956955/gimbal-uap
+2015-01-08,,,context,Roosevelt,sailing,Conditional on the identified exercise.,https://news.usni.org/2015/01/12/upgraded-carrier-roosevelt-starts-pre-deployment-exercises
+2015-01-20,,,reported sighting,Gimbal,caption quoted in 2019,Original time zone unknown.,https://www.metabunk.org/posts/231208/
+2015-01-20,20:04,EST,context,Atlas V,launch,2015-01-21 01:04 UTC. No established link to Gimbal.,https://www.ulalaunch.com/missions/missions-details/2015/01/20/united-launch-alliance-successfully-launches-the-u.s.-navy-s-mobile-user-objective-system-3
+2015-01-21,,,reported sighting,Gimbal and GoFast,Navy spokesman via Greenewald,No public hour or time zone in this reply.,https://www.theblackvault.com/documentarchive/u-s-navy-releases-dates-of-three-officially-acknowledged-encounters-with-phenomena/
+2015-01-21,08:00,UTC,weather scenario,Gimbal and GoFast,ERA5 discussion,03:00 EST. Candidate only.,https://www.metabunk.org/posts/285277/
+2015-01-24,18:00,UTC,weather scenario,Gimbal,Norfolk hypothesis,13:00 EST. Distinct from offshore Jacksonville night flight.,https://www.metabunk.org/posts/254129/
+2015-01-24,18:00–21:00,EST,weather scenario,Gimbal,candidate evening,23–02 UTC across midnight. Tests at four whole hours.,https://www.metabunk.org/posts/361434/
+2015-01-25,,,email reference,Tic-Tac events,photograph of message,Association with the clips unconfirmed.,https://pbs.twimg.com/media/FRhSaz2VcAAqep4.jpg?name=orig
+2015-01-25,02:27:05.428,UTC,file creation,GoFast,Navy WMV,2015-01-24 21:27:05.428 EST.,https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/2020-04/3%20-%20GOFAST.wmv
+2015-01-25,02:29:16.197,UTC,file creation,Gimbal,Navy WMV,2015-01-24 21:29:16.197 EST.,https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/2020-04/2%20-%20GIMBAL.wmv
+2015-01-26,,,weather scenario,Gimbal,early proposal,Conflicts with the 2015 file clock if accurate.,https://www.metabunk.org/posts/233937/
+2015-01-26,,,secondary date,Gimbal and GoFast,"SCU release of September 21, 2020",No underlying date record given. Later than the file stamps.,https://www.explorescu.org/post/scu-analysis-of-dod-uap-videos-press-release
+2017-12,,,press coverage,2015 encounter,Navy briefing account,Important clue for identifying 2015-002.,https://documents2.theblackvault.com/documents/navy/DON-NAVY-2022-001613.pdf#page=6
+2019-01-16,,,briefing,2015 encounter,Navy briefing account,Date of briefing only.,https://documents2.theblackvault.com/documents/navy/DON-NAVY-2022-001613.pdf#page=5
+2019-01-18,14:24,,correspondence,2015 encounter,Navy after-action email,Date of email only.,https://documents2.theblackvault.com/documents/navy/DON-NAVY-2022-001613.pdf#page=5
+2020-04-27,,,authorized release,Navy videos,Department of Defense,Publication milestone.,https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/
+2020-04-27,16:19:42.972,UTC,file creation,Gimbal,alternate WMV,Same audio and video payloads as the 2015-stamped file.,https://www.metabunk.org/attachments/2-gimbal-older-download-wmv.40658/
+2025-03-31,08:26,,catalog posting,Gimbal,DVIDS,Publication milestone.,https://www.dvidshub.net/video/956955/gimbal-uap

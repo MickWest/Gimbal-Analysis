@@ -1,0 +1,34 @@
+{
+  "source_frame_manifest": "SourceFrameManifest.json",
+  "source_katana_sha256": "9b4036eac4762e237cc10211a3c5261161f7bbae701c7d8509024c114ef478e7",
+  "source_katana_status": "Image-only registration under one specified matcher and rigid panorama model.",
+  "sampling_control_files": [
+    "far32_turn_jointfull3_SourceMotionAudit.json",
+    "far32_turn_jointfull3_MotionAudit.json"
+  ],
+  "sampling_control_sha256": [
+    "acc22d5d096058aef090f6c8917da84e66c59282887879444fe697984b677a6b",
+    "6a0d1d432a07943226f21b124e20c548048158abe0865c079e43e764ce002fa4"
+  ],
+  "earlier_cloud_illustrations": [
+    {
+      "asset": "media/NearCloudComparison.mp4",
+      "scene_tag": "near8_jointfull3",
+      "sha256": "ab8b35984fce32045bd89a49b1b37152115f58089d339ebd0681e5103022927b",
+      "scope": "Earlier all-data 3D-sphere appearance illustration; not selected from the new broad survey. Source-derived HUD and target PSF overlays are explicitly labeled in the video."
+    },
+    {
+      "asset": "media/StraightCloudComparison.mp4",
+      "scene_tag": "far32_constant_jointfull3",
+      "sha256": "64e4bdf9e53fca12f84032368c1c1b3a446caed633a22fe7ff5a1aa9ff460613",
+      "scope": "Earlier all-data 3D-sphere appearance illustration; not selected from the new broad survey. Source-derived HUD and target PSF overlays are explicitly labeled in the video."
+    },
+    {
+      "asset": "media/TurningCloudComparison.mp4",
+      "scene_tag": "far32_turn_jointfull3",
+      "sha256": "67d5b15993f1e5fdb0ec6c0fc0ba35f4ab47b8bfc70b0b28cae65cebbbece349",
+      "scope": "Earlier all-data 3D-sphere appearance illustration; not selected from the new broad survey. Source-derived HUD and target PSF overlays are explicitly labeled in the video."
+    }
+  ],
+  "note": "No raw source authentication or physical identity is established by copying these media."
+}

@@ -1,0 +1,8 @@
+* -text
+# Keep the line endings written by the CSV exporters.
+*.csv whitespace=cr-at-eol
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.wmv binary
+*.zip binary

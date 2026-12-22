@@ -1,0 +1,75 @@
+{'python': '3.11.13', 'numpy': '2.4.6', 'scipy': '1.16.0', 'opencv': '5.1.0', 'ffmpeg': '7.1.1', 'video_sha256': '78a347be1bd12e28b26ca435d7bd30f4c746e20b34586d3ff1bd074a62e386cd', 'azimuth_sha256': 'e6bda216614f36daa5efdaebaba97f53832a8f890c5c2bee3144122d6772fa2c', 'decoded_gray_sha256': '64f65c41be30f506f1655f63742f97285888db2badc6424a46d4bf31f98fe6b2'}
+cloud pairs 613
+padded_cloud pairs 615
+images      8179 matches   bow +141.93 px   RMS 1.377 px   dy  -648.96 px
+bank        8179 matches   bow  -89.32 px   RMS 1.472 px   dy  +280.23 px
+pitch3.1    8179 matches   bow -112.16 px   RMS 1.481 px   dy  +419.31 px
+pitch3.6    8179 matches   bow -115.83 px   RMS 1.483 px   dy  +441.70 px
+pitch4.1    8179 matches   bow -119.50 px   RMS 1.485 px   dy  +464.08 px
+short       2879 matches   bow +144.56 px   RMS 1.270 px   dy  -628.82 px
+long        5300 matches   bow +140.69 px   RMS 1.373 px   dy  -652.28 px
+upper       4788 matches   bow +131.98 px   RMS 1.398 px   dy  -798.41 px
+lower       3391 matches   bow +142.93 px   RMS 1.213 px   dy  -660.50 px
+padded      8120 matches   bow +136.26 px   RMS 1.384 px   dy  -650.89 px
+Axis test -0.5 deg: 0.39087 deg apparent down
+Axis test +0.0 deg: 0.36120 deg apparent down
+Axis test +0.5 deg: 0.33151 deg apparent down
+PASS: 10 paths, patch residuals, chord distances, rigid rotation and conditional conversions
+PASS: fit summaries within the comparison limits
+{
+  "azimuth_min_cos": 0.5877852522924731,
+  "azimuth_range_deg": [
+    -54,
+    7
+  ],
+  "five_frame_shifts": {
+    "bank": {
+      "positive_first_103": 103,
+      "first_103_deg": 0.22436036758687533,
+      "positive_last_103": 53,
+      "last_103_deg": 0.004347434532703114,
+      "all_deg": 0.22870780211957842
+    },
+    "pitch3.6": {
+      "positive_first_103": 103,
+      "first_103_deg": 0.3352081795743112,
+      "positive_last_103": 68,
+      "last_103_deg": 0.02559852073669997,
+      "all_deg": 0.36080670031101114
+    }
+  },
+  "drops_975_to_995_px": {
+    "10": 0.21457224538249875,
+    "20": 0.34523608636914105,
+    "30": 0.2052257535920603,
+    "center": 5.271641248175683
+  },
+  "clockwise_deg": 6.062941580641872,
+  "rotated_end_px": -5.684341886080802e-14,
+  "rotated_435_px": 115.83280524083631,
+  "rotated_435_deg": 0.09472308839788016,
+  "illustration": {
+    "elapsed_s_nominal": 34.367666666666665,
+    "closure_fraction": 0.15311031072312153,
+    "30_nm_knots": 481.1474028330056,
+    "10_nm_knots": 160.38246761100189,
+    "50_km_end_km": 42.344484463843926,
+    "50_km_m_per_s": 222.7534272375026
+  }
+}
+images   rotation change -29.945 deg 
+short    rotation change -28.599 deg 
+long     rotation change -30.008 deg 
+pitch3.6 rotation change -4.342 deg end 441.702 px, 0.361205 deg, peak at 775
+pitch3.6_upper rotation change -4.342 deg end 451.849 px, 0.369503 deg, peak at 815
+pitch3.6_lower rotation change -4.342 deg end 426.939 px, 0.349132 deg, peak at 725
+pitch3.6_left rotation change -4.289 deg end 433.066 px, 0.354143 deg, peak at 775
+pitch3.6_right rotation change -4.407 deg end 450.350 px, 0.368277 deg, peak at 995
+Frame 775: 0.0000 px short of maximum drop
+Frame 815: 0.1349 px short of maximum drop
+Frame 995: 0.5086 px short of maximum drop
+images 145 minus 313: 50/147 positive, mean -0.2264 px
+pitch3.6 145 minus 313: 101/147 positive, mean +0.3866 px
+Deliberate sensitivity tests saved to ./out/conditioning.csv
+PASS: six sensitivity tables and geometry.json agree within 1e-5 absolute
+See out/summary.json and out/katana.png

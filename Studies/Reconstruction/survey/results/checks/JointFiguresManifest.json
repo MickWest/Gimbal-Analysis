@@ -1,0 +1,35 @@
+{
+  "completed": 18,
+  "expected": 18,
+  "provisional": false,
+  "selected": [
+    {
+      "cell": "joint_r20_constant",
+      "family": "constant",
+      "source_cell": "matchedlhs02_r20_constant_smooth6",
+      "range_initial_nm": 20,
+      "exact_joint_objective": 5586.064463002478,
+      "scene_sha256": "7de899ae8f2f4ef6d71eaf7316d26164f92dbc262875b9a19c5e87d33509bfd5",
+      "selection": "Lowest exact joint objective among completed geometrically admissible refinements within this family."
+    },
+    {
+      "cell": "joint_r20_turn",
+      "family": "turn",
+      "source_cell": "zerowind_r20_turn_smooth6",
+      "range_initial_nm": 20,
+      "exact_joint_objective": 4805.811154230694,
+      "scene_sha256": "a40d3ea568af048f9dc97b59b2aad9dfbad4b795dbdaefa1944d5e30e58ca9eb",
+      "selection": "Lowest exact joint objective among completed geometrically admissible refinements within this family."
+    },
+    {
+      "cell": "joint_r20_stop_climb",
+      "family": "stop_climb",
+      "source_cell": "matchedlhs01_r20_stop_climb_smooth6",
+      "range_initial_nm": 20,
+      "exact_joint_objective": 8494.917491726874,
+      "scene_sha256": "b229403dba215755c5954efb5507b62398d053d50143d472239b59f9b52af1f7",
+      "selection": "Lowest exact joint objective among completed geometrically admissible refinements within this family."
+    }
+  ],
+  "source_katana_sha256": "9d323cf214336869afc28536bdec8aeea8f487c0406f0d12936b6549c7fa23ba"
+}

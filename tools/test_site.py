@@ -1,0 +1,155 @@
+"""Offline checks on disposable Markdown, metadata, and short media fixtures."""
+from hashlib import sha256
+import json
+from pathlib import Path
+import subprocess
+from tempfile import TemporaryDirectory
+import unittest
+
+from bs4 import BeautifulSoup
+
+if __package__:
+    from .site_build import build, check
+else:
+    from site_build import build, check
+
+
+class ReadingSite(unittest.TestCase):
+    def setUp(self):
+        temp = TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name).resolve() / "guide"
+        self.assets = self.root.parent / "assets"
+        self.out = self.root / "site"
+        self.write("README.md", "# Gimbal\n\n[A clip](Media/README.md#a-clip)\n\n## Details\n")
+        self.write("Media/README.md", "# Media\n\n## A clip\n\n![Frame](posters/a-clip.jpg)\n")
+        self.write("Media/posters/a-clip.jpg", b"poster")
+        self.assets.mkdir()
+        (self.assets / "clip.mp4").write_bytes(b"movie")
+        self.entry = {
+            "id": "a-clip", "title": "A clip", "asset": "clip.mp4",
+            "paths": ["Studies/Katana/clip.mp4"], "sha256": sha256(b"movie").hexdigest(),
+            "bytes": 5, "poster": "Media/posters/a-clip.jpg", "poster_bytes": 6,
+            "poster_sha256": sha256(b"poster").hexdigest(),
+            "youtube": None, "github": None, "download": None,
+        }
+        self.manifest()
+
+    def manifest(self):
+        self.write("Media/manifest.json", json.dumps({
+            "repository": "MickWest/Gimbal-Analysis", "tag": "media-v1", "assets": [self.entry]}))
+
+    def write(self, name, text):
+        path = self.root / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(text.encode() if isinstance(text, str) else text)
+
+    def html(self, name="index.html"):
+        return BeautifulSoup((self.out / name).read_text(), "html.parser")
+
+    def test_local_and_public_players(self):
+        self.write("Studies/Katana/README.md", "# Study\n\n[Watch](clip.mp4)\n")
+        self.entry["youtube"] = "https://www.youtube.com/watch?v=abcdefghijk"
+        self.manifest()
+        self.assertEqual(build(self.root, self.assets), check(self.out))
+        self.assertEqual(self.html().video["src"], "Studies/Katana/clip.mp4")
+        self.assertEqual(self.html("Media/index.html").video["poster"], "posters/a-clip.jpg")
+        self.assertEqual(self.html("Studies/Katana/index.html").video["src"], "clip.mp4")
+        self.assertEqual((self.out / "Studies/Katana/clip.mp4").read_bytes(), b"movie")
+        build(self.root)
+        self.assertEqual(self.html().iframe["src"], "https://www.youtube-nocookie.com/embed/abcdefghijk")
+        self.assertFalse((self.out / "Studies/Katana/clip.mp4").exists())
+
+    def test_directory_links_templates_and_names(self):
+        self.write("README.md", """# Guide
+
+[File list](source/) · [Template](.github/ISSUE_TEMPLATE/check.md) · [Report](report.md#s1--a-test)
+
+| One | Two |
+| --- | --- |
+| 1 | 2 |
+""")
+        self.write(".github/ISSUE_TEMPLATE/check.md", "# Test\n")
+        self.write("source/numbers.csv", "one,two\n")
+        self.write("report.html", '<a href="report.md#s1--a-test-1">Next</a>')
+        self.write("report.md", "# Report\n\n## S1 · A test\n\n## S1 · A test\n")
+        build(self.root)
+        self.assertIsNotNone(self.html().table)
+        self.assertEqual(self.html("report.html").a["href"], "report.md.html#s1--a-test-1")
+        self.assertTrue(self.html("source/index.html").find("a", href="numbers.csv"))
+
+    def test_unlisted_material(self):
+        self.write("local/original.mp4", "ignored")
+        self.write("venv/temp.md", "ignored")
+        self.write("out/ignored.md", "ignored")
+        self.write(".env", "ignored")
+        self.write("survey/archive.zip", "ignored")
+        self.write("video.wmv", "ignored")
+        self.write("Claims/scripts/viewer.html", "ignored template")
+        self.write("unlisted.txt", "ignored by Git")
+        self.write(".gitignore", "unlisted.txt\n")
+        subprocess.run(["git", "init", "-q", self.root], check=True)
+        build(self.root)
+        for name in ("local", "venv", ".env", "out", "survey", "video.wmv", "Claims", "unlisted.txt"):
+            self.assertFalse((self.out / name).exists())
+        self.assertIsNone(self.html().video)
+        self.assertEqual(self.html().figure.img["src"], "Media/posters/a-clip.jpg")
+
+    def test_release_uses_only_reviewed_files(self):
+        index = "".join(f"{sha256(p.read_bytes()).hexdigest()}  {p.relative_to(self.root)}\n"
+                        for p in self.root.rglob("*") if p.is_file())
+        self.write("Files.sha256", index)
+        self.write("notes.md", "# Unreviewed notes")
+        self.write("log.txt", "Not for export")
+        build(self.root)
+        self.assertFalse((self.out / "notes.md.html").exists())
+        self.assertFalse((self.out / "log.txt").exists())
+        self.assertTrue((self.out / "Files.sha256").is_file())
+        self.write("README.md", "# Changed wording")
+        with self.assertRaisesRegex(ValueError, "Files.sha256"):
+            build(self.root)
+
+    def test_interactive_page_has_one_player(self):
+        self.write("Claims/RedLine.html", '<video id="movie" controls data-src="../Studies/Katana/clip.mp4">'
+                   '</video><p><a href="../Media/README.md#a-clip">Media record</a></p>')
+        build(self.root, self.assets)
+        doc = self.html("Claims/RedLine.html")
+        self.assertEqual(len(doc.select("video")), 1)
+        self.assertEqual(doc.video["src"], "../Studies/Katana/clip.mp4")
+        build(self.root)
+        self.assertFalse(self.html("Claims/RedLine.html").video.has_attr("src"))
+
+    def test_errors_leave_prior_site_intact(self):
+        build(self.root)
+        original = (self.out / "index.html").read_bytes()
+        (self.assets / "clip.mp4").write_bytes(b"wrong")
+        with self.assertRaisesRegex(ValueError, "Missing or changed"):
+            build(self.root, self.assets)
+        for broken in ("missing.md", "#no-such-heading", "../../outside.md", "file:///tmp/name"):
+            self.write("README.md", f"# Gimbal\n\n[Broken]({broken})\n")
+            with self.assertRaises(ValueError):
+                build(self.root)
+            self.assertEqual((self.out / "index.html").read_bytes(), original)
+
+    def test_reader_urls(self):
+        self.write("Claims/Reader.html", """<a id="methods" href="Methods.md">Methods</a>
+<script>
+const rows=[{"id":"C38","test":"Track","stills":[1],"parts":[{"first":263}]}];
+</script>""")
+        self.write("Claims/Methods.md", "# Methods\n\n## Track\n")
+        self.write("Claims/Claims.md", "# Claims\n\n### C38\n")
+        self.write("Claims/Passages.md", '# Passages\n\n<a id="q263"></a> Caption\n')
+        self.write("Claims/README.md", "# Claims\n\n[Timeline](Reader.html#C38)")
+        build(self.root)
+        self.assertEqual("Methods.md.html", self.html("Claims/Reader.html").a["href"])
+        self.write("Claims/Passages.md", "# Passages\n")
+        with self.assertRaisesRegex(ValueError, "q263"):
+            build(self.root)
+        self.write("Claims/Passages.md", '# Passages\n\n<a id="q263"></a> Caption\n')
+        self.write("Claims/README.md", "# Claims\n\n[Missing](Reader.html#C99)")
+        with self.assertRaisesRegex(ValueError, "C99"):
+            build(self.root)
+
+
+if __name__ == "__main__":
+    unittest.main()

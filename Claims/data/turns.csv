@@ -1,0 +1,16 @@
+cell,success32,start_nm,end_nm,net_receding,monotonic_receding,turn8_beats_stop8
+matchedlhs00_r32_turn_bankpitch,False,32.0,33.320864,True,True,False
+matchedlhs00_r32_turn_smooth6,True,32.0,33.36664,True,True,True
+matchedlhs00_r32_turn_vector,False,32.0,33.343757,True,True,True
+matchedlhs01_r32_turn_bankpitch,True,32.0,32.346361,True,False,True
+matchedlhs01_r32_turn_smooth6,True,32.0,32.38964,True,False,True
+matchedlhs01_r32_turn_vector,True,32.0,32.379647,True,False,True
+matchedlhs02_r32_turn_bankpitch,True,32.0,31.528076,False,False,False
+matchedlhs02_r32_turn_smooth6,True,32.0,31.547221,False,False,True
+matchedlhs02_r32_turn_vector,True,32.0,31.538175,False,False,True
+nominal_r32_turn_bankpitch,True,32.0,32.737216,True,True,False
+nominal_r32_turn_smooth6,True,32.0,32.801333,True,True,True
+nominal_r32_turn_vector,False,32.0,32.760288,True,True,True
+zerowind_r32_turn_bankpitch,False,32.0,32.2318,True,False,True
+zerowind_r32_turn_smooth6,True,32.0,32.272292,True,False,True
+zerowind_r32_turn_vector,True,32.0,32.262152,True,False,True

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gimbal · Claims and source passages</title>
+<style>
+:root{font:16px/1.55 system-ui,sans-serif;color:#132e36;background:#f9f9f5;--ink:#132e36;--line:#c9d6d4;--accent:#006865}
+*{box-sizing:border-box}body{margin:0}a{color:var(--accent);text-underline-offset:.2em}
+button,select,input{font:inherit;color:inherit;background:white;padding:.48rem .7rem;border-radius:.25rem;border:1px solid #94a7a6;max-width:100%}
+button{cursor:pointer}button:hover{background:#edf6f4}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #cf692c;outline-offset:3px}
+header{background:var(--ink);color:white;display:flex;gap:.7rem 2rem;justify-content:space-between;align-items:baseline;
+padding:1rem 3vw;flex-wrap:wrap}header a{color:#bcf2e9}header strong{font:600 1.5rem Georgia,serif}
+header nav,.links,#slides,#move,.filters{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem 1rem}
+main{display:grid;grid-template-columns:minmax(17rem,24rem) minmax(0,1fr);max-width:90rem;margin:auto;gap:clamp(1.25rem,3vw,3rem);padding:2rem 3vw}
+aside{position:sticky;top:1rem;height:calc(100dvh - 2rem);display:flex;flex-direction:column;min-width:0}
+label{display:block;font-weight:600}label>input,label>select{display:block;font-weight:400;width:100%;margin:.25rem 0 .8rem}
+.filters label{flex:1 1 10rem}.filters button{margin-top:1rem}
+#count{font-size:.9rem;color:#465960;margin:.1rem 0 .55rem}
+#list{overflow:auto;border-block:1px solid var(--line);scroll-padding:.4rem}
+#list button{display:block;border:none;border-radius:0;border-bottom:1px solid var(--line);padding:.8rem;width:100%;text-align:left;background:transparent;font-size:.94rem}
+#list button:hover{background:#e6efed}#list button:focus-visible{outline-offset:-3px}
+#list button[aria-current=true]{box-shadow:inset 4px 0 var(--accent);background:#dcefea}
+#list b,#tag{display:block;color:var(--accent);font:600 .84rem/1.55 ui-monospace,monospace;margin-bottom:.2rem}
+article{min-width:0;overflow-wrap:anywhere}article p{margin:.65em 0}
+.intro{font-size:.95rem;padding-bottom:1rem;border-bottom:1px solid var(--line);margin-top:0}
+h1{font:500 clamp(1.6rem,3.15vw,2.4rem)/1.17 Georgia,serif;letter-spacing:-.02em;margin:.45em 0}
+h2{margin:1.35rem 0 .4rem;font-size:1.12rem}
+#move{margin:.8rem 0 1rem}#slides{margin:.7rem 0}
+video{display:block;background:var(--ink);width:100%;max-height:65vh;object-fit:contain}
+details{padding:.8rem 0;border-block:1px solid var(--line);margin:.9rem 0}
+summary{font-weight:600;cursor:pointer}
+#passage-list section{border-left:3px solid var(--line);padding:.05rem 1rem;margin:1.25rem 0}
+small,#notes{color:#42555b}#references{padding:.5rem 0;gap:.4rem 1.1rem}
+[hidden]{display:none!important}#nomatch{font-size:1.15rem}#article{scroll-margin-top:1rem}
+@media(max-width:50rem){main{display:block;padding:1rem 4vw}aside{position:static;height:auto}#list{max-height:12rem}article{margin-top:1.4rem}
+header{padding:1rem 4vw}header nav{font-size:.91rem}button{min-height:2.6rem}}
+</style></head>
+<body>
+<header><strong>Gimbal · Claim reader</strong><nav aria-label="Investigation">
+<a href="README.md">Overview</a><a id="index" href="Claims.md">All claims</a>
+<a id="methods" href="Methods.md">Methods</a><a id="passages" href="Passages.md">Passages</a>
+<a href="Reproduce.md">Reproduce</a></nav></header>
+<noscript>Open the <a href="Claims.md">text index</a> for all 94 claims and sources.</noscript>
+<main><aside aria-label="Find a claim">
+<label>Search claims and tests<input id="q" type="search" placeholder="Try C38, range or glare"></label>
+<div class="filters"><label>Subject<select id="category"><option value="">All subjects</option></select></label>
+<button id="clear">Clear</button></div>
+<div id="count" role="status"></div><nav id="list" aria-label="Matching claims"></nav>
+</aside>
+<div>
+<p class="intro">This index maps 94 arguments to proposed checks. It does not assign an outcome to every claim.
+See the <a href="Findings.md">findings</a> and <a href="FrameTiming.md">the timing test for C38</a>.</p>
+<p class="intro">These entries paraphrase claims in <a href="https://www.youtube.com/watch?v=hk_cuDp3pY4">Marik von Rennenkampff’s presentation</a>,
+its slides, quotations and description. Each test suggests how to check a claim.
+Some tests require additional records. Times refer to the presentation.</p>
+<p id="nomatch" hidden>No matches. Try a different term or clear the filters.</p>
+<article id="article" tabindex="-1">
+<nav id="move" aria-label="Move between claims"><button id="back">← Previous</button>
+<button id="forward">Next →</button><a id="link">Claim link</a><a id="plain">Text entry</a></nav>
+<div id="tag"></div><h1 id="title"></h1>
+<h2>How to test the claim</h2><p id="check"></p>
+<p class="links"><a id="method">Method and data</a><a id="external" target="_blank" rel="noopener">Watch on YouTube</a></p>
+<div id="related" class="links"></div>
+<h2>Slide times</h2><div id="slides"></div>
+<small>Open a time on YouTube, or jump to that slide in your own copy below.</small>
+<details id="player"><summary>Use your own copy of the presentation</summary>
+<label>Choose a video on this device<input id="file" type="file" accept="video/*"></label>
+<video preload="none" controls playsinline hidden aria-label="Selected local presentation"></video>
+<p id="video-status" role="status"></p></details>
+<h2>Source passages</h2>
+<p id="notes">Check the recording for exact wording and speaker. <a href="Passages.md">Browse by time</a></p>
+<div id="passage-list"></div>
+<h2>Files for this subject</h2><div id="references" class="links"></div>
+</article></div></main>
+__REFERENCES__
+<script>
+"use strict";
+const rows=__ROWS__;
+const topics=__TOPICS__;
+const el=id=>document.getElementById(id), video=document.querySelector('video');
+const clock=t=>[Math.floor(t/60),Math.floor(t%60)].map(n=>String(n).padStart(2,"0")).join(":");
+const watch=t=>"https://www.youtube.com/watch?v=hk_cuDp3pY4&t="+Math.floor(t)+"s";
+function add(parent,tag,text,callback){
+  const node=document.createElement(tag);node.textContent=text;
+  if(callback)node.onclick=callback;
+  parent.append(node);return node;
+}
+for(const [id,title] of Object.entries(topics))add(el('category'),'option',title).value=id;
+let selected,filtered,time=0;
+function seek(t){
+  time=t;
+  if(video.currentSrc && video.readyState)video.currentTime=t;
+}
+el('file').onchange=()=>{
+  const file=el('file').files[0];if(!file)return;
+  if(video.src)URL.revokeObjectURL(video.src);
+  el('video-status').textContent="";video.hidden=false;
+  video.src=URL.createObjectURL(file);video.load();
+};
+video.onloadedmetadata=()=>seek(time);
+video.onerror=()=>{el('video-status').textContent="The local video could not be played. Use the YouTube links instead."};
+el('player').ontoggle=()=>{if(!el('player').open)video.pause()};
+function display(row,scroll=false){
+  video.pause();selected=row;
+  el('nomatch').hidden=Boolean(row);el('article').hidden=!row;
+  if(!row)return;
+  if(location.hash!=="#"+row.id){
+    try{history.replaceState(null,"","#"+row.id)}catch{location.hash=row.id}
+  }
+  el('tag').textContent=row.id+" · "+topics[row.test]+" · "+row.chapter;
+  el('title').textContent=row.claim;el('check').textContent=row.check;
+  el('link').href="#"+row.id;
+  el('plain').href=el('index').href+"#"+row.id.toLowerCase();
+  el('method').href=el('methods').href+"#"+row.test.toLowerCase();
+  el('external').href=watch(row.parts[0].start);
+  for(const k of ['passage-list','references','related','slides'])el(k).replaceChildren();
+  el('references').append(el("refs-"+row.test).content.cloneNode(true));
+  const related=el("refs-"+row.id);if(related)el('related').append(related.content.cloneNode(true));
+  function playLocal(t){
+    el('player').open=true;seek(t);
+    if(video.src)video.play().catch(()=>{});else el('file').focus();
+  }
+  for(const t of row.stills){
+    add(el('slides'),'a',clock(t)).href=watch(t);
+    add(el('slides'),'button','Show locally',()=>{
+      el('player').open=true;video.pause();seek(t);if(!video.src)el('file').focus();
+    }).setAttribute("aria-label","Show slide at "+clock(t)+" in local copy");
+  }
+  seek(row.parts[0].start);
+  for(const part of row.parts){
+    const section=add(el('passage-list'),'section',''),links=add(section,'div','');
+    links.className='links';
+    add(links,'a','Cues '+part.cues).href=el('passages').href+"#q"+part.first;
+    add(links,'a','Watch '+clock(part.start)).href=watch(part.start);
+    add(links,'button','Play locally',()=>playLocal(part.start));
+  }
+  for(const b of el('list').children)b.setAttribute('aria-current',String(b.dataset.id===row.id));
+  el('back').disabled=filtered[0]===row;
+  el('forward').disabled=filtered.at(-1)===row;
+  const current=el('list').querySelector('[aria-current=true]');
+  if(current)el('list').scrollTop=current.offsetTop-el('list').offsetTop;
+  if(scroll)el('article').focus();
+}
+function filter(keep=true){
+  const query=el('q').value.toLowerCase().trim(),category=el('category').value;
+  filtered=rows.filter(r=>(!category||r.test===category)&&
+    [r.id,r.chapter,r.claim,r.check,topics[r.test],...r.parts.map(p=>clock(p.start)),...r.stills.map(clock)].join(" ").toLowerCase().includes(query));
+  el('count').textContent=filtered.length+" of "+rows.length+" claims";
+  el('list').replaceChildren();
+  for(const r of filtered){
+    const b=add(el('list'),'button','',()=>display(r,true));
+    b.dataset.id=r.id;add(b,'b',r.id+" · "+clock(r.parts[0].start));add(b,'span',r.claim);
+  }
+  display(keep&&filtered.includes(selected)?selected:filtered[0]);
+}
+function reset(){el('q').value='';el('category').value='';filter()}
+function locate(){
+  const requested=location.hash.slice(1).toLowerCase();
+  selected=rows.find(r=>r.id.toLowerCase()===requested);
+  reset();
+}
+el('q').oninput=()=>filter();el('category').onchange=()=>filter();
+el('clear').onclick=()=>{reset();el('q').focus()};
+el('back').onclick=()=>display(filtered[filtered.indexOf(selected)-1]);
+el('forward').onclick=()=>display(filtered[filtered.indexOf(selected)+1]);
+window.addEventListener("hashchange",()=>{if(location.hash!=="#"+selected?.id)locate()});locate();
+</script></body></html>

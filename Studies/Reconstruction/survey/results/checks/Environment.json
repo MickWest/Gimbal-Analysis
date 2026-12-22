@@ -1,0 +1,8 @@
+{
+  "python": "3.11.13",
+  "numpy": "2.4.6",
+  "scipy": "1.16.0",
+  "opencv": "5.0.0",
+  "matplotlib": "3.10.7",
+  "note": "Recorded execution environment, not a claim of cross-version optimizer identity."
+}

@@ -1,0 +1,148 @@
+{
+  "source_commit": "0ed79b37dafc5f263ee24102ba7cc41310e5180f",
+  "fps": 30.0,
+  "first_marker": 720,
+  "ground_at_first_marker_kt": 17.267722,
+  "shaded_band": [
+    861,
+    920
+  ],
+  "full_window_labels": [
+    21,
+    941
+  ],
+  "full_window_center_minus_label_frames": 40,
+  "full_window_center_minus_label_seconds": 1.333333,
+  "ground_minimum": {
+    "plotted_label": 711,
+    "mean_kt": 12.471299,
+    "mean_start": 701,
+    "mean_end": 801,
+    "mean_center": 751.0,
+    "interval_kt": 3.329102,
+    "interval_start": 761,
+    "interval_end": 771,
+    "interval_midpoint": 766,
+    "vertical_kt_at_interval": 9.210219
+  },
+  "air_minimum": {
+    "plotted_label": 891,
+    "mean_kt": 33.992184,
+    "mean_start": 881,
+    "mean_end": 981,
+    "mean_center": 931.0,
+    "interval_kt": 30.87281,
+    "interval_start": 941,
+    "interval_end": 951,
+    "interval_midpoint": 946,
+    "vertical_kt_at_interval": 12.588969
+  },
+  "component_sign_changes": {
+    "ground_along_kt": [
+      {
+        "shared_frame": 771,
+        "before_kt": 3.319895,
+        "after_kt": -3.885498
+      }
+    ],
+    "air_along_kt": [
+      {
+        "shared_frame": 941,
+        "before_kt": 4.832141,
+        "after_kt": -1.8094
+      }
+    ],
+    "air_upwind_kt": [
+      {
+        "shared_frame": 961,
+        "before_kt": 0.694738,
+        "after_kt": -4.905921
+      }
+    ]
+  },
+  "first_reversed_interval_end_printed_by_source": 781,
+  "air_speed_in_shaded_band": {
+    "mean_by_plotted_label": {
+      "times": [
+        861,
+        871,
+        881,
+        891,
+        901,
+        911
+      ],
+      "count": 6,
+      "under_50_count": 6,
+      "under_50_times": [
+        861,
+        871,
+        881,
+        891,
+        901,
+        911
+      ],
+      "min_kt": 33.992184,
+      "max_kt": 38.984763
+    },
+    "mean_by_center": {
+      "times": [
+        861.0,
+        871.0,
+        881.0,
+        891.0,
+        901.0,
+        911.0
+      ],
+      "count": 6,
+      "under_50_count": 4,
+      "under_50_times": [
+        881.0,
+        891.0,
+        901.0,
+        911.0
+      ],
+      "min_kt": 36.434691,
+      "max_kt": 55.432463
+    },
+    "interval_by_midpoint": {
+      "times": [
+        866,
+        876,
+        886,
+        896,
+        906,
+        916
+      ],
+      "count": 6,
+      "under_50_count": 5,
+      "under_50_times": [
+        876,
+        886,
+        896,
+        906,
+        916
+      ],
+      "min_kt": 32.062118,
+      "max_kt": 51.171308
+    },
+    "interval_entirely_inside_by_midpoint": {
+      "times": [
+        866,
+        876,
+        886,
+        896,
+        906
+      ],
+      "count": 5,
+      "under_50_count": 4,
+      "under_50_times": [
+        876,
+        886,
+        896,
+        906
+      ],
+      "min_kt": 32.062118,
+      "max_kt": 51.171308
+    }
+  }
+}

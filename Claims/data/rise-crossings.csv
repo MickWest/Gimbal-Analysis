@@ -1,0 +1,6 @@
+heading_deg,wind_kt,scan,ground_crossings,air_crossings,gain_ft,closure_at_start_angle_ft,angle_at_final_range_ft
+-20,120,linear,773,947,38.43057,36.30819,2.12238
+-27.9,120,linear,739 741 771,891 911 914,41.64842,39.42678,2.22164
+-20,100,linear,789,910 911 936,39.33459,37.23375,2.10083
+-20,100.2,linear,789,936,39.32555,37.2245,2.10105
+-20,100,pchip,791,927,39.39291,37.29227,2.10065

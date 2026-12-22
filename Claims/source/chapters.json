@@ -1,0 +1,147 @@
+{
+    "chapters": [
+        {
+            "id": 0,
+            "time_base": "1/11289600",
+            "start": 0,
+            "start_time": "0.000000",
+            "end": 383846400,
+            "end_time": "34.000000",
+            "tags": {
+                "title": "Introduction"
+            }
+        },
+        {
+            "id": 1,
+            "time_base": "1/11289600",
+            "start": 383846400,
+            "start_time": "34.000000",
+            "end": 1016064000,
+            "end_time": "90.000000",
+            "tags": {
+                "title": "Overview"
+            }
+        },
+        {
+            "id": 2,
+            "time_base": "1/11289600",
+            "start": 1016064000,
+            "start_time": "90.000000",
+            "end": 1478937600,
+            "end_time": "131.000000",
+            "tags": {
+                "title": "The \"Distant Jet\" Theory"
+            }
+        },
+        {
+            "id": 3,
+            "time_base": "1/11289600",
+            "start": 1478937600,
+            "start_time": "131.000000",
+            "end": 2619187200,
+            "end_time": "232.000000",
+            "tags": {
+                "title": "Context Ignored by Skeptics"
+            }
+        },
+        {
+            "id": 4,
+            "time_base": "1/11289600",
+            "start": 2619187200,
+            "start_time": "232.000000",
+            "end": 4448102400,
+            "end_time": "394.000000",
+            "tags": {
+                "title": "Falsifying the \"Distant Jet\" Theory"
+            }
+        },
+        {
+            "id": 5,
+            "time_base": "1/11289600",
+            "start": 4448102400,
+            "start_time": "394.000000",
+            "end": 5035161600,
+            "end_time": "446.000000",
+            "tags": {
+                "title": "The Radar Tracks"
+            }
+        },
+        {
+            "id": 6,
+            "time_base": "1/11289600",
+            "start": 5035161600,
+            "start_time": "446.000000",
+            "end": 6739891200,
+            "end_time": "597.000000",
+            "tags": {
+                "title": "3D Flight Path Reconstructions"
+            }
+        },
+        {
+            "id": 7,
+            "time_base": "1/11289600",
+            "start": 6739891200,
+            "start_time": "597.000000",
+            "end": 7597900800,
+            "end_time": "673.000000",
+            "tags": {
+                "title": "Why is the Video So Perplexing?"
+            }
+        },
+        {
+            "id": 8,
+            "time_base": "1/11289600",
+            "start": 7597900800,
+            "start_time": "673.000000",
+            "end": 8049484800,
+            "end_time": "713.000000",
+            "tags": {
+                "title": "UAP Rotation"
+            }
+        },
+        {
+            "id": 9,
+            "time_base": "1/11289600",
+            "start": 8049484800,
+            "start_time": "713.000000",
+            "end": 8049484801,
+            "end_time": "713.000000",
+            "tags": {
+                "title": "The \"Rotating Glare\" Theory"
+            }
+        },
+        {
+            "id": 10,
+            "time_base": "1/11289600",
+            "start": 8049484801,
+            "start_time": "713.000000",
+            "end": 9968716801,
+            "end_time": "883.000000",
+            "tags": {
+                "title": "Targeting Pods"
+            }
+        },
+        {
+            "id": 11,
+            "time_base": "1/10000000",
+            "start": 10160000000,
+            "start_time": "1016.000000",
+            "end": 11860000000,
+            "end_time": "1186.000000",
+            "tags": {
+                "title": "Targeting Pods"
+            }
+        },
+        {
+            "id": 12,
+            "time_base": "1/10000000",
+            "start": 11860000000,
+            "start_time": "1186.000000",
+            "end": 13781739680,
+            "end_time": "1378.173968",
+            "tags": {
+                "title": "Summary"
+            }
+        }
+    ]
+}

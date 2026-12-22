@@ -1,0 +1,1141 @@
+{
+  "measured": {
+    "final": [
+      4209.34612091,
+      -41.81258537
+    ],
+    "min_up": -51.06404998,
+    "low_frame": 651
+  },
+  "bounds": {
+    "range_nm": [
+      12.0,
+      45.0
+    ],
+    "speed_kt": [
+      180.0,
+      520.0
+    ],
+    "heading_deg": [
+      -105.0,
+      -10.0
+    ],
+    "elevation_deg": [
+      -2.45,
+      -1.55
+    ],
+    "layer_ft": [
+      11000.0,
+      20000.0
+    ],
+    "cloud_kt": [
+      0.0,
+      50.0
+    ],
+    "cloud_from": [
+      -160.0,
+      10.0
+    ],
+    "az_deg": [
+      -54.5,
+      -53.5
+    ],
+    "fov_deg": [
+      0.3,
+      0.4
+    ],
+    "roll_deg": [
+      -3.0,
+      3.0
+    ],
+    "pitch_deg": [
+      2.0,
+      6.0
+    ],
+    "tas_ratio": [
+      0.93,
+      1.03
+    ],
+    "roll_at_0": [
+      -4.0,
+      4.0
+    ],
+    "roll_at_206": [
+      -4.0,
+      4.0
+    ],
+    "roll_at_412": [
+      -4.0,
+      4.0
+    ],
+    "roll_at_618": [
+      -4.0,
+      4.0
+    ],
+    "roll_at_824": [
+      -4.0,
+      4.0
+    ],
+    "roll_at_1030": [
+      -4.0,
+      4.0
+    ]
+  },
+  "models": {
+    "nominal": {
+      "seed": 0,
+      "converged": true,
+      "cost": 36347.86438837,
+      "weight": 0,
+      "active": [
+        "range_nm",
+        "speed_kt",
+        "heading_deg"
+      ],
+      "parameters": {
+        "range_nm": 23.51494101,
+        "speed_kt": 180.0,
+        "heading_deg": -67.13822843,
+        "elevation_deg": -2.0,
+        "layer_ft": 15000.0,
+        "cloud_kt": 17.0,
+        "cloud_from": -65.0,
+        "az_deg": -53.6,
+        "fov_deg": 0.35,
+        "roll_deg": 0.0,
+        "pitch_deg": 3.6,
+        "tas_ratio": 1.0
+      },
+      "alt_ft": 20500.84470177,
+      "range_end_nm": 22.21757557,
+      "ground_kt": 101.09232384,
+      "ground_course_deg": -106.296063,
+      "rms": [
+        4.74080635,
+        18.16011216
+      ],
+      "max_error": [
+        12.85462546,
+        29.44232221
+      ],
+      "anchor_rms": [
+        4.73584817,
+        18.13170807
+      ],
+      "final": [
+        4196.49149545,
+        -61.37019733
+      ],
+      "end_error": [
+        -12.85462546,
+        -19.55761196
+      ],
+      "turn_delta": [
+        93.38658342,
+        -5.1104471
+      ],
+      "turn_measured": [
+        100.98567852,
+        2.65490809
+      ],
+      "first800_rms": [
+        4.5866316,
+        19.80237178
+      ],
+      "tail_rms": [
+        5.24246403,
+        10.61456695
+      ],
+      "low_frame": 1030,
+      "min_up": -61.37019733,
+      "az_in_bin": 0.23671498,
+      "az_violation_rms": 0.73908242,
+      "el_bounds": [
+        -2.09461149,
+        -2.0
+      ],
+      "local_rms": [
+        1.6021142,
+        1.09135771
+      ],
+      "local_vector_rms": 1.93851272,
+      "min_cloud_nm": 51.95800132,
+      "max_cloud_nm": 63.09377936,
+      "correction_deg": [
+        0.0,
+        0.0
+      ],
+      "roll_streak_rms_deg": 2.2507686,
+      "test815_950": [
+        2.98333359,
+        6.38652422
+      ],
+      "step_min_nm": 22.21757557,
+      "step_max_nm": 23.51494101
+    },
+    "fixed_level": {
+      "seed": 0,
+      "converged": true,
+      "cost": 28003.36548287,
+      "weight": 25,
+      "active": [
+        "range_nm",
+        "speed_kt",
+        "heading_deg",
+        "elevation_deg",
+        "layer_ft",
+        "cloud_kt",
+        "cloud_from",
+        "az_deg",
+        "fov_deg",
+        "tas_ratio"
+      ],
+      "parameters": {
+        "range_nm": 30.26401359,
+        "speed_kt": 180.0,
+        "heading_deg": -71.62324891,
+        "elevation_deg": -1.87992102,
+        "layer_ft": 13566.23561425,
+        "cloud_kt": 0.00075223,
+        "cloud_from": -42.49494549,
+        "az_deg": -53.50000065,
+        "fov_deg": 0.3000003,
+        "roll_deg": 0.0,
+        "pitch_deg": 3.6,
+        "tas_ratio": 0.99061829
+      },
+      "alt_ft": 19774.83808424,
+      "range_end_nm": 28.94241939,
+      "ground_kt": 110.13055576,
+      "ground_course_deg": -112.16567846,
+      "rms": [
+        2.96347518,
+        15.87306482
+      ],
+      "max_error": [
+        6.35984027,
+        28.31759323
+      ],
+      "anchor_rms": [
+        2.92649569,
+        15.87930525
+      ],
+      "final": [
+        4202.98628064,
+        -70.04093821
+      ],
+      "end_error": [
+        -6.35984027,
+        -28.22835284
+      ],
+      "turn_delta": [
+        95.37175173,
+        -5.34427672
+      ],
+      "turn_measured": [
+        100.98567852,
+        2.65490809
+      ],
+      "first800_rms": [
+        3.06332121,
+        15.36792274
+      ],
+      "tail_rms": [
+        2.58583049,
+        17.51895297
+      ],
+      "low_frame": 1030,
+      "min_up": -70.04093821,
+      "az_in_bin": 0.71497585,
+      "az_violation_rms": 0.12546267,
+      "el_bounds": [
+        -1.9432961,
+        -1.87992102
+      ],
+      "local_rms": [
+        1.56580544,
+        1.09151303
+      ],
+      "local_vector_rms": 1.90870306,
+      "min_cloud_nm": 73.78062873,
+      "max_cloud_nm": 108.63588114,
+      "correction_deg": [
+        0.0,
+        0.0
+      ],
+      "roll_streak_rms_deg": 2.2507686,
+      "test815_950": [
+        1.77132158,
+        13.11395381
+      ],
+      "step_min_nm": 28.94241939,
+      "step_max_nm": 30.26401359
+    },
+    "simple": {
+      "seed": 0,
+      "converged": true,
+      "cost": 3926.5491217,
+      "weight": 25,
+      "active": [
+        "range_nm",
+        "speed_kt",
+        "heading_deg",
+        "roll_deg",
+        "pitch_deg",
+        "tas_ratio"
+      ],
+      "parameters": {
+        "range_nm": 24.70659568,
+        "speed_kt": 311.56042379,
+        "heading_deg": -66.01577338,
+        "elevation_deg": -2.0,
+        "layer_ft": 15000.0,
+        "cloud_kt": 17.0,
+        "cloud_from": -65.0,
+        "az_deg": -53.6,
+        "fov_deg": 0.35,
+        "roll_deg": 0.41647457,
+        "pitch_deg": 2.0,
+        "tas_ratio": 0.97437651
+      },
+      "alt_ft": 20298.79349829,
+      "range_end_nm": 24.71692507,
+      "ground_kt": 217.6838177,
+      "ground_course_deg": -82.51778809,
+      "rms": [
+        2.81827046,
+        3.96488252
+      ],
+      "max_error": [
+        7.2894235,
+        6.67345032
+      ],
+      "anchor_rms": [
+        2.78281784,
+        3.95957693
+      ],
+      "final": [
+        4214.66675636,
+        -47.07056334
+      ],
+      "end_error": [
+        5.32063545,
+        -5.25797797
+      ],
+      "turn_delta": [
+        99.22269149,
+        0.35214313
+      ],
+      "turn_measured": [
+        100.98567852,
+        2.65490809
+      ],
+      "first800_rms": [
+        2.72733252,
+        3.64304727
+      ],
+      "tail_rms": [
+        3.11431336,
+        4.92417108
+      ],
+      "low_frame": 855,
+      "min_up": -48.84878253,
+      "az_in_bin": 0.69565217,
+      "az_violation_rms": 0.15239605,
+      "el_bounds": [
+        -2.0,
+        -1.98721178
+      ],
+      "local_rms": [
+        1.55066024,
+        0.69921931
+      ],
+      "local_vector_rms": 1.70101583,
+      "min_cloud_nm": 55.65273699,
+      "max_cloud_nm": 63.73621766,
+      "correction_deg": [
+        1.73338485,
+        0.32073463
+      ],
+      "roll_streak_rms_deg": 2.80087785,
+      "test815_950": [
+        2.09821487,
+        4.75117858
+      ],
+      "step_min_nm": 24.70659568,
+      "step_max_nm": 24.90718951
+    },
+    "cloud_only": {
+      "seed": 2,
+      "converged": true,
+      "cost": 987.49063228,
+      "weight": 0,
+      "active": [
+        "range_nm",
+        "speed_kt",
+        "heading_deg",
+        "elevation_deg",
+        "layer_ft",
+        "cloud_kt",
+        "cloud_from",
+        "az_deg",
+        "fov_deg",
+        "roll_deg",
+        "pitch_deg",
+        "tas_ratio"
+      ],
+      "parameters": {
+        "range_nm": 14.16760659,
+        "speed_kt": 185.96851029,
+        "heading_deg": -52.10500743,
+        "elevation_deg": -2.44999988,
+        "layer_ft": 19999.99817813,
+        "cloud_kt": 50.0,
+        "cloud_from": -92.70815288,
+        "az_deg": -54.49999988,
+        "fov_deg": 0.3,
+        "roll_deg": 1.59206247,
+        "pitch_deg": 2.68833203,
+        "tas_ratio": 0.93
+      },
+      "alt_ft": 21496.88041604,
+      "range_end_nm": 13.16015342,
+      "ground_kt": 79.53651489,
+      "ground_course_deg": -78.44882878,
+      "rms": [
+        1.56864821,
+        2.7110275
+      ],
+      "max_error": [
+        4.79585933,
+        5.78997774
+      ],
+      "anchor_rms": [
+        1.48654731,
+        2.70760954
+      ],
+      "final": [
+        4207.79934009,
+        -38.88945438
+      ],
+      "end_error": [
+        -1.54678082,
+        2.92313099
+      ],
+      "turn_delta": [
+        97.24195273,
+        2.40206513
+      ],
+      "turn_measured": [
+        100.98567852,
+        2.65490809
+      ],
+      "first800_rms": [
+        1.68444131,
+        2.80662684
+      ],
+      "tail_rms": [
+        1.07182542,
+        2.34790316
+      ],
+      "low_frame": 760,
+      "min_up": -49.34125079,
+      "az_in_bin": 0.35748792,
+      "az_violation_rms": 0.68501093,
+      "el_bounds": [
+        -2.62026398,
+        -2.44999988
+      ],
+      "local_rms": [
+        1.54605176,
+        0.69670642
+      ],
+      "local_vector_rms": 1.69578179,
+      "min_cloud_nm": 18.16251183,
+      "max_cloud_nm": 20.51544968,
+      "correction_deg": [
+        2.34244329,
+        1.54067244
+      ],
+      "roll_streak_rms_deg": 3.39284332,
+      "test815_950": [
+        1.12669697,
+        2.71122113
+      ],
+      "step_min_nm": 13.16015342,
+      "step_max_nm": 14.16760659
+    },
+    "thirty": {
+      "seed": 1,
+      "converged": true,
+      "cost": 3088.53769457,
+      "weight": 25,
+      "active": [
+        "speed_kt",
+        "heading_deg",
+        "elevation_deg",
+        "layer_ft",
+        "cloud_kt",
+        "cloud_from",
+        "az_deg",
+        "fov_deg",
+        "roll_deg",
+        "pitch_deg",
+        "tas_ratio"
+      ],
+      "parameters": {
+        "range_nm": 30.0,
+        "speed_kt": 343.42860935,
+        "heading_deg": -63.29842299,
+        "elevation_deg": -2.30580947,
+        "layer_ft": 11000.00000001,
+        "cloud_kt": 49.99999986,
+        "cloud_from": -95.68096344,
+        "az_deg": -53.64716001,
+        "fov_deg": 0.3,
+        "roll_deg": 0.71842841,
+        "pitch_deg": 2.0,
+        "tas_ratio": 0.98924054
+      },
+      "alt_ft": 18459.02420101,
+      "range_end_nm": 30.28263883,
+      "ground_kt": 244.48040226,
+      "ground_course_deg": -76.75380545,
+      "rms": [
+        2.93778233,
+        3.49679717
+      ],
+      "max_error": [
+        7.96332052,
+        6.03297214
+      ],
+      "anchor_rms": [
+        2.90743923,
+        3.48869947
+      ],
+      "final": [
+        4215.46137808,
+        -45.00484946
+      ],
+      "end_error": [
+        6.11525717,
+        -3.19226409
+      ],
+      "turn_delta": [
+        99.51434119,
+        0.85722388
+      ],
+      "turn_measured": [
+        100.98567852,
+        2.65490809
+      ],
+      "first800_rms": [
+        2.76808843,
+        3.3310464
+      ],
+      "tail_rms": [
+        3.46447774,
+        4.02106073
+      ],
+      "low_frame": 810,
+      "min_up": -48.74248726,
+      "az_in_bin": 0.75362319,
+      "az_violation_rms": 0.12143619,
+      "el_bounds": [
+        -2.30580947,
+        -2.28523275
+      ],
+      "local_rms": [
+        1.56305391,
+        0.69025436
+      ],
+      "local_vector_rms": 1.70868037,
+      "min_cloud_nm": 72.36608432,
+      "max_cloud_nm": 80.93967155,
+      "correction_deg": [
+        2.03533869,
+        0.62268847
+      ],
+      "roll_streak_rms_deg": 2.99525572,
+      "test815_950": [
+        2.34599325,
+        4.18874256
+      ],
+      "step_min_nm": 30.0,
+      "step_max_nm": 30.3459989
+    },
+    "joint": {
+      "seed": 3,
+      "converged": true,
+      "cost": 2929.97313692,
+      "weight": 25,
+      "active": [
+        "range_nm",
+        "speed_kt",
+        "heading_deg",
+        "elevation_deg",
+        "layer_ft",
+        "cloud_kt",
+        "cloud_from",
+        "az_deg",
+        "fov_deg",
+        "roll_deg",
+        "pitch_deg",
+        "tas_ratio"
+      ],
+      "parameters": {
+        "range_nm": 26.08177438,
+        "speed_kt": 294.78887372,
+        "heading_deg": -62.03682693,
+        "elevation_deg": -2.45,
+        "layer_ft": 12926.61839437,
+        "cloud_kt": 49.99999986,
+        "cloud_from": -86.57301647,
+        "az_deg": -53.55969621,
+        "fov_deg": 0.3,
+        "roll_deg": 0.80609958,
+        "pitch_deg": 2.0,
+        "tas_ratio": 0.98563285
+      },
+      "alt_ft": 18824.6816504,
+      "range_end_nm": 25.92291708,
+      "ground_kt": 195.66048045,
+      "ground_course_deg": -78.22464136,
+      "rms": [
+        2.47881793,
+        3.27333103
+      ],
+      "max_error": [
+        6.69988696,
+        5.62218447
+      ],
+      "anchor_rms": [
+        2.43642468,
+        3.26485178
+      ],
+      "final": [
+        4213.85860197,
+        -43.8528379
+      ],
+      "end_error": [
+        4.51248106,
+        -2.04025253
+      ],
+      "turn_delta": [
+        98.97174336,
+        1.12533974
+      ],
+      "turn_measured": [
+        100.98567852,
+        2.65490809
+      ],
+      "first800_rms": [
+        2.38182787,
+        3.20856693
+      ],
+      "tail_rms": [
+        2.7904049,
+        3.48950932
+      ],
+      "low_frame": 800,
+      "min_up": -48.69192896,
+      "az_in_bin": 0.71980676,
+      "az_violation_rms": 0.13689994,
+      "el_bounds": [
+        -2.46236977,
+        -2.43948611
+      ],
+      "local_rms": [
+        1.55188246,
+        0.68783552
+      ],
+      "local_vector_rms": 1.69748546,
+      "min_cloud_nm": 52.83364256,
+      "max_cloud_nm": 57.37859765,
+      "correction_deg": [
+        2.12300985,
+        0.71035963
+      ],
+      "roll_streak_rms_deg": 3.05496832,
+      "test815_950": [
+        1.98242823,
+        3.80227379
+      ],
+      "step_min_nm": 25.92291708,
+      "step_max_nm": 26.21850526,
+      "alternate_rms": [
+        2.49754531,
+        3.28217139
+      ]
+    },
+    "prefix": {
+      "seed": 1,
+      "converged": true,
+      "cost": 1076.59713354,
+      "weight": 25,
+      "active": [
+        "range_nm",
+        "speed_kt",
+        "heading_deg",
+        "elevation_deg",
+        "layer_ft",
+        "cloud_kt",
+        "cloud_from",
+        "az_deg",
+        "fov_deg",
+        "roll_deg",
+        "pitch_deg",
+        "tas_ratio"
+      ],
+      "parameters": {
+        "range_nm": 28.41002154,
+        "speed_kt": 298.13466827,
+        "heading_deg": -62.35711565,
+        "elevation_deg": -2.44998582,
+        "layer_ft": 11000.0390327,
+        "cloud_kt": 49.63922098,
+        "cloud_from": -117.5490903,
+        "az_deg": -53.77176359,
+        "fov_deg": 0.30000023,
+        "roll_deg": 0.56736343,
+        "pitch_deg": 2.0,
+        "tas_ratio": 0.98082613
+      },
+      "alt_ft": 18331.74695422,
+      "range_end_nm": 28.29542318,
+      "ground_kt": 199.33489745,
+      "ground_course_deg": -78.41695037,
+      "rms": [
+        2.65338684,
+        5.56437943
+      ],
+      "max_error": [
+        10.439364,
+        12.42192117
+      ],
+      "anchor_rms": [
+        2.62240422,
+        5.57813396
+      ],
+      "final": [
+        4217.92212713,
+        -53.40831617
+      ],
+      "end_error": [
+        8.57600622,
+        -11.5957308
+      ],
+      "turn_delta": [
+        99.32937101,
+        -0.02486135
+      ],
+      "turn_measured": [
+        100.98567852,
+        2.65490809
+      ],
+      "first800_rms": [
+        1.39188623,
+        2.76895357
+      ],
+      "tail_rms": [
+        4.98122601,
+        10.58727704
+      ],
+      "low_frame": 890,
+      "min_up": -54.35347919,
+      "az_in_bin": 0.74879227,
+      "az_violation_rms": 0.18796628,
+      "el_bounds": [
+        -2.45800249,
+        -2.43935933
+      ],
+      "local_rms": [
+        1.55683815,
+        0.71152305
+      ],
+      "local_vector_rms": 1.71172722,
+      "min_cloud_nm": 64.18534743,
+      "max_cloud_nm": 70.43255704,
+      "correction_deg": [
+        1.8842737,
+        0.47162348
+      ],
+      "roll_streak_rms_deg": 2.89570616,
+      "test815_950": [
+        2.62063138,
+        10.21855748
+      ],
+      "step_min_nm": 28.29542318,
+      "step_max_nm": 28.56354094
+    },
+    "smooth": {
+      "seed": 0,
+      "converged": true,
+      "cost": 1622.8976327,
+      "weight": 25,
+      "active": [
+        "range_nm",
+        "speed_kt",
+        "heading_deg",
+        "tas_ratio",
+        "roll_at_0",
+        "roll_at_206",
+        "roll_at_412",
+        "roll_at_618",
+        "roll_at_824",
+        "roll_at_1030"
+      ],
+      "parameters": {
+        "range_nm": 24.32628674,
+        "speed_kt": 258.8001227,
+        "heading_deg": -67.05243806,
+        "elevation_deg": -2.0,
+        "layer_ft": 15000.0,
+        "cloud_kt": 17.0,
+        "cloud_from": -65.0,
+        "az_deg": -53.6,
+        "fov_deg": 0.35,
+        "roll_deg": 0.0,
+        "pitch_deg": 3.6,
+        "tas_ratio": 0.97421957,
+        "roll_at_0": 1.56137213,
+        "roll_at_206": 1.01343661,
+        "roll_at_412": 1.49860911,
+        "roll_at_618": -0.10344348,
+        "roll_at_824": -1.14324135,
+        "roll_at_1030": -2.62727189
+      },
+      "alt_ft": 20363.00481639,
+      "range_end_nm": 23.83292678,
+      "ground_kt": 169.51006171,
+      "ground_course_deg": -89.119472,
+      "rms": [
+        0.95382937,
+        0.59203205
+      ],
+      "max_error": [
+        3.68791075,
+        2.51193961
+      ],
+      "anchor_rms": [
+        0.81565355,
+        0.59269067
+      ],
+      "final": [
+        4208.82842688,
+        -40.68168636
+      ],
+      "end_error": [
+        -0.51769404,
+        1.13089901
+      ],
+      "turn_delta": [
+        97.31601364,
+        1.69099568
+      ],
+      "turn_measured": [
+        100.98567852,
+        2.65490809
+      ],
+      "first800_rms": [
+        0.89312551,
+        0.52673134
+      ],
+      "tail_rms": [
+        1.14028554,
+        0.7777709
+      ],
+      "low_frame": 620,
+      "min_up": -50.59733128,
+      "az_in_bin": 0.69565217,
+      "az_violation_rms": 0.15317231,
+      "el_bounds": [
+        -2.03312139,
+        -1.99741142
+      ],
+      "local_rms": [
+        1.52385597,
+        0.62001833
+      ],
+      "local_vector_rms": 1.64516253,
+      "min_cloud_nm": 54.16894087,
+      "max_cloud_nm": 63.27698358,
+      "correction_deg": [
+        1.56137213,
+        -2.62727189
+      ],
+      "roll_streak_rms_deg": 2.68241697,
+      "test815_950": [
+        1.21845085,
+        0.73179774
+      ],
+      "step_min_nm": 23.83292678,
+      "step_max_nm": 24.3658171,
+      "same_without_roll_rms": [
+        3.87031447,
+        49.41184268
+      ],
+      "roll_range_deg": [
+        -2.62727189,
+        1.56137213
+      ],
+      "az_rms": 0.4674998,
+      "late_gain": 9.91564493,
+      "selected_gaps": {
+        "0-350": [
+          [
+            2068.60849734,
+            -31.27061133
+          ],
+          [
+            2067.52416505,
+            -30.75044702
+          ]
+        ],
+        "350-700": [
+          [
+            1486.1636913,
+            -18.88829473
+          ],
+          [
+            1486.78399408,
+            -18.88026295
+          ]
+        ],
+        "700-1030": [
+          [
+            654.57393227,
+            8.34632069
+          ],
+          [
+            654.52026775,
+            8.94902361
+          ]
+        ],
+        "867-924": [
+          [
+            100.98567852,
+            2.65490809
+          ],
+          [
+            97.31601364,
+            1.69099568
+          ]
+        ]
+      },
+      "alternate_rms": [
+        0.95915968,
+        0.59306457
+      ]
+    },
+    "smooth_thirty": {
+      "seed": 0,
+      "converged": true,
+      "cost": 1062.15257373,
+      "weight": 25,
+      "active": [
+        "speed_kt",
+        "heading_deg",
+        "layer_ft",
+        "fov_deg",
+        "tas_ratio",
+        "roll_at_0",
+        "roll_at_206",
+        "roll_at_412",
+        "roll_at_618",
+        "roll_at_824",
+        "roll_at_1030"
+      ],
+      "parameters": {
+        "range_nm": 30.0,
+        "speed_kt": 271.23163975,
+        "heading_deg": -67.14069418,
+        "elevation_deg": -2.0,
+        "layer_ft": 13107.06405493,
+        "cloud_kt": 17.0,
+        "cloud_from": -65.0,
+        "az_deg": -53.6,
+        "fov_deg": 0.3,
+        "roll_deg": 0.0,
+        "pitch_deg": 3.6,
+        "tas_ratio": 0.98753262,
+        "roll_at_0": 1.4874125,
+        "roll_at_206": 0.94611326,
+        "roll_at_412": 1.39108008,
+        "roll_at_618": -0.25015999,
+        "roll_at_824": -1.36260008,
+        "roll_at_1030": -3.18245003
+      },
+      "alt_ft": 19431.53418711,
+      "range_end_nm": 29.576023,
+      "ground_kt": 181.23818777,
+      "ground_course_deg": -87.76530676,
+      "rms": [
+        0.96971286,
+        0.5924469
+      ],
+      "max_error": [
+        3.6731592,
+        2.46585856
+      ],
+      "anchor_rms": [
+        0.83375559,
+        0.59173887
+      ],
+      "final": [
+        4209.05031165,
+        -40.74269732
+      ],
+      "end_error": [
+        -0.29580927,
+        1.06988805
+      ],
+      "turn_delta": [
+        97.34049008,
+        1.67609248
+      ],
+      "turn_measured": [
+        100.98567852,
+        2.65490809
+      ],
+      "first800_rms": [
+        0.89344593,
+        0.52754719
+      ],
+      "tail_rms": [
+        1.19800363,
+        0.77726102
+      ],
+      "low_frame": 620,
+      "min_up": -50.51529795,
+      "az_in_bin": 0.75362319,
+      "az_violation_rms": 0.12143832,
+      "el_bounds": [
+        -2.02157414,
+        -1.99715506
+      ],
+      "local_rms": [
+        1.52513848,
+        0.62002699
+      ],
+      "local_vector_rms": 1.6463538,
+      "min_cloud_nm": 71.87535132,
+      "max_cloud_nm": 86.81070491,
+      "correction_deg": [
+        1.4874125,
+        -3.18245003
+      ],
+      "roll_streak_rms_deg": 2.70189327,
+      "test815_950": [
+        1.30028543,
+        0.75108446
+      ],
+      "step_min_nm": 29.576023,
+      "step_max_nm": 30.05697007
+    },
+    "smooth_hold": {
+      "seed": 0,
+      "converged": true,
+      "cost": 1349.45165195,
+      "weight": 25,
+      "active": [
+        "range_nm",
+        "speed_kt",
+        "heading_deg",
+        "tas_ratio",
+        "roll_at_0",
+        "roll_at_206",
+        "roll_at_412",
+        "roll_at_618",
+        "roll_at_824",
+        "roll_at_1030"
+      ],
+      "parameters": {
+        "range_nm": 24.33823025,
+        "speed_kt": 261.08512575,
+        "heading_deg": -66.94533034,
+        "elevation_deg": -2.0,
+        "layer_ft": 15000.0,
+        "cloud_kt": 17.0,
+        "cloud_from": -65.0,
+        "az_deg": -53.6,
+        "fov_deg": 0.35,
+        "roll_deg": 0.0,
+        "pitch_deg": 3.6,
+        "tas_ratio": 0.97521189,
+        "roll_at_0": 1.58176001,
+        "roll_at_206": 1.02582073,
+        "roll_at_412": 1.51518344,
+        "roll_at_618": -0.06073215,
+        "roll_at_824": -1.03846296,
+        "roll_at_1030": -2.7351715
+      },
+      "alt_ft": 20360.98439757,
+      "range_end_nm": 23.86463927,
+      "ground_kt": 171.44890063,
+      "ground_course_deg": -88.6814845,
+      "rms": [
+        0.96381762,
+        0.67732387
+      ],
+      "max_error": [
+        3.26769656,
+        2.02621512
+      ],
+      "anchor_rms": [
+        0.83126461,
+        0.67744605
+      ],
+      "final": [
+        4208.32178965,
+        -41.1643413
+      ],
+      "end_error": [
+        -1.02433126,
+        0.64824407
+      ],
+      "turn_delta": [
+        97.22076759,
+        1.66442159
+      ],
+      "turn_measured": [
+        100.98567852,
+        2.65490809
+      ],
+      "first800_rms": [
+        0.89204613,
+        0.48998543
+      ],
+      "tail_rms": [
+        1.18017851,
+        1.10469504
+      ],
+      "low_frame": 620,
+      "min_up": -50.58015548,
+      "az_in_bin": 0.67149758,
+      "az_violation_rms": 0.15499819,
+      "el_bounds": [
+        -2.03174474,
+        -1.99713915
+      ],
+      "local_rms": [
+        1.52378491,
+        0.62113979
+      ],
+      "local_vector_rms": 1.64551971,
+      "min_cloud_nm": 54.22142959,
+      "max_cloud_nm": 63.28273118,
+      "correction_deg": [
+        1.58176001,
+        -2.7351715
+      ],
+      "roll_streak_rms_deg": 2.68861294,
+      "test815_950": [
+        1.34585739,
+        1.29072974
+      ],
+      "step_min_nm": 23.86463927,
+      "step_max_nm": 24.38195384
+    }
+  }
+}

@@ -1,0 +1,63 @@
+Cloud streaks and motion, local macOS rerun, 21 December 2026
+Baseline command and selected console lines
+
+python3 -B scripts/reproduce.py
+{'python': '3.11.13', 'numpy': '2.4.6', 'scipy': '1.16.0', 'opencv': '5.1.0', 'ffmpeg': '7.1.1', 'video_sha256': '78a347be1bd12e28b26ca435d7bd30f4c746e20b34586d3ff1bd074a62e386cd', 'azimuth_sha256': 'e6bda216614f36daa5efdaebaba97f53832a8f890c5c2bee3144122d6772fa2c', 'decoded_gray_sha256': '64f65c41be30f506f1655f63742f97285888db2badc6424a46d4bf31f98fe6b2'}
+PASS: 10 paths, patch residuals, chord distances, rigid rotation and conditional conversions
+PASS: fit summaries within the comparison limits
+PASS: six sensitivity tables and geometry.json agree within 1e-5 absolute
+PASS: orientation, patch gradients, planted shear and three tracking windows
+
+Extension commands and output with fresh tables
+
+python3 -B scripts/streaks.py --fresh
+additive   0.361205 degrees down
+projected  0.034509 degrees down
+streak     0.069094 degrees down
+sin_cos    0.027161 degrees down
+fine       0.102968 degrees down
+coarse     0.039702 degrees down
+even       0.083763 degrees down
+odd        0.068544 degrees down
+smoothed   0.070910 degrees down
+PASS: streaks.csv and streaks.json agree within 1e-5 absolute
+python3 -B scripts/pitch_inputs.py --fresh
+published            +0.034509 degrees down
+constant             +0.019457 degrees down
+flight_bank_flight   +0.047275 degrees down
+flight_bank_nose     +0.022877 degrees down
+flight_bank_body     +0.002236 degrees down
+nose_bank_flight     +0.043791 degrees down
+nose_bank_nose       +0.019500 degrees down
+nose_bank_body       -0.000923 degrees down
+clockwise            +0.000000 degrees down
+counterclockwise     +0.069015 degrees down
+PASS: pitch_inputs.json agrees within 1e-5 absolute
+python3 -B scripts/texture_controls.py --fresh
+PASS: texture_controls.json agrees within 1e-5 absolute
+python3 -B scripts/motion_check.py --fresh
+matches lag 10 median absolute axis difference (deg) {'additive': 4.851, 'projected': 0.857, 'streak': 1.561}
+lk_41 lag 10 median absolute axis difference (deg) {'additive': 5.096, 'projected': 0.912, 'streak': 1.575}
+PASS: motion_check.csv and motion_check.json agree within 1e-5 absolute
+python3 -B scripts/local_motion.py --fresh
+all 1031 frames, median turn 0.405
+early 500 frames, median turn 0.481
+late 531 frames, median turn 0.219
+last 131 frames, median turn -0.755
+full_windows 1021 frames, median turn 0.405
+at_least_4px 1027 frames, median turn 0.406
+PASS: local tracks, per-frame directions and window summaries
+python3 -B scripts/spatial_check.py --fresh
+PASS: SVD turns, directions, held-out errors and spatial checks
+python3 -B scripts/motion_figure.py --fresh
+python3 -B scripts/cloud_pixels.py
+python3 -B scripts/three_methods.py --fresh
+
+Checks after generation
+MATCH: out/cloud-50.png and figures/cloud-50.png
+MATCH: out/cloud-500.png and figures/cloud-500.png
+MATCH: out/cloud-window.png and figures/cloud-window.png
+MATCH: out/local-tracks.png and figures/local-tracks.png
+MATCH: out/cloud-motion.png and figures/cloud-motion.png
+MATCH: out/three-methods.png and figures/three-methods.png
+MATCH: out/three-methods.mp4 and figures/three-methods.mp4

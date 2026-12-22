@@ -1,0 +1,311 @@
+{
+  "vs8": [
+    {
+      "cell": "matchedlhs00_r32_turn_bankpitch",
+      "converged": false,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "matchedlhs00_r32_turn_smooth6",
+      "converged": true,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": false
+    },
+    {
+      "cell": "matchedlhs00_r32_turn_vector",
+      "converged": false,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "matchedlhs01_r32_turn_bankpitch",
+      "converged": true,
+      "bound32": false,
+      "bound_other": true,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "matchedlhs01_r32_turn_smooth6",
+      "converged": true,
+      "bound32": false,
+      "bound_other": true,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "matchedlhs01_r32_turn_vector",
+      "converged": true,
+      "bound32": false,
+      "bound_other": true,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "matchedlhs02_r32_turn_bankpitch",
+      "converged": true,
+      "bound32": false,
+      "bound_other": true,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "matchedlhs02_r32_turn_smooth6",
+      "converged": true,
+      "bound32": false,
+      "bound_other": true,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "matchedlhs02_r32_turn_vector",
+      "converged": true,
+      "bound32": false,
+      "bound_other": true,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "nominal_r32_turn_bankpitch",
+      "converged": false,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "nominal_r32_turn_smooth6",
+      "converged": true,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "nominal_r32_turn_vector",
+      "converged": false,
+      "bound32": false,
+      "bound_other": true,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "zerowind_r32_turn_bankpitch",
+      "converged": false,
+      "bound32": false,
+      "bound_other": true,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "zerowind_r32_turn_smooth6",
+      "converged": true,
+      "bound32": false,
+      "bound_other": true,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "zerowind_r32_turn_vector",
+      "converged": true,
+      "bound32": false,
+      "bound_other": true,
+      "lower_local32": true,
+      "lower_path32": true
+    }
+  ],
+  "vs20": [
+    {
+      "cell": "matchedlhs00_r32_turn_bankpitch",
+      "converged": false,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "matchedlhs00_r32_turn_smooth6",
+      "converged": true,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": false
+    },
+    {
+      "cell": "matchedlhs00_r32_turn_vector",
+      "converged": false,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": false
+    },
+    {
+      "cell": "matchedlhs01_r32_turn_bankpitch",
+      "converged": false,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "matchedlhs01_r32_turn_smooth6",
+      "converged": true,
+      "bound32": false,
+      "bound_other": true,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "matchedlhs01_r32_turn_vector",
+      "converged": true,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "matchedlhs02_r32_turn_bankpitch",
+      "converged": true,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": false,
+      "lower_path32": true
+    },
+    {
+      "cell": "matchedlhs02_r32_turn_smooth6",
+      "converged": true,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "matchedlhs02_r32_turn_vector",
+      "converged": true,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "nominal_r32_turn_bankpitch",
+      "converged": false,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "nominal_r32_turn_smooth6",
+      "converged": true,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": false
+    },
+    {
+      "cell": "nominal_r32_turn_vector",
+      "converged": false,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "zerowind_r32_turn_bankpitch",
+      "converged": false,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "zerowind_r32_turn_smooth6",
+      "converged": true,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    },
+    {
+      "cell": "zerowind_r32_turn_vector",
+      "converged": true,
+      "bound32": false,
+      "bound_other": false,
+      "lower_local32": true,
+      "lower_path32": true
+    }
+  ],
+  "disk": {
+    "start": {
+      "frame": 0,
+      "air_heading": -82.93010615901608,
+      "range_nm": 31.999999999999996,
+      "aspect_deg": 28.867772145211447,
+      "area_factor": 2.493396778505175e-10
+    },
+    "end": {
+      "frame": 1030,
+      "air_heading": -68.12066784726053,
+      "range_nm": 32.737216338590784,
+      "aspect_deg": 9.851725794382183,
+      "area_factor": 2.6802954692281855e-10
+    },
+    "growth_percent": 7.495746057515129
+  },
+  "shifts": {
+    "above": [
+      698,
+      718,
+      724,
+      725,
+      979
+    ],
+    "within": [
+      718,
+      979
+    ],
+    "preceding": [
+      979
+    ]
+  },
+  "shifts_cv": {
+    "above": [
+      698,
+      718,
+      725,
+      979
+    ],
+    "within": [
+      718,
+      979
+    ],
+    "preceding": [
+      979
+    ]
+  },
+  "excess20": {
+    "715": 0.73189,
+    "810": 0.72594,
+    "860": -0.03628,
+    "975": 0.30766
+  },
+  "excess30": {
+    "715": 0.86108,
+    "810": 0.56781,
+    "860": -0.12927,
+    "975": -0.16012
+  },
+  "fixed_nod": {
+    "deg": 2.602218676775455,
+    "seconds": 0.27900000000000014,
+    "fields": 7.434910505072729
+  }
+}
