@@ -60,6 +60,8 @@ The [smallest cosine](../results/geometry.json) is about 0.588. The feature’s 
 
 If the actual motion relative to a cloud takes the aircraft away from it, or the height difference decreases sufficiently, the sign can change. The display gives a look direction. It does not supply a three-dimensional velocity relative to each patch. Orientation errors can also mix horizontal and vertical image motion. [The two alignment methods disagree about rotation](Sensitivity.md#rotation-and-residuals).
 
+**Can the same clouds also account for the sideways motion?** In the [endpoint review](../../../verification/STATUS.md#can-the-clouds-explain-both-directions-of-motion), one trial geometry added 0.174° of camera depression and changed the cloud bearing by nearly 3° horizontally. A separate model with all clouds at one altitude matched the first and last azimuths but missed intermediate readings. Both tests depend on assumed cloud distances and aircraft motion.
+
 ## Constant altitude and constant elevation
 
 Even at constant relative altitude, a target below an approaching observer can move down in elevation. How much closure would the measured angle imply **if** it were entirely the change in target depression?

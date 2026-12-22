@@ -2,6 +2,8 @@
 
 # What has been checked?
 
+**Draft · Endpoint comparison.** Two AI reviewers reproduced both drops and tested how the interpretation depends on leveling and cloud motion. [Results, code and exact task prompts](../../../verification/STATUS.md)
+
 On macOS and Linux, the [same cloud matches](../results/matches.csv) gave an apparent drop of **0.361°** with bank plus pitch and **0.035°** with projected up. A second tracker gave a similar difference. The [26° disagreement](../docs/Rotation.md) concerns how far the pictures turn during alignment. Its physical cause remains open. This study still needs an independent calibration, a flight-path test in these coordinates and outside human replication. [How to repeat](../docs/VERIFY.md) · [Report a check](../CONTRIBUTING.md).
 
 **Cloud motion.** The [additional files](cloud-motion.sha256) cover the [three-way comparison](../docs/CloudStreaks.md), individual tracks, sensitivity checks and figures. The [Mac rerun](cloud-motion-macos.txt) passed. The two-system result above applies only to the earlier study. [Commands](../docs/VERIFY.md#cloud-streaks-and-motion).

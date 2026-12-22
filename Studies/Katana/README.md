@@ -14,7 +14,7 @@
 
 **[Compare the three panoramas side by side](docs/CloudStreaks.md)** · [20-second video (still)](../../Media/README.md#three-ways-to-level-the-panorama). Leveling by the visible cloud bands gives **0.069°**. In the first 500 frames, the [motion of individual patches](docs/CloudStreaks.md#which-way-do-the-patches-move) follows the projected horizontal much more closely than the bank-plus-pitch prediction. Neither the streaks nor the motion supply a known horizon.
 
-[Checks and limitations](docs/Checks.md)
+**Draft.** The [endpoint review](../../verification/STATUS.md) reproduced both drops from the recording. The smaller drop can change sign when the assumed pitch and bank change. [Checks and limitations](docs/Checks.md)
 
 [Check any statement](docs/VERIFY.md#checking-the-readme) · [Run the analysis](docs/VERIFY.md#from-the-video) · [Verification status](verification/STATUS.md) · [Challenge a result](CONTRIBUTING.md)
 

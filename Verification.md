@@ -4,6 +4,8 @@
 
 Start with a sentence you can test. Record the Git commit or save the exact page with its date. A video time, a picture number and a model label can refer to different instants. Include the convention you used. [How the clocks differ](Evidence.md#one-recording)
 
+The [Katana endpoint review](verification/STATUS.md) includes the reproduction from the recording, a challenge to the leveling rules and a cloud model that failed between the endpoints.
+
 ## Check Figure 7 by hand
 
 Open the [modeled speeds](Studies/Reconstruction/timing/results/model.csv). The point labeled 891 averages ten speeds. The first covers 881–891 and the last covers 971–981. The center of the full window is (881 + 981) / 2 = **931**. Compare both labels with the [measured image angle](Studies/Rotation/results/axis.csv). Changing the timestamp leaves the speeds themselves unchanged. The window overlaps the rotation. Identifying a reversal on radar would require a synchronized track.
