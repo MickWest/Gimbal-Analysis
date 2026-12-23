@@ -28,6 +28,28 @@ For all 207 samples, take the observed streak angle minus each predicted directi
 
 A free trend narrows the difference to **0.22° RMS**. Bank plus pitch needs an apparent cloud angle that changes by about **11°** across the 61° sweep. Fitting a line to these same frames gives no physical explanation for that change. Neighboring frames share cloud detail, and the results describe this recording.
 
+## Directions on the panoramas
+
+The [illustration](../../figures/streak-panorama.png) uses the same WMV pictures and [8,179 matches](../../results/matches.csv) for both strips. The [plotting script](../../scripts/streak_panorama.py) measures the bands in each original picture before stitching. It applies the picture’s rotation to the measured direction and places the center of the measurement window at its matching location in the panorama. Both axes have the same scale. Positive angles in the figure rise toward the right, so their signs reverse the clockwise convention of the table above.
+
+**Short lines.** To compare the same frames on both strips, average the two horizontal positions of each window center. Divide that span into nine equal widths. In each section, draw a line at the mean position and mean angle of its samples in each panorama. The line indicates direction across a region. Its length is fixed. The first section on the right includes frames 0–70 and the last on the left includes 770–1030.
+
+**Fits.** Fit a straight line to the [207 individual angles](../../results/streaks.csv) as a function of signed azimuth. Give each sampled frame equal weight. Multiply the absolute value of the [unrounded slope](../../results/texture_controls.json) by 61°. This gives **11.012°** for bank plus pitch and **0.116°** for projected aircraft up. Changing the number of sections above would leave these fits unchanged.
+
+After [setup](../../docs/VERIFY.md#from-the-video), run `python3 scripts/streak_panorama.py` from `Studies/Katana`. It checks the individual directions, [frame placements](../../results/orientation_paths.csv) and both fits before writing `out/streak-panorama.png`.
+
+## Tracked motion on the panoramas
+
+The [overlay](../../figures/motion-panorama.png) uses the same nine sections and pictures as the streaks. The [script](../../scripts/motion_panorama.py) reads the [retained feature positions](../../results/local_tracks.csv). For each picture it follows patches from five frames earlier to five frames later, shortening the interval at either end. It rotates each endpoint about the registration center using **that endpoint’s frame**. It leaves out the shifts used to assemble the panorama, since those shifts would largely cancel the motion we want to show.
+
+**Arrows.** Fit the [shift and turn](NOTES.md#a-translation-and-a-turn) of the features and evaluate the displacement at the center of the streak window. Divide by the actual interval in frames. Average the horizontal and vertical velocities separately within each section. The turquoise arrow points along that mean vector. The arrow and the yellow line have a small vertical separation for readability. Their lengths are fixed.
+
+**Plots.** For each of the 207 samples, compare the velocity direction with the streak angle modulo 180°. Take the median of the absolute differences before grouping into sections. The short [reversal](../../docs/CloudStreaks.md#how-do-the-directions-compare-in-the-original-frames) matters here. At frame 1000, for example, the bank plus pitch velocity is about 0.57 pixels left and 0.58 down per frame. That line rises 45.4° to the right. The three triangles in each plot mark frames 1005, 1000 and 975 from left to right. Their angles are printed above the plot.
+
+**Sensitivity.** Applying the streak study’s linear fit against azimuth to the motion angles gives a signed change of −9.37° with bank plus pitch and +1.82° with Jet Up. Leaving out just the three steepest readings changes those figures to −12.68° and −1.37°. This is a check on the effect of slow and reversing motion. The overlay retains all 207 samples.
+
+Run `python3 scripts/motion_panorama.py` from `Studies/Katana` after [setup](../../docs/VERIFY.md#from-the-video). The script verifies both components of motion against the [two-panel movie data](../../results/leveled-motion.csv), prints the section angles and writes `out/motion-panorama.png`.
+
 ## Reproduce the controls
 
 After [setup](../../docs/VERIFY.md#from-the-video), run `python3 scripts/texture_controls.py` from the study folder. Use `--fresh` after `python3 scripts/reproduce.py` to read the rebuilt tables. Both modes decode the recording and compare `out/texture_controls.json` with the [reference results](../../results/texture_controls.json).
