@@ -18,7 +18,7 @@ Imagine closing on another aircraft flying below you. If you both maintain altit
 
 **I favor the nearly flat panorama.** In that view the long bands in the clouds and the motion of individual cloud patches both stay much closer to horizontal early in the video. We can’t see a clear natural horizon to check against. And even a correctly leveled panorama shows where the camera pointed **relative to the clouds**, which also shift as the F/A-18 flies.
 
-**The shape alone leaves the distance open.** A [model of a distant jet flying straight and level](../../Claims/Tilt.md#can-a-distant-flight-give-the-same-apparent-drop) reproduces the apparent drop in both panoramas. In a separate test, [a distant turn fit the cloud motion better than the nearby reversals tested](#which-paths-could-produce-the-motion). The assumed maneuver matters as well as the distance.
+**The shape alone leaves the distance open.** [Compare the timing of the drop with the nearby flight](../../Claims/Tilt.md#answer) or [see how different flight paths fit the cloud motion](#which-paths-could-produce-the-motion).
 
 ## From the video to the panorama
 
@@ -159,7 +159,7 @@ Now use [projected up](work/rotation/NOTES.md#the-two-predictions). The end is o
 
 As the F/A-18 approaches a stationary cloud below it, that cloud appears lower. If the cloud rises in a correctly leveled picture, the camera must have [panned down farther than the apparent drop](docs/Interpretation.md#which-sign-applies-here). How much farther depends on the cloud’s distance and height. A distant jet below the observer can also appear lower as the distance closes, [even if both aircraft maintain altitude](docs/Interpretation.md#constant-altitude-and-constant-elevation).
 
-We can test the claim directly by [putting a previously fitted straight, level flight through the same stitching process](../../Claims/Tilt.md#can-a-distant-flight-give-the-same-apparent-drop). The modeled jet starts 24.71 nautical miles away. The camera ends up pointing just **0.0007° higher**, yet the model panorama drops **0.366° with bank plus pitch** and **0.039° with Jet Up**. Both are close to what we measure in the video.
+In a [previously fitted straight, level flight starting 24.71 nautical miles away](../../Claims/Tilt.md#can-a-distant-flight-give-the-same-apparent-drop), the sightline barely changes. Stitching the simulated cloud motion gives nearly the same apparent drops as the video under both leveling rules.
 
 ## Which paths could produce the motion?
 
