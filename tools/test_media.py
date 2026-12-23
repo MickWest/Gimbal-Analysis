@@ -11,6 +11,17 @@ else:
     import media
 
 
+class CatalogTest(TestCase):
+    def test_one_github_player_per_clip(self):
+        # GitHub renders a linked poster as another player for the same attachment.
+        catalog = (media.ROOT / "Media/README.md").read_text()
+        for row in media.load():
+            if row["github"]:
+                with self.subTest(clip=row["id"]):
+                    self.assertEqual(catalog.count(row["github"]), 1)
+                    self.assertIn("\n\n" + row["github"] + "\n\n", catalog)
+
+
 class MediaTest(TestCase):
     def setUp(self):
         folder = TemporaryDirectory()

@@ -35,9 +35,9 @@ From the repository root, run `python3 tools/media.py check` with Python 3.11 or
 
 ## A fixed elevation comparison
 
-[![Still from A fixed elevation comparison](posters/a-fixed-elevation-comparison.jpg)](https://github.com/user-attachments/assets/d6931f12-a2f5-446a-ab43-ce7626e4917c)
-
 https://github.com/user-attachments/assets/d6931f12-a2f5-446a-ab43-ce7626e4917c
+
+[Still image](posters/a-fixed-elevation-comparison.jpg)
 
 ID `a-fixed-elevation-comparison` · 3,163,802 bytes
 
@@ -59,9 +59,9 @@ SHA-256 `9596ef138c7203fbb6f5e38b484528bb2df41ec435c87db031fc386fcf21102e`
 
 ## Bank and the apparent rise of the aircraft symbol
 
-[![Still from Bank and the apparent rise of the aircraft symbol](posters/bank-and-the-apparent-rise-of-the-aircraft-symbol.jpg)](https://github.com/user-attachments/assets/994a58a4-3a1c-47df-90f0-4ef2e0b37c7d)
-
 https://github.com/user-attachments/assets/994a58a4-3a1c-47df-90f0-4ef2e0b37c7d
+
+[Still image](posters/bank-and-the-apparent-rise-of-the-aircraft-symbol.jpg)
 
 ID `bank-and-the-apparent-rise-of-the-aircraft-symbol` · 8,865,773 bytes
 
@@ -107,9 +107,9 @@ SHA-256 `ab8b35984fce32045bd89a49b1b37152115f58089d339ebd0681e5103022927b`
 
 ## Figure 6 and the black track
 
-[![Still from Figure 6 and the black track](posters/figure-6-and-the-black-track.jpg)](https://github.com/user-attachments/assets/c41d6b77-751e-4a5d-b3ee-235177b9711d)
-
 https://github.com/user-attachments/assets/c41d6b77-751e-4a5d-b3ee-235177b9711d
+
+[Still image](posters/figure-6-and-the-black-track.jpg)
 
 ID `figure-6-and-the-black-track` · 3,974,984 bytes
 
@@ -131,9 +131,9 @@ SHA-256 `d6933099e840db597a47d4d30c98953320308029ca7c6d3078b4e4b3f290a7d6`
 
 ## Horizon arms and the dark patch at half speed
 
-[![Still from Horizon arms and the dark patch at half speed](posters/horizon-arms-and-the-dark-patch-at-half-speed.jpg)](https://github.com/user-attachments/assets/4439c5bf-adcc-4348-b93e-91c23503d614)
-
 https://github.com/user-attachments/assets/4439c5bf-adcc-4348-b93e-91c23503d614
+
+[Still image](posters/horizon-arms-and-the-dark-patch-at-half-speed.jpg)
 
 ID `horizon-arms-and-the-dark-patch-at-half-speed` · 5,714,129 bytes
 
@@ -143,9 +143,9 @@ SHA-256 `f7c709eb9279e0b6a290a4f80a5a0a7d94de3780038d90fdbc5cd01457142edc`
 
 ## Panorama drop and range with bank plus pitch
 
-[![Still from Panorama drop and range with bank plus pitch](posters/panorama-drop-and-range-with-bank-plus-pitch.jpg)](https://github.com/user-attachments/assets/9e876a5d-4221-429f-9b4e-ab4b98c41214)
-
 https://github.com/user-attachments/assets/9e876a5d-4221-429f-9b4e-ab4b98c41214
+
+[Still image](posters/panorama-drop-and-range-with-bank-plus-pitch.jpg)
 
 ID `panorama-drop-and-range-with-bank-plus-pitch` · 9,716,943 bytes
 
@@ -155,9 +155,9 @@ SHA-256 `94af376f1761cfd347c16f0de1c9f6d38193d5300d5369f1bd7dc9011d8373b9`
 
 ## Panorama drop and range with projected aircraft up
 
-[![Still from Panorama drop and range with projected aircraft up](posters/panorama-drop-and-range-with-projected-aircraft-up.jpg)](https://github.com/user-attachments/assets/db14158b-ecd2-4399-938d-ca53fef34e43)
-
 https://github.com/user-attachments/assets/db14158b-ecd2-4399-938d-ca53fef34e43
+
+[Still image](posters/panorama-drop-and-range-with-projected-aircraft-up.jpg)
 
 ID `panorama-drop-and-range-with-projected-aircraft-up` · 8,908,272 bytes
 
@@ -167,9 +167,9 @@ SHA-256 `ba445106efdf401296bfc53b87a81ab2eb5306bdc4ae24ca9bbfa036cb92f4d7`
 
 ## Straightening the observing flight path
 
-[![Still from Straightening the observing flight path](posters/straightening-the-observing-flight-path.jpg)](https://github.com/user-attachments/assets/0b7980bd-b532-4bf1-b588-4df2b30bf5ab)
-
 https://github.com/user-attachments/assets/0b7980bd-b532-4bf1-b588-4df2b30bf5ab
+
+[Still image](posters/straightening-the-observing-flight-path.jpg)
 
 ID `straightening-the-observing-flight-path` · 866,810 bytes
 
@@ -191,9 +191,9 @@ SHA-256 `543becd4cb3b822c4621f8d107f0e108bad31e6d1f681cd12d1087f03f0f1987`
 
 ## The conditional flight paths
 
-[![Still from The conditional flight paths](posters/the-conditional-flight-paths.jpg)](https://github.com/user-attachments/assets/e3323f63-1202-4126-88c2-d7dadc9d5e21)
-
 https://github.com/user-attachments/assets/e3323f63-1202-4126-88c2-d7dadc9d5e21
+
+[Still image](posters/the-conditional-flight-paths.jpg)
 
 ID `the-conditional-flight-paths` · 664,791 bytes
 
@@ -203,9 +203,9 @@ SHA-256 `3113c23cd98e62c7797e65d96e9559ced8dfba66524e2a75986ad632218ff788`
 
 ## The effect of cloud parallax
 
-[![Still from The effect of cloud parallax](posters/the-effect-of-cloud-parallax.jpg)](https://github.com/user-attachments/assets/b8da05e7-2e31-4f41-a364-3fd969ed90c0)
-
 https://github.com/user-attachments/assets/b8da05e7-2e31-4f41-a364-3fd969ed90c0
+
+[Still image](posters/the-effect-of-cloud-parallax.jpg)
 
 ID `the-effect-of-cloud-parallax` · 2,798,725 bytes
 
@@ -215,9 +215,9 @@ SHA-256 `02adbc0db2138f81ae250c45d401e3f6beefac47b09cc7f51535988df759cdf3`
 
 ## The image pivot across four panoramas
 
-[![Still from The image pivot across four panoramas](posters/the-image-pivot-across-four-panoramas.jpg)](https://github.com/user-attachments/assets/cb86c52e-7899-4ceb-87e6-aacc5b50c515)
-
 https://github.com/user-attachments/assets/cb86c52e-7899-4ceb-87e6-aacc5b50c515
+
+[Still image](posters/the-image-pivot-across-four-panoramas.jpg)
 
 ID `the-image-pivot-across-four-panoramas` · 2,657,665 bytes
 
@@ -227,9 +227,9 @@ SHA-256 `368ebd96e567da61ae90ef2332b49faf4aa3d4102b5de38284e85870489e0188`
 
 ## Three ways to level the panorama
 
-[![Still from Three ways to level the panorama](posters/three-ways-to-level-the-panorama.jpg)](https://github.com/user-attachments/assets/4a42d924-1ca8-4ece-9df6-f648a9c153eb)
-
 https://github.com/user-attachments/assets/4a42d924-1ca8-4ece-9df6-f648a9c153eb
+
+[Still image](posters/three-ways-to-level-the-panorama.jpg)
 
 ID `three-ways-to-level-the-panorama` · 8,861,926 bytes
 
