@@ -1,6 +1,10 @@
 # Can a straight, level jet produce the nearby hook?
 
-[Straightening the observing flight path (still)](../Media/README.md#straightening-the-observing-flight-path) · [Curve comparison](data/Coryat.png) · [Which line is the jet?](BlackLine.md) · [Figure 6 and the black track (still)](../Media/README.md#figure-6-and-the-black-track) · [Results](data/coryat-controls.csv)
+[Straightening the observing flight path](../Media/README.md#straightening-the-observing-flight-path) · [Curve comparison](data/Coryat.png) · [Which line is the jet?](BlackLine.md) · [Figure 6 and the black track](../Media/README.md#figure-6-and-the-black-track) · [Results](data/coryat-controls.csv)
+
+https://github.com/user-attachments/assets/0b7980bd-b532-4bf1-b588-4df2b30bf5ab
+
+https://github.com/user-attachments/assets/c41d6b77-751e-4a5d-b3ee-235177b9711d
 
 **Yes.** Start with a distant source moving straight and level. Use the observer’s curved route and force the source onto the nearby track plane used in Figure 6. The resulting apparent target climbs and doubles back. Straighten only the observer’s route between the same endpoints, recompute the rays to the same source, and the reversal disappears. This is a controlled demonstration. The synthetic rays differ measurably from the published ones.
 

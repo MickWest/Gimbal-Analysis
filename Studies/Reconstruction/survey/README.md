@@ -8,7 +8,9 @@ This survey is part of the [Gimbal reconstruction](../README.md). It compares fl
 
 ![The source video at several times](figures/SourceContactSheet.png)
 
-[The analyzed recording without sound (still)](../../../Media/README.md#the-analyzed-recording-without-sound) · [The conditional flight paths (still)](../../../Media/README.md#the-conditional-flight-paths)
+[The analyzed recording without sound](../../../Media/README.md#the-analyzed-recording-without-sound) ([YouTube](https://www.youtube.com/watch?v=RLeNXzluE8M)) · [The conditional flight paths](../../../Media/README.md#the-conditional-flight-paths)
+
+https://github.com/user-attachments/assets/e3323f63-1202-4126-88c2-d7dadc9d5e21
 
 ## What we tested
 
@@ -39,7 +41,7 @@ The statistical analysis reports comparisons, sensitivity and time-block resampl
 
 ## Read or check the work
 
-- [Full report with figures and video stills](report.md)
+- [Full report with figures and video links](report.md)
 - [Methods and statistical limitations](METHODS.md)
 - [Observation audit](OBSERVATIONS.md)
 - [Sources and reuse status](SOURCES.md)

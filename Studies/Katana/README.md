@@ -12,7 +12,9 @@
 
 **Two ways to level the picture.** The [proposed bank and pitch correction](https://www.metabunk.org/threads/some-refinements-to-the-gimbal-sim.12590/page-9#post-360465) adds a term for the aircraft’s nose angle (pitch) to the displayed tilt of its wings (bank). The resulting **0.361°** drop relative to the clouds is close to [Zaine M.’s 0.37°](https://www.metabunk.org/threads/some-refinements-to-the-gimbal-sim.12590/page-3#post-358921). The smaller drop, **0.035°**, comes from [projecting the aircraft’s up direction into the camera view](docs/Rotation.md#why-the-two-leveling-rules-differ). When the camera looks far to one side, this rule gives less weight to bank. Neither rule has been calibrated for this display.
 
-**[Compare the three panoramas side by side](docs/CloudStreaks.md)** · [20-second video (still)](../../Media/README.md#three-ways-to-level-the-panorama). Leveling by the visible cloud bands gives **0.069°**. In the first 500 frames, the [motion of individual patches](docs/CloudStreaks.md#which-way-do-the-patches-move) follows the projected horizontal much more closely than the bank-plus-pitch prediction. Neither the streaks nor the motion supply a known horizon.
+**[Compare the three panoramas side by side](docs/CloudStreaks.md)** · [20-second video](../../Media/README.md#three-ways-to-level-the-panorama). Leveling by the visible cloud bands gives **0.069°**. In the first 500 frames, the [motion of individual patches](docs/CloudStreaks.md#which-way-do-the-patches-move) follows the projected horizontal much more closely than the bank-plus-pitch prediction. Neither the streaks nor the motion supply a known horizon.
+
+https://github.com/user-attachments/assets/4a42d924-1ca8-4ece-9df6-f648a9c153eb
 
 **Draft.** The [endpoint review](../../verification/STATUS.md) reproduced both drops from the recording. The smaller drop can change sign when the assumed pitch and bank change. [Checks and limitations](docs/Checks.md)
 

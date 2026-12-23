@@ -125,6 +125,7 @@ class Site:
     def __init__(self, root, out, media):
         self.root, self.out, self.media = root, out, media
         self.files = inventory(root)
+        self.has_challenges = "## Challenges and answers" in (root / "README.md").read_text(encoding="utf-8")
         self.markdown = MarkdownIt("commonmark", {"html": True}).enable(["table", "strikethrough"])
         self.assets, self.lookup, self.local = {}, {}, {}
         self.folders = {str(p) for f in self.files for p in PurePosixPath(f).parents}
@@ -174,9 +175,9 @@ class Site:
         title = escape(row["title"])
         video, ident = row.get("youtube"), row["id"]
         poster = relative(source, row["poster"]) if row.get("poster") else None
-        if ident in self.local:
+        if ident in self.local or row.get("github"):
             attr = f' poster="{poster}"' if poster else ""
-            clip = relative(source, self.local[ident])
+            clip = relative(source, self.local[ident]) if ident in self.local else escape(row["github"])
             content = (f'<video controls playsinline preload="none"{attr} aria-label="{title}" '
                        f'src="{clip}"><a href="{clip}">Play {title}</a></video>')
         elif video:
@@ -188,8 +189,6 @@ class Site:
                        'referrerpolicy="strict-origin-when-cross-origin"></iframe>')
         elif poster:
             content = f'<img src="{poster}" alt="Still from {title}" loading="lazy">'
-            if row.get("github"):
-                content = f'<a href="{escape(row["github"])}">{content}</a>'
         else:
             return None
         links = []
@@ -286,6 +285,8 @@ class Site:
                 active = label
             current = ' aria-current="page"' if path == source else (' class="current"' if selected else "")
             tabs.append(f'<a href="{relative(source, page(path))}"{current}>{label}</a>')
+        if self.has_challenges:
+            tabs.append(f'<a href="{relative(source, "index.html")}#challenges-and-answers">Challenges</a>')
         toc = "".join(f'<a href="#{quote(h["id"])}">{escape(h.get_text(" ", strip=True))}</a>'
                       for h in doc.find_all("h2"))
         if toc:

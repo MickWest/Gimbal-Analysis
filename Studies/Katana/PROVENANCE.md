@@ -29,6 +29,8 @@ SHA-256 `e6bda216614f36daa5efdaebaba97f53832a8f890c5c2bee3144122d6772fa2c`. Line
 
 - In August 2022 Logicbear [described a camera that turns in the aircraft’s wing plane and then tilts](https://www.metabunk.org/threads/gimbal-derotated-video-using-clouds-as-the-horizon.12552/page-2#post-276183). See [the implementation discussion](https://www.metabunk.org/threads/gimbal-derotated-video-using-clouds-as-the-horizon.12552/page-2#post-276284) and [the shorter vector form](https://www.metabunk.org/threads/gimbal-derotated-video-using-clouds-as-the-horizon.12552/page-2#post-276445). The projected-up calculation implements this geometry.
 - In November 2025 Logicbear [distinguished that calculation from the earlier Sin Cos approximation](https://www.metabunk.org/threads/some-refinements-to-the-gimbal-sim.12590/#post-358424). [Zaine M.’s reply](https://www.metabunk.org/threads/some-refinements-to-the-gimbal-sim.12590/#post-358429) discusses GoFast, elevation and pitch. [The comparison here](docs/CloudStreaks.md#which-formula-is-which) distinguishes both calculations from applying full bank plus a pitch correction.
-- The [three-method movie (still)](../../Media/README.md#three-ways-to-level-the-panorama), pixel examples and tracking plots derive from S1. The [scripts and reproduction steps](docs/VERIFY.md#cloud-streaks-and-motion) use no footage from the presentation or forum posts.
+- The [three-method movie](../../Media/README.md#three-ways-to-level-the-panorama), pixel examples and tracking plots derive from S1. The [scripts and reproduction steps](docs/VERIFY.md#cloud-streaks-and-motion) use no footage from the presentation or forum posts.
+
+https://github.com/user-attachments/assets/4a42d924-1ca8-4ece-9df6-f648a9c153eb
 
 The presentation and forum contributions remain their authors' work. [Reuse terms for this project](LICENSE).

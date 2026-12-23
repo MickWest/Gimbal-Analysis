@@ -8,7 +8,11 @@
 
 *The edit in [Marik von Rennenkampff’s post](https://x.com/MvonRen/status/2135258537400189165) credits [@ZaineMichael1](https://x.com/ZaineMichael1). The underlying [Gimbal footage](https://www.dvidshub.net/video/956955/gimbal-uap) is from the U.S. Navy. The red line is in the edit. Gimbal Analysis added the dashed cyan reference, labels and plots. [Montage positions](data/panorama-copies.csv) · [Frame data](data/panorama-edit.csv).*
 
-[A fixed elevation comparison (still)](../Media/README.md#a-fixed-elevation-comparison) · [Compare with cloud-relative movement (still)](../Media/README.md#bank-and-the-apparent-rise-of-the-aircraft-symbol) · [Calculation and terminology](BankRise.md)
+[A fixed elevation comparison](../Media/README.md#a-fixed-elevation-comparison) · [Compare with cloud-relative movement](../Media/README.md#bank-and-the-apparent-rise-of-the-aircraft-symbol) · [Calculation and terminology](BankRise.md)
+
+https://github.com/user-attachments/assets/d6931f12-a2f5-446a-ab43-ce7626e4917c
+
+https://github.com/user-attachments/assets/994a58a4-3a1c-47df-90f0-4ef2e0b37c7d
 
 ## What rises in the edit
 

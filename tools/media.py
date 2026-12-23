@@ -1,7 +1,7 @@
 """Verify or restore Gimbal videos and survey archives. Python 3.11+, no dependencies.
 
-The default check needs no network. Only --download or --online requests a URL.
-Each destination is pinned to this project's repository, release and file name.
+The default check needs no network. Use check --viewing for signed-out GitHub
+attachments and YouTube metadata. Only --online or --download fetches originals.
 """
 import argparse
 import hashlib
@@ -134,6 +134,7 @@ def fetch(entry, dest, kind="download"):
         metadata = json.loads(dest.read_bytes())
         require(metadata["type"] == "video" and metadata["provider_name"] == "YouTube",
                 f"Expected YouTube metadata for {entry['id']}")
+        return metadata
     else:
         prefix = "github_" if kind == "github" else ""
         with dest.open("xb") as f:
@@ -141,11 +142,28 @@ def fetch(entry, dest, kind="download"):
         match(dest, entry, prefix)
 
 
-def online(entry):
+def youtube_title(entry, metadata):
+    """Check the oEmbed player ID. A catalog heading can differ from the upload title."""
+    video_id = entry["youtube"].rsplit("=", 1)[1]
+    player = re.search(r"""<iframe\b[^>]*\ssrc=["']https://www\.youtube\.com/embed/([\w-]+)[?"']""",
+                       metadata.get("html", ""))
+    require(player and player[1] == video_id, f"Wrong YouTube video for {entry['id']}")
+    title = metadata.get("title")
+    require(isinstance(title, str) and title.strip(), f"Missing YouTube title for {entry['id']}")
+    if "youtube_title" in entry:
+        require(title == entry["youtube_title"], f"Changed YouTube title for {entry['id']}")
+    return title
+
+
+def online(entry, *, viewing=False):
+    kinds = ("github", "youtube") if viewing else ("download", "github", "youtube")
     with TemporaryDirectory() as temp:
-        for kind in ("download", "github", "youtube"):
+        for kind in kinds:
             if entry[kind]:
-                fetch(entry, Path(temp) / kind, kind)
+                metadata = fetch(entry, Path(temp) / kind, kind)
+                if viewing:
+                    detail = youtube_title(entry, metadata) if kind == "youtube" else "GitHub size and SHA-256 match"
+                    print(f"{entry['id']} — {detail}")
 
 
 def install(source, path, entry):
@@ -200,7 +218,10 @@ def main(argv=None):
     actions = cli.add_subparsers(required=True, dest="action")
     check = actions.add_parser("check", help="Check manifest, posters and any restored files")
     check.add_argument("--cache", type=Path, help="Also require the named originals in this folder")
-    check.add_argument("--online", action="store_true", help="Check released originals and viewing links")
+    network = check.add_mutually_exclusive_group()
+    network.add_argument("--online", action="store_true", help="Check released originals and viewing links")
+    network.add_argument("--viewing", action="store_true",
+                         help="Check GitHub video bytes and YouTube metadata without fetching releases")
     restore = actions.add_parser("restore", help="Put verified copies in the original study folders")
     source = restore.add_mutually_exclusive_group(required=True)
     source.add_argument("--cache", type=Path, help="Folder with the original release files")
@@ -217,6 +238,14 @@ def main(argv=None):
     count = process(ROOT, selected, restore=restoring,
                     cache=args.cache.resolve() if args.cache else None, remote=remote)
     print(f"Checked {len(selected)} media entries.")
+    if not restoring and args.viewing:
+        videos = [row for row in selected if row["asset"].endswith(".mp4")]
+        require(videos, "No videos selected")
+        for row in videos:
+            require(row["github"] or row["youtube"], f"No viewing link for {row['id']}")
+        for row in videos:
+            online(row, viewing=True)
+        print(f"Checked viewing links for {len(videos)} videos.")
     if restoring:
         print(f"Restored {count} files.")
     elif count:

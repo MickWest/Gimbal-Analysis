@@ -1,10 +1,12 @@
 # Gimbal · What can one infrared video tell us?
 
+**[Challenges and answers](#challenges-and-answers) · [Site map](#site-map) · [Watch the videos](Media/README.md) · [Raise a challenge](Verification.md#report-a-correction)**
+
 The [U.S. Navy’s Gimbal video](https://www.dvidshub.net/video/956955/gimbal-uap) shows 34 seconds of infrared footage recorded in January 2015. The [All-domain Anomaly Resolution Office](https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/) identifies the recording aircraft as a Navy F/A-18.
 
 **Draft.** Mick West directed this investigation. He has [argued since 2017](https://arxiv.org/pdf/2306.08773v2#page=17) for one of the explanations tested here, a distant aircraft with rotating glare. He is very confident about the glare and moderately confident about the distant jet. Those are his personal judgments. The tests here establish neither. AI tools helped write the code and run [local checks](Verification.md) on the measurements, timing and model comparisons. No independent human replication is documented.
 
-**Our standard.** We adopt Open Source Analysis (OSA) 0.1 draft for this investigation. Every response must open with the question or objection and give the answer, evidence and outcome together. [Read the responses](Responses.md) · [Ask a question](Verification.md#report-a-correction)
+**Our standard.** We adopt [Open Source Analysis (OSA) 0.1 draft](https://github.com/MickWest/Open-Source-Analysis/blob/82eef1deaf8ef6a5d503844e28bd5c5b26ddc9db/docs/Standard.md) for this investigation. Every response must open with the question or objection and give the answer, evidence and outcome together. [How we respond](Responses.md)
 
 Run `python3 tools/verify.py --recompute` from this folder with Python 3.11 to check the [saved results](Verification.md#run-the-short-checks) offline. The [Navy recording](Studies/Katana/source/GIMBAL.wmv), measurements and code are included. [Remeasuring other recordings](Claims/Reproduce.md#from-the-recordings-and-authors-code) takes additional inputs.
 
@@ -40,7 +42,7 @@ See [what the evidence settles about reversal, downward pan and rotating glare](
 - [Does the panorama show 0.4° of camera tilt?](Claims/Tilt.md) At 20 seconds the [same cloud matches](Claims/Tilt.md#where-is-the-frame-at-20-seconds) give 0.353° down with bank plus pitch and 0.041° with projected aircraft up. Early cloud streaks favor projected up if they trace horizontal.
 - [Does glare survive the shape tests?](Claims/Glare.md) A fixed outline turning in place fails. Other optical models reproduce some of the changes and miss others.
 
-The [media catalog](Media/README.md) has stills and file details only. The 17 demonstration videos and five survey archives are unavailable for download.
+Watch all 19 demonstration videos in the [media catalog](Media/README.md). The five survey archives are still pending.
 
 ## Four questions to check
 
@@ -70,3 +72,63 @@ Start with the question that interests you. Each study has its own inputs, tests
 - A known source recorded with the same optical setup, including pod and de-rotator angles, could test whether the optics predict the measured steps.
 
 [Follow the evidence](Evidence.md) · [Run the checks or challenge a result](Verification.md) · [Read offline](Reading.md) · [Sources and reuse](Sources.md)
+
+## Site map
+
+[Challenges and answers](#challenges-and-answers) · [Videos and survey archives](Media/README.md) · [How to read the site offline](Reading.md)
+
+### Recording and witnesses
+
+- **The recording** · [Evidence and frame numbers](Evidence.md) · [Date, time and winds](Date.md) · [GoFast and the possible shared flight](GoFast.md) · [Sources and credits](Sources.md)
+- **Ryan Graves’s account** · [What the range estimates refer to](Claims/Graves.md) · [Other possible encounter times](Claims/Range.md) · [When the climb entered the account](Studies/Reconstruction/docs/Graves.md) · [Statements and sources](Claims/GravesSources.md)
+- **The case for a nearby maneuver** · [Overview](Claims/README.md) · [94 claims](Claims/Claims.md) · [Passages by timestamp](Claims/Passages.md) · [Interactive reader](Claims/Reader.html) · [Findings](Claims/Findings.md) · [Which explanations survive?](Claims/Outcomes.md)
+
+### Camera tilt and the cloud panorama
+
+- **Katana** · [How the panorama works](Studies/Katana/README.md) · [How much the image drops](Studies/Katana/docs/CloudStreaks.md) · [Why the rotations differ](Studies/Katana/docs/Rotation.md) · [What the drop means](Studies/Katana/docs/Interpretation.md) · [What changes the result](Studies/Katana/docs/Sensitivity.md)
+- **Leveling the view** · [Elevation versus image rotation](Claims/Leveling.md) · [The 0.4° calculation and two animations](Claims/Tilt.md) · [Where the image center goes](Claims/Pivot.md)
+- **Measurements** · [From frames to a panorama](Studies/Katana/docs/METHOD.md) · [Matching cloud patches](Studies/Katana/work/registration/NOTES.md) · [Measuring cloud motion](Studies/Katana/work/cloud-motion/NOTES.md) · [Pitch and azimuth](Studies/Katana/work/cloud-motion/Pitch.md) · [Streaks and blur](Studies/Katana/work/cloud-motion/Texture.md) · [Orientation equations](Studies/Katana/work/rotation/NOTES.md)
+
+### The horizon bars and the apparent climb
+
+- **The red line** · [What rises in the edited clip](Claims/PanoramaRise.md) · [Horizon arms versus dark patch](Claims/RedLine.md) · [Five moments side by side](Claims/RedLine.html) · [Measuring the patch](Claims/RiseMeasurements.md) · [Holding camera elevation fixed](Claims/BankRise.md)
+- **The filming aircraft** · [Zaine’s charts](Claims/HorizonBars.md) · [How observer motion affects the rise](Claims/BarEffect.md) · [Calibration with altitude digits](Claims/BarCalibration.md) · [Interactive comparison](Claims/BarCalibration.html) · [Other Hornet recordings](Claims/F18D.md)
+- **A level jet** · [During the rotation](Claims/JetTest.md) · [Same flight before and after](Claims/Rise.md) · [Fits across three intervals](Claims/ThreeIntervals.md) · [Across the whole clip](Claims/Straight.md) · [Cross-checks on height and distance](Claims/Crosschecks.md)
+
+### Flight paths and timing
+
+- **The proposed U-turn** · [Reconstruction overview](Studies/Reconstruction/README.md) · [Figure 6 tracks](Studies/Reconstruction/docs/Figure6.md) · [The circled black line](Claims/BlackLine.md) · [How the observer’s turn can create a hook](Claims/Coryat.md) · [The rise in Figure 9](Studies/Reconstruction/cloud-test/Gimbal-Figure9.md)
+- **Figure 7** · [How speeds are dated](Studies/Reconstruction/timing/docs/Model.md) · [The 40-frame offset](Studies/Reconstruction/docs/Figure7-issue.md) · [Sensitivity to averaging](Studies/Reconstruction/timing/docs/Sensitivity.md) · [Timing on one graph](Claims/FrameTiming.md) · [Rise, turn and image angle](Claims/ThreeWay.md)
+- **Two apparent stops** · [Nearby path](Studies/Reconstruction/timing/docs/TwoStops.md) · [Calculation and controls](Studies/Reconstruction/timing/docs/TwoStopsMethods.md) · [Distant level jet and fitted camera roll](Claims/CloudStops.md)
+- **Path survey** · [Which paths fit?](Studies/Reconstruction/survey/README.md) · [Observed and inferred quantities](Studies/Reconstruction/survey/OBSERVATIONS.md) · [Inputs](Studies/Reconstruction/survey/Inputs.md) · [Sources](Studies/Reconstruction/survey/SOURCES.md) · [How the fit works](Studies/Reconstruction/survey/METHODS.md) · [Results](Studies/Reconstruction/survey/report.md) · [Offline report](Studies/Reconstruction/survey/report.html) · [Statistical checks](Studies/Reconstruction/survey/results/statistics/AuditMethods.md)
+
+### Rotation and infrared visibility
+
+- **Image rotation** · [What turns](Studies/Rotation/README.md) · [Measuring the angle](Studies/Rotation/docs/Method.md) · [Changing the pixel selection](Studies/Rotation/checks/README.md) · [Checks and limits](Studies/Rotation/docs/Checks.md)
+- **Optics** · [Could the shape be glare?](Claims/Glare.md) · [Tests of a changing image](Claims/Shape.md) · [IB6830 and infrared transmission](IB6830.md)
+
+### Reproduction and review
+
+- **Repeat the analysis** · [Start with the short checks](Verification.md) · [Claim tests](Claims/Methods.md) · [From the recordings](Claims/Reproduce.md) · [Reconstruction](Studies/Reconstruction/docs/Verify.md) · [Path survey](Studies/Reconstruction/survey/REPRODUCE.md) · [Numerical code](Studies/Reconstruction/survey/code/README.md)
+- **Check the Katana** · [Inputs](Studies/Katana/PROVENANCE.md) · [Rerun instructions](Studies/Katana/docs/VERIFY.md) · [Checks by question](Studies/Katana/docs/Checks.md) · [Geometry calculation](Studies/Katana/verification/geometry/README.md) · [Results reproduced so far](Studies/Katana/verification/STATUS.md) · [Suggest a test](Studies/Katana/CONTRIBUTING.md)
+- **Reviews** · [Katana](verification/STATUS.md) · [Two stops and cloud fit](verification/TwoStops.md) · [Whole study](verification/FullReview.md) · [Reader assignment](verification/assignments/reader.md) · [Scientific review assignment](verification/assignments/referee.md) · [Replication assignment](verification/assignments/replication.md)
+
+## Challenges and answers
+
+Find the person who raised a point. **Select a question for our answer** or a name for the source. The questions below summarize the exchanges. Where someone made a claim, we’ve phrased the test as a question. These are draft responses. Inclusion here does not imply the contributor has seen or accepted an answer.
+
+| Raised by | Question and answer | What we found |
+|---|---|---|
+| [Marik von Rennenkampff](https://x.com/MvonRen/status/2135522588554383781) | [Does the 0.4° panorama drop confirm the nearby path?](Claims/Tilt.md) | The calculation assumes a fixed height difference. Changing the leveling rule changes the apparent drop by a factor of ten. |
+| [Marik von Rennenkampff](https://x.com/MvonRen/status/2135258537400189165) | [Does the rise above the red line show the object climbing?](Claims/RedLine.md) | The arms rise even when we hold the patch still. [Compare the montage with the original frames.](Claims/PanoramaRise.md) |
+| [Marik von Rennenkampff](https://x.com/MvonRen/status/1757793359052329071) | [Was IB6830 visible only because the air was unusually dry?](IB6830.md#clear-air) | The longer, lower airliner paths transmitted less infrared than the tested 32 NM Gimbal paths. The camera’s detection threshold remains unknown. |
+| [Zaine M.](https://www.metabunk.org/posts/358736/) | [How can we tell a change in pod elevation from an error in image rotation?](Claims/Leveling.md) | Early cloud streaks favor projected aircraft up if they trace horizontal. The panorama alone cannot settle it. |
+| [Zaine M.](https://www.metabunk.org/posts/358429/) | [Why should elevation matter, and does the same correction work for GoFast?](Studies/Katana/docs/CloudStreaks.md#which-formula-is-which) | The two formulas treat elevation differently. Applying the same display rule to both recordings remains an open test. |
+| [Zaine M.](https://www.metabunk.org/posts/358797/) | [Where did Graves say he learned about the climb from a reconstruction?](Studies/Reconstruction/docs/Graves.md#10-mar-2023--he-did-not-see-a-climb-at-the-time) | In a March 2023 interview he described learning of it later. The specific model is uncertain. |
+| [Yannick Peings](https://x.com/The_Cholla/status/2135507451994640516) | [How remarkable is a ground stop at the first bump and an air stop during the long turn?](Studies/Reconstruction/timing/docs/TwoStops.md) | A nearby path can give both horizontal stops while climbing. The timing does not identify a real reversal. |
+| [Yannick Peings](https://www.metabunk.org/posts/358630/) | [Would a real 0.35° downward pan remove the need for a climb?](Claims/Crosschecks.md#how-much-does-the-upturn-add) | It could remove the net gain at the assumed ranges. A late rise remains in both examples. |
+| [Ryan Graves](Claims/GravesSources.md#g25) | [How could a distant jet fit the reported approach to within 6–8 nautical miles?](Claims/Range.md#three-possible-histories) | The [crew account](Claims/Graves.md) weighs against a distant source. We lack a synchronized radar track linking the range to the image. |
+
+**Our follow-up to Peings** · [Can a straight, level jet give both apparent stops and match the observed cloud motion?](Claims/CloudStops.md) The apparent stops persist with fixed leveling. The close cloud fit used six roll corrections fitted to the motion being tested.
+
+[Raise a challenge](Verification.md#report-a-correction) · [How we respond](Responses.md) · [All 94 presentation claims](Claims/Claims.md) · [Back to the site map](#site-map)

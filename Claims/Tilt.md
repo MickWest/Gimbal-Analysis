@@ -36,6 +36,18 @@ Both panels use the same 8,179 matches, the same assumed field of 0.35° across 
 
 The [cloud streaks in individual frames](../Studies/Katana/docs/CloudStreaks.md#what-is-a-cloud-streak) are closer to projected up in **89 of the first 100 samples**, when 89% of the final difference develops. Later, neither rule has a clear advantage in average angular error. Leveling directly on the streaks gives [0.070° at 20 seconds and 0.069° at the end](../Studies/Katana/results/streaks.csv). Streaks can slope and blur can affect their direction. The recording gives us a useful check, without a calibrated horizon.
 
+## Compare the two animations
+
+Pause either movie at **26.53 seconds**. The movies hold several pictures for comparison, so this is **picture 600 at 20.02 seconds in the recording**. The gold trace follows the frame center against the clouds. The overhead view uses the horizontal positions from Figure 6. The green trace shows what the sightline would do if the height difference stayed fixed. The paper allows that difference to change.
+
+[Bank plus pitch](../Media/README.md#panorama-drop-and-range-with-bank-plus-pitch) gives **0.353° down** by picture 600. The modeled range is still 8.05 NM, slightly farther than at the start. With the height difference held fixed, the sightline would move **0.013° up**.
+
+https://github.com/user-attachments/assets/9e876a5d-4221-429f-9b4e-ab4b98c41214
+
+[Projected aircraft up (Jet Up)](../Media/README.md#panorama-drop-and-range-with-projected-aircraft-up) gives **0.041° down** at the same picture. Only the leveling rule changes between the movies. Both use the same model track, cloud matches and plot scales.
+
+https://github.com/user-attachments/assets/db14158b-ecd2-4399-938d-ca53fef34e43
+
 ## Which other assumptions matter?
 
 | Assumption | What the earlier work shows |
@@ -103,6 +115,13 @@ python3 -B -m unittest discover -s tests -p test_tilt.py
 The [panorama script](scripts/tilt_panorama.py) checks the recording hash, decodes the WMV and repeats the two registrations from saved cloud matches and display readings. It checks the positions before plotting. The [distant calculation](scripts/tilt_jet.py) checks [207 samples](data/tilt-jet.csv) from [matches](data/matches.csv), [saved flights](data/straight-fit.json) and [leveling angles](data/orientation_paths.csv) using the [cloud projector](scripts/straight.py) and [registration](../Studies/Katana/scripts/registration.py). The [nearby calculation](scripts/tilt.py) checks [104 samples](data/tilt.csv) using [horizontal distances](data/figure6-height.csv). A [separate check](../tests/test_tilt.py) uses the [coordinates](data/figure6-tracks.csv).
 
 Picture 600 is 20.02 seconds into the WMV at 30000/1001 pictures per second. Pair model label L with zero-based WMV picture L−1 provisionally. The nearby model uses 30 pictures per second and starts at the declared 8 NM because label 1 lacks a target point. All panorama drops use 0.35° per 428 pixels.
+
+To make the two movies, run the [renderer](scripts/tilt_movie.py) with FFmpeg built with libx264. It writes the movies, stills and picture timelines to `Claims/out/tilt/`. It uses Avenir Next when available. Add `--dejavu` to use the fallback font. Font and encoder versions can change the movie bytes.
+
+```sh
+python3 -B Claims/scripts/tilt_movie.py --render
+python3 -B Claims/scripts/tilt_movie.py --render --jet-up
+```
 
 ## Outcome
 

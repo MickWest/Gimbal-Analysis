@@ -47,6 +47,21 @@ class ReadingSite(unittest.TestCase):
     def html(self, name="index.html"):
         return BeautifulSoup((self.out / name).read_text(), "html.parser")
 
+    def test_attachment_and_challenge_navigation(self):
+        self.write("README.md", "# Home\n\n## Challenges and answers\n")
+        self.write("Claims/Tilt.md", "# Tilt\n\n[Compare](../Media/README.md#a-clip)\n")
+        url = "https://" + "github.com/user-attachments/assets/12345678-1234-1234-1234-123456789abc"
+        self.entry.update(github=url, github_bytes=5, github_sha256=self.entry["sha256"])
+        self.manifest()
+        build(self.root)
+        article = self.html("Claims/Tilt.md.html")
+        self.assertEqual(article.video["src"], url)
+        self.assertEqual(article.video["preload"], "none")
+        self.assertTrue(article.find("a", href=url))
+        self.assertTrue(article.find("a", href="../index.html#challenges-and-answers"))
+        build(self.root, self.assets)
+        self.assertEqual(self.html("Claims/Tilt.md.html").video["src"], "../Studies/Katana/clip.mp4")
+
     def test_local_and_public_players(self):
         self.write("Studies/Katana/README.md", "# Study\n\n[Watch](clip.mp4)\n")
         self.entry["youtube"] = "https://www.youtube.com/watch?v=abcdefghijk"

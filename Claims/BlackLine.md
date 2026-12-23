@@ -1,6 +1,8 @@
 # Which line is circled, and what happens around frame 900?
 
-[Figure 6 and the black track (still)](../Media/README.md#figure-6-and-the-black-track) · [Frame 900 graph](data/Frame900.png) · [Red-line edit](RedLine.md)
+[Figure 6 and the black track](../Media/README.md#figure-6-and-the-black-track) · [Frame 900 graph](data/Frame900.png) · [Red-line edit](RedLine.md)
+
+https://github.com/user-attachments/assets/c41d6b77-751e-4a5d-b3ee-235177b9711d
 
 ## The black line
 
@@ -10,7 +12,7 @@ Three checks are available without accepting any proposed range.
 
 1. Read the caption on [the 08:16 slide in Marik’s own video](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=496s) or [page 13 of the paper](https://arxiv.org/pdf/2306.08773v2#page=13). Figure 6 explicitly calls the object’s proposed track the “pink curve” and identifies the “F/A-18F (black curve).” The colors carry through from panel a to panel b.
 2. Follow the colored rays. Each begins at the black fighter track, passes through the pink path and extends beyond. The [authors’ plotting code](https://github.com/ypeings/Gimbal-UAP/blob/0ed79b37dafc5f263ee24102ba7cc41310e5180f/Gimbal_LoS_main.py#L250-L261) draws the fighter in black and the computed object in hot pink. The paper's time color scale applies to the rays.
-3. Check [the actual coordinates](data/figure6-tracks.csv). All 104 jet z values equal zero in the paper's relative height system. The 103 finite target samples bottom at label 281 and then gain 301 ft. A level turn can look sharp when viewed almost edge-on. Comparing the sharpness of that projection with the overhead turn is misleading. The [animation (still)](../Media/README.md#figure-6-and-the-black-track) shows the same black path first from the slide angle, then overhead, then from a level viewpoint.
+3. Check [the actual coordinates](data/figure6-tracks.csv). All 104 jet z values equal zero in the paper's relative height system. The 103 finite target samples bottom at label 281 and then gain 301 ft. A level turn can look sharp when viewed almost edge-on. Comparing the sharpness of that projection with the overhead turn is misleading. The [animation](../Media/README.md#figure-6-and-the-black-track) shows the same black path first from the slide angle, then overhead, then from a level viewpoint.
 
 **Consequence.** This corrects what the oval demonstrates. The pink target genuinely rises in the calculation. A coincident rise in a panorama and a physical altitude increase are separate claims. [Observer-turn test](Coryat.md) tests how a false rising path can arise.
 

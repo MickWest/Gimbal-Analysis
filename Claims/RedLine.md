@@ -1,6 +1,8 @@
 # Do the horizon arms follow the patch?
 
-[Compare five moments](RedLine.html) · [Half-speed movie (still)](../Media/README.md#horizon-arms-and-the-dark-patch-at-half-speed) · [Red-line clip fingerprint](source/red-line.sha256) · [Measurement summary](data/red-summary.json)
+[Compare five moments](RedLine.html) · [Half-speed movie](../Media/README.md#horizon-arms-and-the-dark-patch-at-half-speed) · [Red-line clip fingerprint](source/red-line.sha256) · [Measurement summary](data/red-summary.json)
+
+https://github.com/user-attachments/assets/4439c5bf-adcc-4348-b93e-91c23503d614
 
 **Yes, there is a visible overlap. The arms rise about twice as far as the dark patch.** With the patch held still the arms still rise by 2.7–2.8 native pixels. The apparent rise of the patch against the clouds is smaller and starts earlier. Neither the graphic nor the measured patch height supplies a range or a time for reversing direction.
 

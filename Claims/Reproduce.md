@@ -127,7 +127,7 @@ Run `python3 scripts/threeway.py` using the archived measurements. [Three-way co
 
 ## Fit the entire cloud-relative track
 
-Follow the [level-jet procedure](Straight.md#reproduction) to reproduce the full-clip measurements, ten fits and video. The media test compares the six numerical files. The [plot](data/Straight.png) and [synchronized movie (still)](../Media/README.md#a-straight-level-flight-across-the-clip) are rendered separately.
+Follow the [level-jet procedure](Straight.md#reproduction) to reproduce the full-clip measurements, ten fits and video. The media test compares the six numerical files. The [plot](data/Straight.png) and [synchronized movie](../Media/README.md#a-straight-level-flight-across-the-clip) ([YouTube](https://www.youtube.com/watch?v=FVHFk8zBqSg)) are rendered separately.
 
 ## Test a level or climbing jet
 

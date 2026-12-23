@@ -40,9 +40,11 @@ Each study has its own Python environment. Change to the folder in the table **b
 
 ## Restore the media for full checks
 
-**No demonstration videos or survey archives are available for download yet.** The catalog provides still images and file hashes. The Navy WMV is included in the repository.
+**Watch all 19 demonstration videos** (11 on GitHub and 8 on YouTube). The Navy WMV is included here. Original files are not yet available through GitHub Releases. The five survey archives are still pending.
 
-**The short checks above work with the repository alone.** The steps below require all 17 demonstration videos and five survey archives. Check [file availability](Media/README.md) first. Run the restore command only if you have the original files. A viewing copy can have different frames or timing.
+To check the [viewing links](Media/README.md) without signing in, run `python3 tools/media.py check --viewing`. It compares each GitHub attachment with its saved byte count and SHA-256 hash. For YouTube it checks the video ID and title through oEmbed. This does not test playback or compare the encoded frames.
+
+**The short checks above work with the repository alone.** The steps below require all 19 demonstration videos and five survey archives. Check [file availability](Media/README.md) first. Run the restore command only if you have the original files. A viewing copy can have different frames or timing.
 
 ```sh
 python3 tools/media.py check
@@ -50,7 +52,7 @@ python3 tools/media.py restore --cache /path/to/assets
 python3 tools/verify.py --full
 ```
 
-The restore command checks the files against their hashes and places them where the studies expect them. The full check runs the same calculations as `--recompute` and requires all 22 media files to match their recorded hashes. It does not remeasure third-party recordings.
+The restore command checks the files against their hashes and places them where the studies expect them. The full check runs the same calculations as `--recompute` and requires all 24 media files to match their recorded hashes. It does not remeasure third-party recordings.
 
 The [seven-table comparison](Claims/Reproduce.md#from-the-recordings-and-authors-code) uses the included WMV, two external model files and the linked IB6830 code. You can run it without restoring any media. Repeating the presentation measurements requires additional recordings.
 
@@ -64,7 +66,7 @@ The [Katana file checks](Studies/Katana/verification/STATUS.md) cover four lists
 
 ## Report a correction
 
-Start with your question or objection in plain language. A proposed solution is optional. Keep private information out of public issues. When issues are unavailable, use the contact details on [Mick West’s website](https://mickwest.com/). See the [questions, answers and response procedure](Responses.md).
+Start with your question or objection in plain language. A proposed solution is optional. Keep private information out of public issues. When issues are unavailable, use the contact details on [Mick West’s website](https://mickwest.com/). See the [challenges and answers](README.md#challenges-and-answers) and the [response procedure](Responses.md).
 
 Open one issue in this repository for a result that affects several studies. Give the [claim or passage](README.md), version, affected rows or frames, expected result, observed result and a way to repeat your test. Link the other affected studies in the same issue. A challenge can be a question in plain language. An error in another project’s code also belongs with its authors, as in the [Figure 7 report](https://github.com/ypeings/Gimbal-UAP/issues/1).
 

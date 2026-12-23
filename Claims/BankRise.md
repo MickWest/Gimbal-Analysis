@@ -1,6 +1,12 @@
 # Why the aircraft symbol rises at fixed camera elevation
 
-[A fixed elevation comparison (still)](../Media/README.md#a-fixed-elevation-comparison) · [Bank and the apparent rise of the aircraft symbol (still)](../Media/README.md#bank-and-the-apparent-rise-of-the-aircraft-symbol) · [Cloud parallax (still)](../Media/README.md#the-effect-of-cloud-parallax) · [Per-frame calculations](data/bank-rise.csv) · [Red-line montage](PanoramaRise.md)
+[A fixed elevation comparison](../Media/README.md#a-fixed-elevation-comparison) · [Bank and the apparent rise of the aircraft symbol](../Media/README.md#bank-and-the-apparent-rise-of-the-aircraft-symbol) · [Cloud parallax](../Media/README.md#the-effect-of-cloud-parallax) · [Per-frame calculations](data/bank-rise.csv) · [Red-line montage](PanoramaRise.md)
+
+https://github.com/user-attachments/assets/d6931f12-a2f5-446a-ab43-ce7626e4917c
+
+https://github.com/user-attachments/assets/994a58a4-3a1c-47df-90f0-4ef2e0b37c7d
+
+https://github.com/user-attachments/assets/b8da05e7-2e31-4f41-a364-3fd969ed90c0
 
 **From frame 868 to 925, leveling alone lifts the aircraft symbol by 4.43 original pixels. After removing that effect, the image center still rises about 3 pixels relative to the clouds.** The exact result depends on the chosen reference for level. Both calculations below use the same video without fitting any target trajectory.
 
@@ -44,7 +50,7 @@ The residual is an image displacement. A common error in the direction of level,
 
 ## Add cloud parallax with the assumed camera settings held fixed
 
-[Third pass alone (still)](../Media/README.md#the-effect-of-cloud-parallax) · [All three passes (still)](../Media/README.md#bank-and-the-apparent-rise-of-the-aircraft-symbol) · [Final comparison](data/CloudResult.png) · [58 frames under each leveling rule](data/cloud-parallax.csv) · [Cloud controls](data/cloud-parallax-checks.csv)
+[Third pass alone](../Media/README.md#the-effect-of-cloud-parallax) · [All three passes](../Media/README.md#bank-and-the-apparent-rise-of-the-aircraft-symbol) · [Final comparison](data/CloudResult.png) · [58 frames under each leveling rule](data/cloud-parallax.csv) · [Cloud controls](data/cloud-parallax-checks.csv)
 
 ![Two sightlines falling at different rates and the measured and predicted rise](data/CloudParallax.png)
 

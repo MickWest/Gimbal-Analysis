@@ -4,7 +4,7 @@
 
 [![The two labeled paths with an oval around the end of the black jet track](../figures/figure6-side.png)](../../../Media/README.md#figure-6-viewed-from-different-angles)
 
-[Figure 6 viewed from different angles (still)](../../../Media/README.md#figure-6-viewed-from-different-angles) · [Read the plotted coordinates](../results/figure6-tracks.csv)
+[Figure 6 viewed from different angles](../../../Media/README.md#figure-6-viewed-from-different-angles) ([YouTube](https://www.youtube.com/watch?v=OH0VFawPkhk)) · [Read the plotted coordinates](../results/figure6-tracks.csv)
 
 In [Peings and von Rennenkampff, Figure 6](https://arxiv.org/pdf/2306.08773v2#page=13), the F/A-18 makes the black curve. The modeled object follows the pink path, which has its own bend. The [oval on the later slide](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=557s) surrounds the black track and some late lines of sight. The presenter does not say which line he believes the oval identifies.
 

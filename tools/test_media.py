@@ -79,16 +79,67 @@ class MediaTest(TestCase):
             media.process(self.root, rows, restore=True, remote=True)
         self.assertEqual(self.dest.read_bytes(), self.src.read_bytes())
 
-    def test_video_and_posters(self):
+    def video(self):
         pic = self.root/"Media/posters/demo.jpg"
         pic.parent.mkdir()
         pic.write_bytes(b"poster")
-        video = {**self.row, "asset": "demo.mp4", "paths": ["videos/demo.mp4"],
-                 "id": "demo", "poster": "Media/posters/demo.jpg", "poster_bytes": 6,
-                 "poster_sha256": media.checksum(pic)}
+        return {**self.row, "asset": "demo.mp4", "paths": ["videos/demo.mp4"],
+                "id": "demo", "poster": "Media/posters/demo.jpg", "poster_bytes": 6,
+                "poster_sha256": media.checksum(pic)}
+
+    def test_video_and_posters(self):
+        video = self.video()
         self.assertEqual(self.entries(video), [video])
         with self.assertRaisesRegex(ValueError, "YouTube"):
             self.entries({**video, "youtube": "https://example.org/watch"})
-        pic.write_bytes(b"changed")
+        (self.root/video["poster"]).write_bytes(b"changed")
         with self.assertRaisesRegex(ValueError, "changed"):
             self.entries(video)
+
+    def test_viewing_without_release(self):
+        video = self.video()
+        video.update(github="https://" + "github.com/user-attachments/assets/12345678-abcd-abcd-abcd-123456789012",
+                     github_bytes=7, github_sha256=media.hashlib.sha256(b"preview").hexdigest(),
+                     youtube="https://www.youtube.com/watch?v=a-Bcd_Efghi", title="Catalog heading")
+        rows = self.entries(self.row, video)
+        metadata = {"type": "video", "provider_name": "YouTube", "title": "Upload title",
+                    "html": '<iframe src="https://www.youtube.com/embed/a-Bcd_Efghi?feature=oembed"></iframe>'}
+        oembed = "https://www.youtube.com/oembed?" + media.urlencode({"url": video["youtube"], "format": "json"})
+
+        def respond(url, out, limit):
+            return out.write({video["github"]: b"preview", oembed: json.dumps(metadata).encode()}[url])
+
+        with patch.object(media, "ROOT", self.root), patch.object(media, "load", return_value=rows), \
+                patch.object(media, "get", side_effect=respond) as get, patch("builtins.print") as report:
+            with self.assertRaisesRegex(ValueError, "Awaiting"):
+                media.main(["check", "--online"])
+            get.assert_not_called()
+            media.main(["check", "--viewing"])
+            self.assertEqual([call.args[0] for call in get.call_args_list], [video["github"], oembed])
+            report.assert_any_call("demo — Upload title")
+            self.assertFalse((self.root/video["paths"][0]).exists())
+            get.reset_mock()
+            with self.assertRaisesRegex(ValueError, "No videos"):
+                media.main(["check", "--viewing", self.row["id"]])
+            get.assert_not_called()
+
+    def test_viewing_checks_attachment_size_and_hash(self):
+        row = self.video()
+        row.update(github="https://" + "github.com/user-attachments/assets/12345678-abcd-abcd-abcd-123456789012",
+                   github_bytes=row["bytes"], github_sha256=row["sha256"],
+                   download=media.release(row["asset"]))
+        for wrong in (b"short", b"test Bytes"):
+            with self.subTest(wrong=wrong), patch.object(media, "get", side_effect=lambda u, f, n: f.write(wrong)) as get:
+                with self.assertRaisesRegex(ValueError, "changed"):
+                    media.online(row, viewing=True)
+                self.assertEqual(get.call_args.args[0], row["github"])
+
+    def test_viewing_checks_youtube_id_and_title(self):
+        row = {"id": "demo", "youtube": "https://www.youtube.com/watch?v=a-Bcd_Efghi",
+               "youtube_title": "Upload title"}
+        html = '<iframe src="https://www.youtube.com/embed/a-Bcd_Efghi"></iframe>'
+        data = {"title": "Upload title", "html": html}
+        self.assertEqual(media.youtube_title(row, data), data["title"])
+        for change in ({"html": html.replace("Efghi", "efghi")}, {"html": ""}, {"title": " "}, {"title": "Other"}):
+            with self.subTest(change=change), self.assertRaisesRegex(ValueError, "YouTube"):
+                media.youtube_title(row, {**data, **change})

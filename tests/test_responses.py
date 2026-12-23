@@ -29,11 +29,20 @@ class Responses(unittest.TestCase):
         paths = {path for _, path in entries}
         self.assertEqual(len(paths), len(entries))
         self.assertEqual(len({key for key, _ in entries}), len(entries))
+        home = (ROOT / "README.md").read_text()
+        intro, rest = home.split("## Site map\n")
+        site_map, challenges = rest.split("## Challenges and answers\n")
+        self.assertIn("](#challenges-and-answers)", intro)
+        self.assertIn("](#site-map)", intro)
         for path in paths:
+            self.assertIn(f"]({path})", challenges, "List every dated reply in the README")
             with self.subTest(path=path):
                 check_response((ROOT / path).read_text())
         for line in (ROOT / "Files.sha256").read_text().splitlines():
             path = line.split("  ", 1)[1]
+            if path.endswith((".md", ".html")) and not path.startswith(".") and path not in {
+                    "README.md", "Claims/scripts/viewer.html"}:
+                self.assertIn(f"]({path})", site_map + challenges, "Page missing from README navigation")
             if not path.endswith(".md"):
                 continue
             text = (ROOT / path).read_text()

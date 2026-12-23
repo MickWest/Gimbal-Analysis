@@ -1,6 +1,8 @@
 # Where does the image pivot go in the Katana panoramas?
 
-[The image pivot across four panoramas (still)](../Media/README.md#the-image-pivot-across-four-panoramas) · [Compare the paths](data/KatanaPivots.png) · [Every frame](data/pivot.csv) · [Interval changes](data/pivot-intervals.csv) · [Cloud parallax](BankRise.md)
+[The image pivot across four panoramas](../Media/README.md#the-image-pivot-across-four-panoramas) · [Compare the paths](data/KatanaPivots.png) · [Every frame](data/pivot.csv) · [Interval changes](data/pivot-intervals.csv) · [Cloud parallax](BankRise.md)
+
+https://github.com/user-attachments/assets/cb86c52e-7899-4ceb-87e6-aacc5b50c515
 
 **The cyan line traces the image pivot. The black cutouts show the actual dark shape.** The two paths separate near the left end. With projected aircraft up, the pivot falls 5.41 pixels between frames 976 and 996 while the dark [centroid](README.md#terms-in-the-tests) falls 0.37. From 996 to 1006 the pivot moves about 4.8 pixels back to the right while the centroid keeps going left.
 
@@ -36,7 +38,7 @@ The Katana calculation changes the rotation applied to each picture and then ali
 | Cloud streaks | [Cutouts](data/Objects-streak.png) | [Trace](data/Trace-streak.png) | [Graph](data/Pivot-streak.png) |
 | Display bank only | [Cutouts](data/Objects-bank.png) | [Trace](data/Trace-bank.png) | [Graph](data/Pivot-bank.png) |
 
-The [movie (still)](../Media/README.md#the-image-pivot-across-four-panoramas) shows each original cutout moving along the registered strip at half speed. A copy remains behind it every ten frames. The cyan and gold markers follow the pivot and the dark centroid, respectively. The figures at right give each point's height change from its own frame 868 position. The movie pauses at the 90% angle crossing at frame 925 and the later separation at frame 996. The shape continues to rotate beyond 925. The centroid is a brightness-based position and can move as the shape changes.
+The [movie](../Media/README.md#the-image-pivot-across-four-panoramas) shows each original cutout moving along the registered strip at half speed. A copy remains behind it every ten frames. The cyan and gold markers follow the pivot and the dark centroid, respectively. The figures at right give each point's height change from its own frame 868 position. The movie pauses at the 90% angle crossing at frame 925 and the later separation at frame 996. The shape continues to rotate beyond 925. The centroid is a brightness-based position and can move as the shape changes.
 
 ## How the points were obtained
 
@@ -48,7 +50,9 @@ The [movie (still)](../Media/README.md#the-image-pivot-across-four-panoramas) sh
 
 ### Why the previous animation says 3.40 pixels
 
-The [rotation and parallax movie (still)](../Media/README.md#bank-and-the-apparent-rise-of-the-aircraft-symbol) retains its earlier method of linearly interpolating translations between cloud anchors. This gives 3.395 px for bank only and 2.987 px for projected up. The extra between-anchor matches in this panorama give 3.344 and 2.937 px. Both versions are in the [interval table](data/pivot-intervals.csv). The same 2.547 px level-jet example would cover 76% of this new bank-only pivot change, compared with 75% in the animation. All four reconstructions use the same underlying video. Agreement is a sensitivity check.
+The [rotation and parallax movie](../Media/README.md#bank-and-the-apparent-rise-of-the-aircraft-symbol) retains its earlier method of linearly interpolating translations between cloud anchors. This gives 3.395 px for bank only and 2.987 px for projected up. The extra between-anchor matches in this panorama give 3.344 and 2.937 px. Both versions are in the [interval table](data/pivot-intervals.csv). The same 2.547 px level-jet example would cover 76% of this new bank-only pivot change, compared with 75% in the animation. All four reconstructions use the same underlying video. Agreement is a sensitivity check.
+
+https://github.com/user-attachments/assets/994a58a4-3a1c-47df-90f0-4ef2e0b37c7d
 
 ## Reproduce
 

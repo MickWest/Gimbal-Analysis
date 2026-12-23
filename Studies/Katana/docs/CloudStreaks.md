@@ -6,7 +6,9 @@
 
 [![Three equal-scale panoramas with the start at right. The left path ends substantially lower than the other two.](../figures/three-methods.png)](../../../Media/README.md#three-ways-to-level-the-panorama)
 
-[Three ways to level the panorama (still)](../../../Media/README.md#three-ways-to-level-the-panorama). The solid line shows the measured direction of the cloud bands after turning each picture. The dashed line is horizontal. The dots below trace **frame centers** from right to left. The movie uses every fifth frame at twice normal speed, with increased contrast. Both panorama axes use the same scale.
+[Three ways to level the panorama](../../../Media/README.md#three-ways-to-level-the-panorama). The solid line shows the measured direction of the cloud bands after turning each picture. The dashed line is horizontal. The dots below trace **frame centers** from right to left. The movie uses every fifth frame at twice normal speed, with increased contrast. Both panorama axes use the same scale.
+
+https://github.com/user-attachments/assets/4a42d924-1ca8-4ece-9df6-f648a9c153eb
 
 [The formulas](#which-formula-is-which) · [Original pixels](#what-is-a-cloud-streak) · [Tracked motion](#which-way-do-the-patches-move) · [Rotation](#is-there-a-rotation-component) · [Late rise](#what-about-the-upturn-at-the-end)
 
@@ -61,7 +63,7 @@ Now follow individual features through time. In each of the 1,031 frames I selec
 
 [![Frame 50 with small turquoise motion arrows and the three predicted horizons over the measured streak direction](../figures/cloud-tracking.png)](../../../Media/README.md#tracking-the-clouds)
 
-[Tracking the clouds (still)](../../../Media/README.md#tracking-the-clouds). Turquoise arrows show local motion over the listed frames. The yellow dots show the streak direction in the current picture. Orange marks bank plus pitch, violet dashes mark projected up and pink diamonds mark Sin Cos. The guides share an arbitrary pivot so you can compare slopes. Look for the early disagreement at **0:03**, the different directions across the picture at **0:37** and the brief reversal at **0:48**. The time at the top of the video is the original recording time.
+[Tracking the clouds](../../../Media/README.md#tracking-the-clouds) ([YouTube](https://www.youtube.com/watch?v=FvfvN18iMfc)). Turquoise arrows show local motion over the listed frames. The yellow dots show the streak direction in the current picture. Orange marks bank plus pitch, violet dashes mark projected up and pink diamonds mark Sin Cos. The guides share an arbitrary pivot so you can compare slopes. Look for the early disagreement at **0:03**, the different directions across the picture at **0:37** and the brief reversal at **0:48**. The time at the top of the video is the original recording time.
 
 <details>
 <summary>How the arrows were made and how to reproduce the video</summary>
@@ -76,7 +78,7 @@ The readout uses the separate fit to **all** retained patches. Its speed and dir
 
 [![The same patches in frame 50 after two different rotations. The streaks and motion arrows come closer to horizontal on the right.](../figures/leveled-clouds.png)](../../../Media/README.md#two-views-of-the-leveled-clouds)
 
-[Two views of the leveled clouds (still)](../../../Media/README.md#two-views-of-the-leveled-clouds). The white dashes mark horizontal in each view. The yellow dots show the direction of the cloud bands. The turquoise arrows follow the same patches on both sides. At **frame 50** the motion slopes up to the right by **10.6°** with bank plus pitch and **1.0°** with projected up. By frame 920 the two views look much alike.
+[Two views of the leveled clouds](../../../Media/README.md#two-views-of-the-leveled-clouds) ([YouTube](https://www.youtube.com/watch?v=C92mGCOja7I)). The white dashes mark horizontal in each view. The yellow dots show the direction of the cloud bands. The turquoise arrows follow the same patches on both sides. At **frame 50** the motion slopes up to the right by **10.6°** with bank plus pitch and **1.0°** with projected up. By frame 920 the two views look much alike.
 
 Over the first 500 frames the RMS angles from horizontal are **7.42° vs. 2.49°** for the streaks and **8.24° vs. 1.01°** for the fitted motion. This comparison uses every frame. The opening streak table above uses every fifth frame. The clouds give us a way to compare the two rotations without establishing where the true horizon lies.
 

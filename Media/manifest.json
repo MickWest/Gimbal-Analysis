@@ -5,7 +5,9 @@
       "audio": false,
       "bytes": 3163802,
       "download": null,
-      "github": null,
+      "github": "https://github.com/user-attachments/assets/d6931f12-a2f5-446a-ab43-ce7626e4917c",
+      "github_bytes": 3163802,
+      "github_sha256": "1b5ac4d8022b4ac519b7f8c348a455c2c71b8e6f569f96af806f5fac88f911aa",
       "height": 1080,
       "id": "a-fixed-elevation-comparison",
       "paths": [
@@ -38,14 +40,17 @@
       "sha256": "9596ef138c7203fbb6f5e38b484528bb2df41ec435c87db031fc386fcf21102e",
       "title": "A straight level flight across the clip",
       "width": 1600,
-      "youtube": null
+      "youtube": "https://www.youtube.com/watch?v=FVHFk8zBqSg",
+      "youtube_title": "Gimbal | Can a straight, level jet match the motion against the clouds?"
     },
     {
       "asset": "BankRise.mp4",
       "audio": false,
       "bytes": 8865773,
       "download": null,
-      "github": null,
+      "github": "https://github.com/user-attachments/assets/994a58a4-3a1c-47df-90f0-4ef2e0b37c7d",
+      "github_bytes": 8865773,
+      "github_sha256": "a1afbfe23d2c5492633a113da29ba06374e39b3f19fab1a4420932256ff5b593",
       "height": 1080,
       "id": "bank-and-the-apparent-rise-of-the-aircraft-symbol",
       "paths": [
@@ -78,7 +83,8 @@
       "sha256": "64e4bdf9e53fca12f84032368c1c1b3a446caed633a22fe7ff5a1aa9ff460613",
       "title": "Cloud comparison for a distant straight path",
       "width": 856,
-      "youtube": null
+      "youtube": "https://www.youtube.com/watch?v=NBimmWCzAOw",
+      "youtube_title": "Gimbal cloud comparison | Straight flight starting 32 nautical miles away"
     },
     {
       "asset": "TurningCloudComparison.mp4",
@@ -98,7 +104,8 @@
       "sha256": "67d5b15993f1e5fdb0ec6c0fc0ba35f4ab47b8bfc70b0b28cae65cebbbece349",
       "title": "Cloud comparison for a distant turn",
       "width": 856,
-      "youtube": null
+      "youtube": "https://www.youtube.com/watch?v=AfQiRklxT5E",
+      "youtube_title": "Gimbal cloud comparison | A level turn starting 32 nautical miles away"
     },
     {
       "asset": "NearCloudComparison.mp4",
@@ -118,14 +125,17 @@
       "sha256": "ab8b35984fce32045bd89a49b1b37152115f58089d339ebd0681e5103022927b",
       "title": "Cloud comparison for a nearby reversal",
       "width": 856,
-      "youtube": null
+      "youtube": "https://www.youtube.com/watch?v=bshh56K6i50",
+      "youtube_title": "Gimbal cloud comparison | A modeled reversal starting 8 nautical miles away"
     },
     {
       "asset": "Figure6.mp4",
       "audio": false,
       "bytes": 3974984,
       "download": null,
-      "github": null,
+      "github": "https://github.com/user-attachments/assets/c41d6b77-751e-4a5d-b3ee-235177b9711d",
+      "github_bytes": 3974984,
+      "github_sha256": "ac7cb2cb320cb5443cd8fd9452dd5458c52f8d1c58abe5c347c197fad49eae5d",
       "height": 1080,
       "id": "figure-6-and-the-black-track",
       "paths": [
@@ -158,14 +168,17 @@
       "sha256": "d6933099e840db597a47d4d30c98953320308029ca7c6d3078b4e4b3f290a7d6",
       "title": "Figure 6 viewed from different angles",
       "width": 1920,
-      "youtube": null
+      "youtube": "https://www.youtube.com/watch?v=OH0VFawPkhk",
+      "youtube_title": "Gimbal Figure 6 | Which flight path makes the black hook?"
     },
     {
       "asset": "RedLine.mp4",
       "audio": false,
       "bytes": 5714129,
       "download": null,
-      "github": null,
+      "github": "https://github.com/user-attachments/assets/4439c5bf-adcc-4348-b93e-91c23503d614",
+      "github_bytes": 5714129,
+      "github_sha256": "f7c709eb9279e0b6a290a4f80a5a0a7d94de3780038d90fdbc5cd01457142edc",
       "height": 936,
       "id": "horizon-arms-and-the-dark-patch-at-half-speed",
       "paths": [
@@ -181,11 +194,57 @@
       "youtube": null
     },
     {
+      "asset": "Gimbal-Drop-and-Range.mp4",
+      "audio": false,
+      "bytes": 9716943,
+      "download": null,
+      "github": "https://github.com/user-attachments/assets/9e876a5d-4221-429f-9b4e-ab4b98c41214",
+      "github_bytes": 9716943,
+      "github_sha256": "94af376f1761cfd347c16f0de1c9f6d38193d5300d5369f1bd7dc9011d8373b9",
+      "height": 1080,
+      "id": "panorama-drop-and-range-with-bank-plus-pitch",
+      "paths": [
+        "Claims/data/Gimbal-Drop-and-Range.mp4"
+      ],
+      "poster": "Media/posters/panorama-drop-and-range-with-bank-plus-pitch.jpg",
+      "poster_bytes": 74787,
+      "poster_sha256": "2ccb565cd3f3c1b9a5c823ccaddcd4b26ca51e0d4f521046179046495743e8e0",
+      "seconds": 51.918533,
+      "sha256": "94af376f1761cfd347c16f0de1c9f6d38193d5300d5369f1bd7dc9011d8373b9",
+      "title": "Panorama drop and range with bank plus pitch",
+      "width": 1920,
+      "youtube": null
+    },
+    {
+      "asset": "Gimbal-Jet-Up-Drop-and-Range.mp4",
+      "audio": false,
+      "bytes": 8908272,
+      "download": null,
+      "github": "https://github.com/user-attachments/assets/db14158b-ecd2-4399-938d-ca53fef34e43",
+      "github_bytes": 8908272,
+      "github_sha256": "ba445106efdf401296bfc53b87a81ab2eb5306bdc4ae24ca9bbfa036cb92f4d7",
+      "height": 1080,
+      "id": "panorama-drop-and-range-with-projected-aircraft-up",
+      "paths": [
+        "Claims/data/Gimbal-Jet-Up-Drop-and-Range.mp4"
+      ],
+      "poster": "Media/posters/panorama-drop-and-range-with-projected-aircraft-up.jpg",
+      "poster_bytes": 71618,
+      "poster_sha256": "3fb40d5f147aa03a069a8c264b1b4166b7fd8c318ab34ed6c3cf6b87c8b57447",
+      "seconds": 51.918533,
+      "sha256": "ba445106efdf401296bfc53b87a81ab2eb5306bdc4ae24ca9bbfa036cb92f4d7",
+      "title": "Panorama drop and range with projected aircraft up",
+      "width": 1920,
+      "youtube": null
+    },
+    {
       "asset": "Coryat.mp4",
       "audio": false,
       "bytes": 866810,
       "download": null,
-      "github": null,
+      "github": "https://github.com/user-attachments/assets/0b7980bd-b532-4bf1-b588-4df2b30bf5ab",
+      "github_bytes": 866810,
+      "github_sha256": "e547fef40381b3fadbe9a8f69033d4a7bd3f49959dd78d0009b7bff6509c331d",
       "height": 1080,
       "id": "straightening-the-observing-flight-path",
       "paths": [
@@ -218,14 +277,17 @@
       "sha256": "543becd4cb3b822c4621f8d107f0e108bad31e6d1f681cd12d1087f03f0f1987",
       "title": "The analyzed recording without sound",
       "width": 640,
-      "youtube": null
+      "youtube": "https://www.youtube.com/watch?v=RLeNXzluE8M",
+      "youtube_title": "Gimbal | U.S. Navy F/A-18 infrared footage, January 2015 (silent)"
     },
     {
       "asset": "ConditionalPaths.mp4",
       "audio": false,
       "bytes": 664791,
       "download": null,
-      "github": null,
+      "github": "https://github.com/user-attachments/assets/e3323f63-1202-4126-88c2-d7dadc9d5e21",
+      "github_bytes": 664791,
+      "github_sha256": "3113c23cd98e62c7797e65d96e9559ced8dfba66524e2a75986ad632218ff788",
       "height": 880,
       "id": "the-conditional-flight-paths",
       "paths": [
@@ -245,7 +307,9 @@
       "audio": false,
       "bytes": 2798725,
       "download": null,
-      "github": null,
+      "github": "https://github.com/user-attachments/assets/b8da05e7-2e31-4f41-a364-3fd969ed90c0",
+      "github_bytes": 2798725,
+      "github_sha256": "02adbc0db2138f81ae250c45d401e3f6beefac47b09cc7f51535988df759cdf3",
       "height": 1080,
       "id": "the-effect-of-cloud-parallax",
       "paths": [
@@ -265,7 +329,9 @@
       "audio": false,
       "bytes": 2657665,
       "download": null,
-      "github": null,
+      "github": "https://github.com/user-attachments/assets/cb86c52e-7899-4ceb-87e6-aacc5b50c515",
+      "github_bytes": 2657665,
+      "github_sha256": "368ebd96e567da61ae90ef2332b49faf4aa3d4102b5de38284e85870489e0188",
       "height": 1080,
       "id": "the-image-pivot-across-four-panoramas",
       "paths": [
@@ -285,7 +351,9 @@
       "audio": false,
       "bytes": 8861926,
       "download": null,
-      "github": null,
+      "github": "https://github.com/user-attachments/assets/4a42d924-1ca8-4ece-9df6-f648a9c153eb",
+      "github_bytes": 8861926,
+      "github_sha256": "ce27586eb904aab0365bd85774e8483e66fee7f17dfd056ec01d685e1c041759",
       "height": 1080,
       "id": "three-ways-to-level-the-panorama",
       "paths": [
@@ -318,7 +386,8 @@
       "sha256": "ae48d1d5f19684b8c2efd8bde80ac88b3d3091c8442a0ed168679d954a002f8a",
       "title": "Tracking the clouds",
       "width": 1920,
-      "youtube": null
+      "youtube": "https://www.youtube.com/watch?v=FvfvN18iMfc",
+      "youtube_title": "Gimbal | Tracking cloud motion behind the target"
     },
     {
       "asset": "leveled-clouds.mp4",
@@ -338,7 +407,8 @@
       "sha256": "47d9b35c6a3c05048d10e85e63c1fc5504eb53ce600f49c493d5a0211b2d38cf",
       "title": "Two views of the leveled clouds",
       "width": 1920,
-      "youtube": null
+      "youtube": "https://www.youtube.com/watch?v=C92mGCOja7I",
+      "youtube_title": "Gimbal | Which way is level? Two views of the same clouds"
     },
     {
       "asset": "records-matchedlhs00.zip",

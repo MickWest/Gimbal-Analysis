@@ -6,7 +6,7 @@ This survey compares **450 configurations**, covering initial distances from 2 t
 
 ![Selected source frames showing the target, clouds and display](figures/SourceContactSheet.png)
 
-[The analyzed recording without sound (still)](../../../Media/README.md#the-analyzed-recording-without-sound). These are source images. The path animations and reconstructed cloud panels below are simulations.
+[The analyzed recording without sound](../../../Media/README.md#the-analyzed-recording-without-sound) ([YouTube](https://www.youtube.com/watch?v=RLeNXzluE8M)). These are source images. The path animations and reconstructed cloud panels below are simulations.
 
 ## The basic difficulty: the camera moves too
 
@@ -127,11 +127,13 @@ The resulting spreads describe sensitivity to weighting observed time blocks. Th
 
 ![Illustrative conditional aircraft and target tracks](figures/ConditionalTracks.png)
 
-[The conditional flight paths (still)](../../../Media/README.md#the-conditional-flight-paths). These examples are selected from the **nominal broad survey**, using the lowest training cloud-motion RMS in each family. They show the aircraft, target, viewing direction and assumed cloud layer. The animation is a construction based on fitted parameters; it is not an observed radar track. The camera points to the measured target center by construction, so keeping that target centered is not an independent prediction. Some tested paths require high speeds or accelerations; geometric admissibility does not establish ordinary-aircraft feasibility. Its scale and view are chosen for clarity.
+[The conditional flight paths](../../../Media/README.md#the-conditional-flight-paths) ([GitHub](https://github.com/user-attachments/assets/e3323f63-1202-4126-88c2-d7dadc9d5e21)). These examples are selected from the **nominal broad survey**, using the lowest training cloud-motion RMS in each family. They show the aircraft, target, viewing direction and assumed cloud layer. The animation is a construction based on fitted parameters; it is not an observed radar track. The camera points to the measured target center by construction, so keeping that target centered is not an independent prediction. Some tested paths require high speeds or accelerations; geometric admissibility does not establish ordinary-aircraft feasibility. Its scale and view are chosen for clarity.
+
+https://github.com/user-attachments/assets/e3323f63-1202-4126-88c2-d7dadc9d5e21
 
 ![Source and physically rendered clouds from the earlier three-scene study](figures/CloudExamples.png)
 
-Earlier full cloud comparisons: [near reversal (still)](../../../Media/README.md#cloud-comparison-for-a-nearby-reversal), [far straight (still)](../../../Media/README.md#cloud-comparison-for-a-distant-straight-path), [far turn (still)](../../../Media/README.md#cloud-comparison-for-a-distant-turn).
+Earlier full cloud comparisons: [near reversal](../../../Media/README.md#cloud-comparison-for-a-nearby-reversal) ([YouTube](https://www.youtube.com/watch?v=bshh56K6i50)), [far straight](../../../Media/README.md#cloud-comparison-for-a-distant-straight-path) ([YouTube](https://www.youtube.com/watch?v=NBimmWCzAOw)), [far turn](../../../Media/README.md#cloud-comparison-for-a-distant-turn) ([YouTube](https://www.youtube.com/watch?v=AfQiRklxT5E)).
 
 Those three cloud videos are labeled illustrations from the preceding reconstruction study, not new winners selected from the 450-cell search. They render fixed three-dimensional clouds from a moving camera. Many cloud-brightness strengths were adjusted to the source pixels. The target silhouette and display overlays are empirical. They therefore demonstrate a constructed cloud scene, not a physical prediction of the target's shape or rotation.
 

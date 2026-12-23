@@ -1,6 +1,6 @@
 # Can one straight, level jet follow the cloud-relative track?
 
-[A straight level flight across the clip (still)](../Media/README.md#a-straight-level-flight-across-the-clip) · [Full-resolution plot](data/Straight.png) · [Every frame](data/straight-paths.csv) · [Fit parameters and errors](data/straight-fit.json) · [Earlier short-interval test](JetTest.md)
+[A straight level flight across the clip](../Media/README.md#a-straight-level-flight-across-the-clip) ([YouTube](https://www.youtube.com/watch?v=FVHFk8zBqSg)) · [Full-resolution plot](data/Straight.png) · [Every frame](data/straight-paths.csv) · [Fit parameters and errors](data/straight-fit.json) · [Earlier short-interval test](JetTest.md)
 
 **Yes, conditionally.** The closest full-clip example found has a single constant velocity and constant altitude. The horizontal and vertical [RMS](README.md#terms-in-the-tests) errors are **0.95 and 0.59 native pixels** across the 1,031 pictures. The main limitation is camera calibration. Achieving that fit took six smooth roll corrections estimated from the same video. When we kept the original [projected leveling](README.md#terms-in-the-tests) fixed, the best vertical fit we found missed the upturn.
 
