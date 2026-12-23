@@ -2,6 +2,10 @@
 
 This page gives the numerical method behind the [reader report](report.md). The calculation asks whether a proposed three-dimensional scene can produce the measured movements in the Gimbal images. It does not begin with a measured target distance.
 
+![Changing the locations sampled in a single model changes the bend of the registered path.](figures/SamplingDependence.png)
+
+*Blue uses locations selected in the recording. Orange uses locations selected in the rendered images. Both use the same simulated flight and cloud layer.*
+
 ## 1. What the measurements contain
 
 The analyzed clip has 1,031 frames at a nominal 30,000/1,001 frames per second. Its first three frames are identical. The model assigns exposure time `max(frame − 2, 0) / fps`. Each frame is 640 × 480 pixels; the sensor image occupies only part of that rectangle.

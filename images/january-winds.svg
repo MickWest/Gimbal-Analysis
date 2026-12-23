@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="323" viewBox="0 0 800 323" role="img" aria-labelledby="title desc">
+<title id="title">Highest wind in the search area each evening</title><desc id="desc">GFS maxima, January 1 to 30, 2015. Source data/gofast/evenings.csv.</desc>
+<rect width="100%" height="100%" fill="#f5f9fa"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="25.0" y="39.0" fill="#132f40" font-size="26" font-weight="700" text-anchor="start">Highest wind in the search area each evening</text>
+<text x="25.0" y="72.0" fill="#425e71" font-size="20" font-weight="400" text-anchor="start">GFS at 25,000 ft   ·   7 pm EST   ·   January 2015</text>
+<path d="M89.00 268.00 L776.00 268.00" stroke="#c9d9df" stroke-width="2"/>
+<text x="79.0" y="274.0" fill="#425e71" font-size="18" font-weight="400" text-anchor="end">0 kt</text>
+<path d="M89.00 193.00 L776.00 193.00" stroke="#c9d9df" stroke-width="2"/>
+<text x="79.0" y="199.0" fill="#425e71" font-size="18" font-weight="400" text-anchor="end">60 kt</text>
+<path d="M89.00 118.00 L776.00 118.00" stroke="#c9d9df" stroke-width="2"/>
+<text x="79.0" y="124.0" fill="#425e71" font-size="18" font-weight="400" text-anchor="end">120 kt</text>
+<path d="M100.90 268.00 L100.90 190.95" stroke="#006e68" stroke-width="15"/>
+<text x="100.9" y="298.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="middle">1</text>
+<path d="M123.80 268.00 L123.80 196.60" stroke="#006e68" stroke-width="15"/>
+<path d="M146.70 268.00 L146.70 211.99" stroke="#006e68" stroke-width="15"/>
+<path d="M169.60 268.00 L169.60 172.46" stroke="#006e68" stroke-width="15"/>
+<path d="M192.50 268.00 L192.50 160.62" stroke="#006e68" stroke-width="15"/>
+<path d="M215.40 268.00 L215.40 188.98" stroke="#006e68" stroke-width="15"/>
+<path d="M238.30 268.00 L238.30 143.70" stroke="#006e68" stroke-width="15"/>
+<text x="238.3" y="298.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="middle">7</text>
+<text x="238.3" y="100.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="middle">Jan 7 · 99.4 kt</text>
+<path d="M261.20 268.00 L261.20 179.41" stroke="#006e68" stroke-width="15"/>
+<path d="M284.10 268.00 L284.10 200.07" stroke="#006e68" stroke-width="15"/>
+<path d="M307.00 268.00 L307.00 211.69" stroke="#006e68" stroke-width="15"/>
+<path d="M329.90 268.00 L329.90 218.05" stroke="#006e68" stroke-width="15"/>
+<path d="M352.80 268.00 L352.80 207.91" stroke="#006e68" stroke-width="15"/>
+<path d="M375.70 268.00 L375.70 197.34" stroke="#006e68" stroke-width="15"/>
+<path d="M398.60 268.00 L398.60 183.53" stroke="#006e68" stroke-width="15"/>
+<text x="398.6" y="298.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="middle">14</text>
+<path d="M421.50 268.00 L421.50 155.28" stroke="#006e68" stroke-width="15"/>
+<path d="M444.40 268.00 L444.40 168.53" stroke="#006e68" stroke-width="15"/>
+<path d="M467.30 268.00 L467.30 187.49" stroke="#006e68" stroke-width="15"/>
+<path d="M490.20 268.00 L490.20 152.35" stroke="#006e68" stroke-width="15"/>
+<path d="M513.10 268.00 L513.10 175.35" stroke="#006e68" stroke-width="15"/>
+<path d="M536.00 268.00 L536.00 191.58" stroke="#006e68" stroke-width="15"/>
+<path d="M558.90 268.00 L558.90 174.08" stroke="#006e68" stroke-width="15"/>
+<text x="558.9" y="298.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="middle">21</text>
+<path d="M581.80 268.00 L581.80 180.79" stroke="#006e68" stroke-width="15"/>
+<path d="M604.70 268.00 L604.70 189.40" stroke="#006e68" stroke-width="15"/>
+<path d="M627.60 268.00 L627.60 121.52" stroke="#ab4314" stroke-width="15"/>
+<text x="627.6" y="298.0" fill="#ab4314" font-size="20" font-weight="700" text-anchor="middle">24</text>
+<text x="627.6" y="100.0" fill="#ab4314" font-size="20" font-weight="700" text-anchor="middle">Jan 24 · 117.2 kt</text>
+<path d="M650.50 268.00 L650.50 152.48" stroke="#006e68" stroke-width="15"/>
+<path d="M673.40 268.00 L673.40 126.78" stroke="#006e68" stroke-width="15"/>
+<path d="M696.30 268.00 L696.30 112.27" stroke="#006e68" stroke-width="15"/>
+<path d="M719.20 268.00 L719.20 140.78" stroke="#006e68" stroke-width="15"/>
+<path d="M742.10 268.00 L742.10 198.49" stroke="#006e68" stroke-width="15"/>
+<path d="M765.00 268.00 L765.00 119.40" stroke="#006e68" stroke-width="15"/>
+<text x="765.0" y="298.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="middle">30</text>
+</g></svg>

@@ -4,6 +4,10 @@
 
 Exploratory comparison, 19 December 2026. The question and earlier estimates were known. These tests describe sensitivity to particular choices. They were not registered in advance. [Recipe](../../docs/METHOD.md) · [Numbers](../../results/summary.json) · [All positions](../../results/paths.csv).
 
+![Comparison of the rotations and center paths obtained by changing the fit and the selected cloud patches.](../../figures/diagnostics.png)
+
+*The upper plot tracks the turn applied to each picture. The lower plot compares the apparent drop from frame 500 onward when we change the cloud patches used for alignment. All five curves there use bank plus pitch.*
+
 ## Sampling the video
 
 The WMV video stream begins about 0.066 s into the file. Converting to a timeline starting at zero can add copies of the first picture. We use one output frame per decoded picture, sampling every fifth frame from 0 through 1030 inclusive. The `padded` run prepends two copies of the first picture, then takes the first 1,031 entries and repeats the extraction. Its frame 5 is WMV frame 3. The sample has changed throughout the recording.

@@ -4,6 +4,10 @@
 
 The witness accounts constrain possible encounters. The cloud fits alone leave both nearby and distant paths open. A synchronized range measurement would distinguish them.
 
+![At 600 kt a 24 NM change takes 144 seconds. At 1,200 kt it takes 72 seconds. The video spans 34.4 seconds.](../images/closing-time.svg)
+
+*If both ranges describe the same pair during this clip, closing 24 NM would require an average of about 2,514 knots. Neither range is a synchronized reading from the video.*
+
 ## Three possible histories
 
 1. **One contact at close range during the video.** A time-tagged 6–8 [NM](README.md#terms-in-the-tests) range reliably correlated with the filmed source would directly conflict with the 32 NM trajectories. This would establish proximity at that instant. Body attitude and acceleration would still need independent tests.

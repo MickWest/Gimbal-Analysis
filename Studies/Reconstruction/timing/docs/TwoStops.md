@@ -13,15 +13,17 @@ On 22 December 2026, [Yannick Peings (@The_Cholla)](https://x.com/The_Cholla/sta
 
 **Yes, for horizontal motion.** In one reconstruction the object reverses over the ground at frame 721 and through the air at about 874, early in the long rotation. It stays within 6.4 nautical miles (NM) and is climbing at both reversals. The three posts give no settings for the two zeros. The examples below are ours. The separate [claim about a ground reversal during the long turn](../../../../Claims/Outcomes.md#reversal-and-rotation) calls for a different test.
 
+![The first image turn spans 718–724 and the long one 868–925. Modeled ground velocity crosses zero at 720.8 and air velocity at 874.5.](../../figures/pair-timing.png)
+
+*The shaded bands mark turns measured in the video. The dots show the modeled motion along the wind direction.*
+
 The strongest point in favor of a real reversal is that [Ryan Graves described a pause, a reversal and an approach within 10 NM](../../docs/Graves.md) before the published reconstructions. His [2021 slide](../../../../Claims/Graves.md) puts “within 10nm” over a still from this video. Of the six possible ways to pick two of the four late turns in order, only the first and third work on our main grid.
 
 What limits the inference is that the wind connects the two stops. Once we get the first one in the right place, the second already falls in a narrow interval near the start of the long rotation. A [simulated level jet](../../../../Claims/CloudStops.md) also gives both timings when reconstructed nearby. Its close fit to the clouds depends on six fitted camera roll values. **The match shows that a nearby reversal is possible. It gives us little leverage for deciding whether one occurred.** The account gives us no radar times for the two events to compare with the video.
 
 ## One path, two reference frames
 
-Start at 6 NM. Set a 120-knot wind from −26° relative to the F/A-18’s initial heading. Constrain the ground track to lie along that wind. Measure the first and third turns from 10% to 90% of the change in the patch’s angle. The shaded bands come from the [video measurements](../../../Rotation/docs/Method.md). The colored dots below come from the [reconstruction](TwoStopsMethods.md).
-
-![The first image turn spans 718–724 and the long one 868–925. Modeled ground velocity crosses zero at 720.8 and air velocity at 874.5.](../../figures/pair-timing.png)
+Start at 6 NM. Set a 120-knot wind from −26° relative to the F/A-18’s initial heading. Constrain the ground track to lie along that wind. Measure the first and third turns from 10% to 90% of the change in the patch’s angle. Compare the [measured turns](../../../Rotation/docs/Method.md) with the [modeled speeds](TwoStopsMethods.md) in the opening graph.
 
 At the first crossing the object has stopped horizontally over the ground. It still moves through the air at 120 knots. At the second it drifts with the wind at 120 knots over the ground. The model is climbing at about 9 and 13 knots respectively. Neither is a complete stop in three dimensions.
 

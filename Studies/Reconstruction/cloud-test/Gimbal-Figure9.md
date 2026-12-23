@@ -6,15 +6,15 @@ This comparison uses the [Navy recording](https://www.dvidshub.net/video/956955/
 
 **There is a real rise relative to the clouds during a period of low modeled airspeed. The timing supports a broad overlap. It does not establish a sudden climb at frame 880 or favor the 8 NM path over the paper’s 30 NM example.**
 
+![Two plots of the measured rise against the two coincident predictions. Both tracks rise 7.05 pixels with fixed directions, or 23.79 pixels for one example of moving clouds.](figures/figure9.png)
+
+*The orange dashes sit on the blue line. Both curves were computed separately. The left panel isolates the angular change in the model. The right adds a finite cloud layer and observer movement. The layer is an example, with no claim that it represents the weather that night. [Vector PDF](figures/figure9.pdf).*
+
 There is a direct way to check the range claim. Run both paths from the paper, put the same clouds behind them, and ask how far the object should move above the clouds. The two predictions coincide. During the four seconds shown in Figure 9, the nearby object climbs **79 feet** in the model. The distant object stays at **18,700 feet**. Both occupy exactly the same viewing directions from the F/A-18.
 
 In the recording, the center of the dark infrared patch rises **4.56 pixels** relative to matched cloud texture. Its separation from the green line drawn on Figure 9 increases by **6.71 pixels** in source-image units. Those two numbers measure different things. The second comes close to the **7.05 pixels** implied by the authors’ chosen viewing angles if cloud directions stay fixed. That agreement is equally available to both published paths.
 
 [Figure 9 in the paper](https://arxiv.org/pdf/2306.08773v2#page=15) · [Original Python program](https://github.com/ypeings/Gimbal-UAP/blob/0ed79b37dafc5f263ee24102ba7cc41310e5180f/Gimbal_LoS_main.py) · [25 comparison samples](results/figure9.csv) · [Numerical checks](results/checks.json) · [How to reproduce the analysis](#reproduction)
-
-![Two plots of the measured rise against the two coincident predictions. Both tracks rise 7.05 pixels with fixed directions, or 23.79 pixels for one example of moving clouds.](figures/figure9.png)
-
-*The orange dashes sit on the blue line. Both curves were computed separately. The left panel isolates the angular change in the model. The right adds a finite cloud layer and observer movement. The layer is an example, with no claim that it represents the weather that night. [Vector PDF](figures/figure9.pdf).*
 
 ## What can the measurements establish?
 

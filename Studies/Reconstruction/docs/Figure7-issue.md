@@ -2,6 +2,10 @@
 
 A rerun of the default 8 NM example at [0ed79b3](https://github.com/ypeings/Gimbal-UAP/commit/0ed79b37dafc5f263ee24102ba7cc41310e5180f) matches the curves in [Figure 7](https://arxiv.org/pdf/2306.08773v2#page=14) to plotting precision. The exact frame labels below come from the code.
 
+![Figure 7 plots the slowest ground and air averages at 711 and 891. Their intervals center on 751 and 931.](../../../images/speed-windows.svg)
+
+*Each short segment spans ten frames. The dot labeled “Plotted” marks where the program puts the average of all ten segments.*
+
 Starting at index 2, the [speed calculation](https://github.com/ypeings/Gimbal-UAP/blob/0ed79b37dafc5f263ee24102ba7cc41310e5180f/Gimbal_LoS_main.py#L318-L370) stores each horizontal speed at the **end** of its interval. At both minima the [smoothing loop](https://github.com/ypeings/Gimbal-UAP/blob/0ed79b37dafc5f263ee24102ba7cc41310e5180f/Gimbal_LoS_main.py#L372-L394) averages that speed with the **next nine**, then plots the result at the original label.
 
 For example, the lowest mean airspeed (blue) at 891 averages speeds over 881–891 through 971–981. The center of that span is **931**, 40 frames (1.33 seconds) later.

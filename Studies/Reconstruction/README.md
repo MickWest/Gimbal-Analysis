@@ -4,6 +4,10 @@
 
 In January 2015, a [U.S. Navy F/A-18 crew](https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/) recorded [34 seconds of infrared video](https://www.dvidshub.net/video/956955/gimbal-uap) now known as Gimbal. A dark patch appears to turn against moving clouds. Did the object reverse direction as the image rotated?
 
+[![In the reconstructed side view the black hook traces the observing F/A-18. The pink line traces the modeled target.](figures/figure6-side.png)](../../Media/README.md#figure-6-viewed-from-different-angles)
+
+*Follow the two tracks as the viewpoint changes in this [reconstruction of Figure 6](docs/Figure6.md). The colored lines join the observer and modeled target at successive times.*
+
 **In the published reconstruction, a nearby object slows during the long rotation. The footage cannot establish an exact match between the rotation and a vertical U-turn.** Figure 7 places the lowest average horizontal airspeed 1.33 seconds before the middle of the interval it describes. Several paths fit parts of the cloud motion. No synchronized radar track is available here to tell us which path the object took.
 
 [Yannick Peings and Marik von Rennenkampff](https://arxiv.org/pdf/2306.08773v2#page=11) describe a nearby path that reverses over the ground and climbs. They distinguish the earlier ground reversal from a later slowdown through the air. In a [later presentation](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=673s), von Rennenkampff argues that the long rotation precisely matches a reversal in the reconstruction and on radar.

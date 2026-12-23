@@ -4,6 +4,10 @@
 
 We extended the [same level jet](BankRise.md#add-cloud-parallax-with-the-assumed-camera-settings-held-fixed) through two adjacent windows of equal duration without changing its starting point at frame 868, speed, heading, camera parameters, wind or cloud altitude. The observer follows the same trajectory. The jet remains at constant spherical altitude. Each period starts with a fresh cloud patch. The prediction uses the ray through that patch on the same 15,000 ft moving layer. This is a test of one example after examining the clip. It is neither a blind validation nor a search over all level jets.
 
+![The modeled jet rises about 2.55 px in all three intervals. The direct cloud match gives 5.88, 2.55 and 1.26 px.](../images/rise-windows.svg)
+
+*Read across each row. The middle interval is the one used to choose the flight. The first two columns use different ways of aligning the same footage.*
+
 ## Where the fit holds
 
 Projected aircraft up, per-window travel in native pixels. All measured values below refer to the dark [centroid](README.md#terms-in-the-tests). The direct column uses the [late-rise test’s 150 × 75 template](JetTest.md). The panorama combines many cloud matches. The two trackers need not follow the same feature.

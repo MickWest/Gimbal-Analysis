@@ -2,6 +2,10 @@
 
 A reconstruction can use a measurement without independently explaining it. For example, pointing the camera so that the target lands on its measured image position makes the centering agree by construction. Copying the observed target shape into a rendering also cannot show whether that shape came from a physical body or the optics.
 
+![The final panel marks the display, target and cloud regions of a frame from the survey.](figures/SourceContactSheet.png)
+
+*The last panel separates three inputs. The aircraft symbols, the patch and the cloud texture are all recorded in the same pictures.*
+
 The current models primarily fit cloud motion and displayed pointing. They use the attitude line and an airspeed history as inputs, under stated calibration and flight assumptions. Some refinements also fit the curved cloud registration path called the **Katana**. Target rotation, size, brightness and rapid pointing events have been measured separately, but are not yet explained together by a physical target, camera and controller model. No model in this work should be described as fitting every known observation.
 
 Here **measured** means extracted from the available image or recording; it does not mean that the physical interpretation is calibrated. **Assumed** means supplied as a hypothesis or setting. **Fitted** means adjusted using observations. **Missing** means the relevant evidence or validated relationship is not available to this analysis. A **knot** is a time at which a smooth fitted curve has an adjustable value. A nautical mile, abbreviated **NM**, is 1,852 metres.

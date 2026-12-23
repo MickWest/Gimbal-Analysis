@@ -4,6 +4,10 @@
 
 Start with a sentence you can test. Record the Git commit or save the exact page with its date. A video time, a picture number and a model label can refer to different instants. Include the convention you used. [How the clocks differ](Evidence.md#one-recording)
 
+![Figure 7 plots the slowest ground and air averages at 711 and 891. Their intervals center on 751 and 931.](images/speed-windows.svg)
+
+*A check you can do by hand. Average the first and last frame numbers in each row, then compare with the plotted label. [Inspect the speed table](Studies/Reconstruction/timing/results/model.csv).*
+
 The [internal review](verification/FullReview.md#what-changed) lists 25 findings and the coordinator’s responses. No second sign-off by the original reviewers is recorded. A [later audit by Muse](verification/FullReview.md#follow-up-audit-by-muse) examined the summaries and saved tables. The [Katana endpoint review](verification/STATUS.md) includes the reproduction from the recording, a challenge to the leveling rules and a cloud model that failed between the endpoints.
 
 The [two-stop review](verification/TwoStops.md) tests Peings’s proposed sequence on a different path. The short checks [recount the matches](tests/test_paired.py). For a full recalculation, use `python3 timing/scripts/paired.py --check` in `Studies/Reconstruction` with the [study environment](Studies/Reconstruction/timing/docs/TwoStopsMethods.md#repeat-offline).
@@ -29,6 +33,8 @@ python3 Studies/Reconstruction/scripts/check_alignment.py
 2. **Test the results.** The [measurement tests](tests/test_measurements.py) recompute the Figure 7 window, the slide 10 frame match from saved scores and the IB6830 transmission ranges. [Headline tests](tests/test_headlines.py) and [checks on growth and other results](tests/test_public_results.py) compare selected numbers with expected values. Other tests cover the [date](Date.md#reproduce-the-checks) and [GoFast](GoFast.md#reproduce-the-checks) comparisons. These checks can catch transcription or calculation errors. They share the underlying observations.
 3. **Check the saved Katana geometry.** This uses the measured cloud matches without decoding the video again.
 4. **Check the frame alignment.** Compare two ways of registering the recording with the paper’s labels. The short checks cannot establish range or identify the source.
+
+To check the opening diagrams alone, run `python3 scripts/intro_figures.py`. The [drawing code](scripts/intro_figures.py) compares the saved SVGs with fresh plots of the same inputs. Use `--write` to replace the diagrams after reviewing a change.
 
 [The GitHub workflow](.github/workflows/verify.yml) runs the short checks, tests the reader and builds the site on pushes and pull requests. Starting it manually also repeats the Katana and Rotation measurements from the WMV on an x86 and an ARM computer. Look for a completed run at the revision you are checking.
 

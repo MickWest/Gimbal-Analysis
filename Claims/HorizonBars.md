@@ -4,6 +4,10 @@
 
 **The offset is real in the display. It measures a different quantity from the rise in the panorama.** In Gimbal frames 868–925 the bars move **down 2.20 pixels relative to the central circle**. Once the video is leveled and aligned to clouds, the circle moves up 7.52 px, the arms up 5.37 px and the dark center up 2.64 px in the earlier registration. These findings are compatible.
 
+![Video examples selected at nearly identical measured bank angles](data/BarPairs.png)
+
+*Compare the circle with the two arms in each row. Even with nearly identical bank angles, the arms sit at different heights relative to the circle.*
+
 ## What do the symbols mean?
 
 See *F/A-18C/D ATFLIR Principles of Operation* (A1-F18AC-746-100, work package 005 00, Table 8, page 10). The table calls the pair the **velocity vector and artificial horizon line** and assigns it the aircraft’s vertical flight-path angle and roll. The same table gives the angle at which the sensor is looking its own elevation readout. A [simulator reference on the air-to-air display](https://forums.vrsimulations.com/support/index.php?title=A%2FA_Forward_Looking_Infrared_%28FLIR%29) uses the same terminology. The primary reference is for a related Hornet variant. We have no verified pixel scale, time response or exact display specification for the F/A-18F recordings.
@@ -27,8 +31,6 @@ Each file has 1,031 decoded frames at 30,000/1,001 per second. This project call
 These errors describe agreement with the **digitized graph**, including finite line width. They are not absolute uncertainties in aircraft motion. Zaine’s exact sample filters and numerical output were unavailable. Different masks and a 31-frame centered mean reproduce the broad shapes. The Go Fast maximum is at a truncated end window. The two vertical axes have different units and freely chosen origins. A red-blue intersection has no physical significance.
 
 ### Can a rotating symbol alone explain this?
-
-![Video examples selected at nearly identical measured bank angles](data/BarPairs.png)
 
 In a rigid rotation around the circle, perpendicular distance is invariant. Rotation around a different fixed pivot makes the gap a single-valued function of angle. We searched for raw frame pairs with measured tilt within 0.01° and selected the largest difference in offset in each video.
 

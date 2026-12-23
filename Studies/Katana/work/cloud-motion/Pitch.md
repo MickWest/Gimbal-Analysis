@@ -4,6 +4,10 @@
 
 The projected-up result is **0.03451° down relative to the clouds** with the [published inputs](../rotation/NOTES.md#the-two-predictions). Keeping all 8,179 matches and using a constant nose pitch of 3.6° gives **0.01946°**. Changing the reference axes can bring the endpoints to within a few pixels of level. The video supplies no calibrated zero for this comparison.
 
+![The opening frame has a 54° left azimuth, a minus 2° readout and a tilted pair of white arms.](../../figures/frame-0.png)
+
+*The opening frame supplies display readings. To turn them into a camera orientation we still need a convention for the angles and an estimate of nose pitch.*
+
 **Pitch** is the nose’s elevation above horizontal. **Angle of attack** (α) here is the angle from the air-relative velocity to the nose in the aircraft’s plane of symmetry. In a bank that plane tilts away from vertical. The published calculation uses `3.6° / cos B` as pitch, with bank B read from the display. The following test instead assigns that value to α and assumes horizontal air-relative flight with zero sideslip. Both uses of the formula are assumptions.
 
 ## Interpreting the same readings

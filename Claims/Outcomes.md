@@ -4,6 +4,10 @@
 
 The [combined argument](Claims.md#c60) draws on the same recording for all three tests. The image turns while one nearby model is moving slowly. The timing, cloud motion and changing outline leave **the actual path and the cause of the rotation undetermined**. Each result below applies to the specific prediction tested.
 
+![The patch turns in the video while a modeled ground reversal and a modeled air reversal fall on either side of the long turn.](data/timeline.svg)
+
+*Compare the angle measured in the recording with the velocity components of the default 8 NM reconstruction. Only the angle comes directly from the pictures.*
+
 ## Reversal and rotation
 
 **[C38](Claims.md#c38) predicts an exact match. The default reconstruction starting at 8 nautical miles (NM) contradicts that prediction for a ground reversal.** Even allowing the whole interval from 10% to 90% of the third image turn, the [ground velocity along the track](data/model.csv) changes sign too early, at model frame 771. The air-relative component changes sign later, at 941.

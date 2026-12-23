@@ -4,6 +4,10 @@
 
 Two modeled paths starting at 8 nautical miles (NM) both finish about 13.5% closer, with about 270 feet of climb. The two paths switch from upwind to downwind at times 80 frames apart. One change lies inside the long rotation marked on Figure 7, the other after it. **The range reduction alone leaves the timing open.**
 
+![The upwind component changes sign at 881 in one path and 961 in another. Only the first falls in the marked rotation.](../../../../images/upwind-timing.svg)
+
+*The band marks the image turn as drawn in Figure 7. Each dot marks a change of sign in one horizontal component of the modeled velocity.*
+
 ## Four examples
 
 All use a 120 kt wind. The first and last rows use the scenarios in the [Figure 7 caption](https://arxiv.org/pdf/2306.08773v2#page=14). The middle rows illustrate how similar range reductions can give earlier sign changes. Wind direction is measured from the aircraft's initial heading. Adding the offset gives the direction of the ground-track axis.

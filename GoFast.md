@@ -4,6 +4,10 @@
 
 **[Ryan Graves says the same crew recorded both on one flight, GoFast first](#which-came-first).** The recordings are consistent with that account. The counters alone cannot establish that it was the same flight. If they ran on a continuous shared clock with no hour rollover, the starts were about **10 minutes 25 seconds apart** in that order.
 
+![The shortest shared-clock gaps are 10 min 25 s with GoFast first and 49 min 35 s with Gimbal first.](images/counter-order.svg)
+
+*The displays omit the hour. The second row crosses an hour boundary. [Inspect the recorded counters](#what-the-counters-can-tell-us).*
+
 The [Defense Department](https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/) dates both videos to **January 2015**. [AARO’s GoFast report](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf#page=1) places the Navy F/A-18F off Florida’s east coast. A Navy spokesman gave **January 21** for both sightings.
 
 Of the 30 evenings from January 1 to 30, **January 7** matches AARO’s two GoFast winds best and **January 24** second. The carrier’s [reported departure on January 8](#dates-and-documents) argues against the 7th. From then until the file stamp, January 24 is the closest by a wide margin. That conflicts with the reported day. The weather can help us investigate which data AARO used. Establishing when the crew took the video still requires a record linking that time to the flight.

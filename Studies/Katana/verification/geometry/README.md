@@ -6,6 +6,10 @@
 
 The [second implementation](recheck.py) uses the matched points and placements from two CSVs. It computes chord length, maximum absolute distance to the chord and its frame, net vertical displacement, conditional angle and RMS point separation. The coordinate convention, center and angular scale are shared inputs.
 
+![The three paths have different distances from the line joining their ends and different vertical displacements.](../../figures/katana.png)
+
+*The left plot measures the bend relative to the line joining each path’s endpoints. The right plot shows the two paths with an assumed vertical, measured from their starting heights. The two quantities can change independently.*
+
 Inspect `read_paths` to see which columns enter the calculation. It uses only the method, frame, center and rotation from the path table and never reads `summary.json`. Derived columns were present alongside the input data. This checks the arithmetic with an alternative implementation and does not establish that the inputs are correct.
 
 ## Repeat

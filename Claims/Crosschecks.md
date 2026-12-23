@@ -2,6 +2,10 @@
 
 These tests reuse the footage, including windows chosen after seeing it. Results are conditional on each stated model. [Run them](Reproduce.md) · [Original arguments](Claims.md)
 
+![GoFast first gives 10 min 25 s between starts. Gimbal first gives 49 min 35 s across the hour.](../images/counter-order.svg)
+
+*Read the first sample on the [GoFast](data/GOFAST.png) and [Gimbal](data/GIMBAL.png) displays. These are the shortest gaps in each order if the clocks ran together.*
+
 ## The contacts and the two clocks
 
 The Navy crew’s fleet call, an overhead view recalled at debrief, and a distance attributed to the recording crew are different observations. Check [Graves’s chronology](data/graves-timeline.csv) against [his account and diagrams](https://ryangraves.substack.com/p/gimbal). The reported apparent wait and reversal in 2019 and approach within 10 [NM](README.md#terms-in-the-tests) in 2021 precede publication of the 3D solution. They deserve weight. The two expressions of confidence shown at [03:15](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=195s) come from Graves. His March 27, 2022 statement relays an approach to 6–8 NM. The later range estimates differ. He qualified the climb on March 18, 2022 and subsequently credited analysis for it. The [two displays](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=399s) and [later sequence](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=440s) are illustrations with the same visible clock. They cannot date the reversal.

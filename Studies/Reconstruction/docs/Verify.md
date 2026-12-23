@@ -4,6 +4,10 @@
 
 Checks on Figure 7 include a rerun of the source program, digitizing the printed graph, recovering the averaging weights and reconstructing the track from the input table using separate geometry. The calculations agree on the default minimum and three sign changes. The possible timing discrepancy was known before these checks. They do not supply a synchronized radar time or an independent observation.
 
+![Estimated rotation of the patch above the horizontal airspeed of the default 8 NM model.](../figures/timing.png)
+
+*The shaded band marks the third rotation in Figure 7. The two circles mark the same 33.99 kt average, first at the published frame label and then at the center of its time window.*
+
 ## Without installing packages
 
 Open [the speed table](../timing/results/model.csv). The ten `air_kt` entries from labels 891 through 981 average 33.99 kt. Their ten `midpoint` entries average 931. Check `mean_start`, `mean_end` and `mean_center` in the row labeled 891. Repeat for `ground_kt` at labels 711 through 801. [Why the end windows are different](../timing/docs/Model.md).

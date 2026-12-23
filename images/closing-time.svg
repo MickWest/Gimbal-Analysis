@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="241" viewBox="0 0 800 241" role="img" aria-labelledby="title desc">
+<title id="title">Time to close from 32 to 8 nautical miles</title><desc id="desc">Hypothetical mean closing rates compared with the video length</desc>
+<rect width="100%" height="100%" fill="#f5f9fa"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="25.0" y="39.0" fill="#132f40" font-size="26" font-weight="700" text-anchor="start">Time to close from 32 to 8 nautical miles</text>
+<text x="25.0" y="72.0" fill="#425e71" font-size="20" font-weight="400" text-anchor="start">Hypothetical mean closing rates compared with the video length</text>
+<path d="M270.00 88.00 L270.00 224.00" stroke="#425e71" stroke-width="2"/>
+<text x="25.0" y="117.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">600 kt</text>
+<path d="M270.00 110.00 L673.20 110.00" stroke="#295895" stroke-width="20"/>
+<text x="687.2" y="117.0" fill="#295895" font-size="21" font-weight="700" text-anchor="start">144 s</text>
+<text x="25.0" y="165.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">1,200 kt</text>
+<path d="M270.00 158.00 L471.60 158.00" stroke="#295895" stroke-width="20"/>
+<text x="485.6" y="165.0" fill="#295895" font-size="21" font-weight="700" text-anchor="start">72 s</text>
+<text x="25.0" y="213.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Video span</text>
+<path d="M270.00 206.00 L366.23 206.00" stroke="#006e68" stroke-width="20"/>
+<text x="380.2" y="213.0" fill="#006e68" font-size="21" font-weight="700" text-anchor="start">34.4 s</text>
+</g></svg>

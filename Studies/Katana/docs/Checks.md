@@ -4,6 +4,10 @@
 
 The checks use a single infrared recording. Comparing programs can reveal an arithmetic error or a dependence on the tracker. It cannot determine the actual camera orientation, cloud depth or target distance. The tests were developed with the results available. They do not constitute a blind replication by an outside team.
 
+![The apparent drop ranges from 0.035° with projected aircraft up to 0.361° with bank plus pitch.](../../../images/panorama-drops.svg)
+
+*The cloud matches stay fixed. The [choice of vertical](Rotation.md) changes how much of the motion counts as downward.*
+
 ## What can be checked separately?
 
 | Question | Evidence |

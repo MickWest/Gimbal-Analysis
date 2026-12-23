@@ -4,6 +4,10 @@
 
 [Gimbal overview](../README.md) · [File sizes, source paths and SHA-256 hashes](manifest.json)
 
+![Nine enlarged crops of the Gimbal display from frame 100 to 1020](../Claims/data/shape-examples.png)
+
+*[Watch the Navy sequence](#the-analyzed-recording-without-sound) to see the change from white-hot to black-hot and the later rotation. The crops are enlarged and brightened for comparison.*
+
 For measurements use the [Navy Gimbal WMV](../Studies/Katana/source/GIMBAL.wmv) (13,517,612 bytes). The [silent MP4](#the-analyzed-recording-without-sound) below is a viewing copy. Other viewing copies may also be smaller or recompressed.
 
 From the repository root, run `python3 tools/media.py check` with Python 3.11 or newer. If you already have the originals, run `python3 tools/media.py restore --cache FOLDER`. This checks each file and places it where the study expects it. Add an ID from the list below to select one file.

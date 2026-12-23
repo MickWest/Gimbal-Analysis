@@ -4,6 +4,10 @@
 
 The [Navy listing](https://www.dvidshub.net/video/956955/gimbal-uap) identifies the recording. The [source record](Studies/Katana/PROVENANCE.md#s1--the-recording) identifies the WMV used for measurement. The [date investigation](Date.md) explains why a release or upload date cannot establish when the crew recorded it.
 
+![Opening Navy image with the bright infrared patch between the gates and the viewing direction marked 54° left.](images/frame-0.png)
+
+*First picture of the [WMV used for measurement](Studies/Katana/source/GIMBAL.wmv), courtesy of Naval Air Systems Command. The display shows a viewing direction and a counter, with no calendar date.*
+
 The [claim index](Claims/Claims.md) paraphrases [Marik von Rennenkampff’s presentation](https://www.youtube.com/watch?v=hk_cuDp3pY4). The [timestamp index](Claims/Passages.md) and [cue index](Claims/source/coverage.csv) help locate each argument. Verify wording, speaker and context against the recording.
 
 [Peings and von Rennenkampff’s paper](https://arxiv.org/abs/2306.08773v2) and its [source revision](https://github.com/ypeings/Gimbal-UAP/tree/0ed79b37dafc5f263ee24102ba7cc41310e5180f) support a separate [reconstruction test](Studies/Reconstruction/README.md). The [survey](Studies/Reconstruction/survey/SOURCES.md) records its own inputs. The [IB6830 project](https://github.com/MickWest/Gimbal-IB6830-Attenuation/blob/207ec50b37659af2457e29f902be7fdbdc65c71e/README.md) examines a separate recording of an identified airliner.

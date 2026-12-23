@@ -4,6 +4,10 @@
 
 The [second implementation](../checks/README.md) uses the same recording. The first program and its results were available when the alternative measures were chosen. Agreement checks the method on this recording. It cannot show what turned inside the camera.
 
+![The midpoint of the long rotation falls at 891 for the main measurement and at 892 for both alternatives.](../../../images/rotation-checks.svg)
+
+*All three methods use the same footage. Their agreement tests how sensitive the timing is to the choice of pixels.*
+
 | Check | Result | Limit |
 |---|---|---|
 | [Primary measurement](Method.md#repeat) on macOS and Linux | The grayscale crop hashes and frame tables matched exactly. The largest absolute difference in the summary was below 10⁻¹². | Same algorithm. FFmpeg 7.1.1 on macOS and 9.0.2 on Linux, Python 3.11 and [pinned packages](../requirements.txt). The processor of the Linux computer was not recorded. |

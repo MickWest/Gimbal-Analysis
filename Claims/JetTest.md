@@ -4,13 +4,13 @@
 
 **A selected level flight can reproduce the local rise.** At 30 [NM](README.md#terms-in-the-tests) we chose 350 kt after inspecting several speeds and solved for heading using the panorama’s sideways motion. The model predicts **+2.55 pixels** vertically. The [panorama measurement](data/jet-timeline.csv) is +2.64 pixels. The separate direct cloud match also rounds to +2.55 pixels.
 
-The predicted rise varies from +1.70 to +4.75 pixels when the assumed cloud height changes from 14,000 to 17,000 ft and we solve again for heading. In the 15,000 ft example the jet’s sightline falls by 0.69 pixel. The cloud reference falls farther, contributing 3.23 pixels of relative rise. No climb is required in this example.
-
-**A sustained steep climb is a poor fit.** At the same speed and distance, a 10° flight path up would give +77 pixels and 20° would give +150. This tests a possible aircraft as the tracked source. It cannot identify a particular aircraft, determine the cause of the image rotation or infer the pitch of the airframe.
-
 ![Measured cloud-relative track and endpoint positions for three modeled flight paths](data/JetTest.png)
 
 The image is the leveled WMV frame at the end of the interval. The model rings use the measured horizontal displacement. Ring sizes are for visibility. The plot shows vertical displacement throughout the interval, including the small fluctuations that smooth motion misses. This is a follow-up on [C23](Reader.html#C23), [C29](Reader.html#C29), [V18](Reader.html#V18) and [C60](Reader.html#C60).
+
+The predicted rise varies from +1.70 to +4.75 pixels when the assumed cloud height changes from 14,000 to 17,000 ft and we solve again for heading. In the 15,000 ft example the jet’s sightline falls by 0.69 pixel. The cloud reference falls farther, contributing 3.23 pixels of relative rise. No climb is required in this example.
+
+**A sustained steep climb is a poor fit.** At the same speed and distance, a 10° flight path up would give +77 pixels and 20° would give +150. This tests a possible aircraft as the tracked source. It cannot identify a particular aircraft, determine the cause of the image rotation or infer the pitch of the airframe.
 
 ## What the video measures
 

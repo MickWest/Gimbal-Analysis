@@ -4,6 +4,10 @@
 
 **Rotating and stretching a fixed outline leaves part of the changing shape unexplained.** A simulated point of light can produce a similar asymmetry, but the same settings miss the observed area and proportions. These tests constrain specific optical models. The cause of the rotation remains open.
 
+![Nine enlarged crops of the Gimbal display from frame 100 to 1020](data/shape-examples.png)
+
+*Follow the protrusion along the lower edge in frames 800, 880 and 960. The crops are enlarged seven times and brightened 1.6× for viewing.*
+
 These tests reuse the same recording. We chose the settings after seeing the images. Comparing fits can identify failures of a specified model. It cannot establish the optical design of the camera.
 
 ## Can the same outline just rotate and stretch?

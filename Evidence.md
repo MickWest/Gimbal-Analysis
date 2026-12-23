@@ -6,6 +6,10 @@
 
 [Naval Air Systems Command](https://www.dvidshub.net/video/956955/gimbal-uap) is the source of the released footage. The [archived WMV](https://www.metabunk.org/attachments/2-gimbal-wmv.40582/) has 1,031 pictures at about 30 per second. It is a recording of a processed display. The original camera calibration and detector data are unavailable here. A different encoding may have different pixel values or timing.
 
+![Selected frames show the bright patch becoming dark as the camera sweeps across the cloud layer.](Studies/Reconstruction/survey/figures/SourceContactSheet.png)
+
+*The [reconstruction survey](Studies/Reconstruction/survey/SOURCES.md) sampled these pictures from its copy of the display. Check each study’s frame numbering before comparing times.*
+
 [When was Gimbal recorded?](Date.md) compares the Navy range fouler form and briefing, conflicting dates, the two video counters and the weather. An unknown clock time affects which wind profile to use. It has no effect on the number of pictures between two events in the same clip.
 
 [The GoFast comparison](GoFast.md) asks whether the same crew made both recordings on the same flight. Its [wind and distance check](GoFast.md#could-the-aircraft-reach-the-stronger-wind) shows why the wind in one clip cannot simply be assigned to the other.

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="294" viewBox="0 0 800 294" role="img" aria-labelledby="title desc">
+<title id="title">Which frame should get the average speed?</title><desc id="desc">Figure 7 default path. The line spans all ten intervals used in each mean.</desc>
+<rect width="100%" height="100%" fill="#f5f9fa"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="25.0" y="39.0" fill="#132f40" font-size="26" font-weight="700" text-anchor="start">Which frame should get the average speed?</text>
+<text x="25.0" y="74.0" fill="#425e71" font-size="20" font-weight="400" text-anchor="start">Lowest mean speeds   ·   Default 8 NM path   ·   Figure 7 frame labels</text>
+<text x="25.0" y="143.0" fill="#132f40" font-size="22" font-weight="700" text-anchor="start">Ground</text>
+<path d="M165.00 136.00 L750.00 136.00" stroke="#425e71" stroke-width="4"/>
+<path d="M165.00 130.00 L165.00 142.00" stroke="#425e71" stroke-width="2"/>
+<path d="M223.50 130.00 L223.50 142.00" stroke="#425e71" stroke-width="2"/>
+<path d="M282.00 130.00 L282.00 142.00" stroke="#425e71" stroke-width="2"/>
+<path d="M340.50 130.00 L340.50 142.00" stroke="#425e71" stroke-width="2"/>
+<path d="M399.00 130.00 L399.00 142.00" stroke="#425e71" stroke-width="2"/>
+<path d="M457.50 130.00 L457.50 142.00" stroke="#425e71" stroke-width="2"/>
+<path d="M516.00 130.00 L516.00 142.00" stroke="#425e71" stroke-width="2"/>
+<path d="M574.50 130.00 L574.50 142.00" stroke="#425e71" stroke-width="2"/>
+<path d="M633.00 130.00 L633.00 142.00" stroke="#425e71" stroke-width="2"/>
+<path d="M691.50 130.00 L691.50 142.00" stroke="#425e71" stroke-width="2"/>
+<path d="M750.00 130.00 L750.00 142.00" stroke="#425e71" stroke-width="2"/>
+<circle cx="223.50" cy="136.00" r="8" fill="#ab4314"/>
+<text x="223.5" y="120.0" fill="#ab4314" font-size="21" font-weight="700" text-anchor="middle">Plotted 711</text>
+<circle cx="457.50" cy="136.00" r="8" fill="#006e68"/>
+<text x="457.5" y="120.0" fill="#006e68" font-size="21" font-weight="700" text-anchor="middle">Center 751</text>
+<text x="165.0" y="166.0" fill="#425e71" font-size="19" font-weight="400" text-anchor="middle">701</text>
+<text x="750.0" y="166.0" fill="#425e71" font-size="19" font-weight="400" text-anchor="middle">801</text>
+<text x="25.0" y="241.0" fill="#132f40" font-size="22" font-weight="700" text-anchor="start">Air</text>
+<path d="M165.00 234.00 L750.00 234.00" stroke="#425e71" stroke-width="4"/>
+<path d="M165.00 228.00 L165.00 240.00" stroke="#425e71" stroke-width="2"/>
+<path d="M223.50 228.00 L223.50 240.00" stroke="#425e71" stroke-width="2"/>
+<path d="M282.00 228.00 L282.00 240.00" stroke="#425e71" stroke-width="2"/>
+<path d="M340.50 228.00 L340.50 240.00" stroke="#425e71" stroke-width="2"/>
+<path d="M399.00 228.00 L399.00 240.00" stroke="#425e71" stroke-width="2"/>
+<path d="M457.50 228.00 L457.50 240.00" stroke="#425e71" stroke-width="2"/>
+<path d="M516.00 228.00 L516.00 240.00" stroke="#425e71" stroke-width="2"/>
+<path d="M574.50 228.00 L574.50 240.00" stroke="#425e71" stroke-width="2"/>
+<path d="M633.00 228.00 L633.00 240.00" stroke="#425e71" stroke-width="2"/>
+<path d="M691.50 228.00 L691.50 240.00" stroke="#425e71" stroke-width="2"/>
+<path d="M750.00 228.00 L750.00 240.00" stroke="#425e71" stroke-width="2"/>
+<circle cx="223.50" cy="234.00" r="8" fill="#ab4314"/>
+<text x="223.5" y="218.0" fill="#ab4314" font-size="21" font-weight="700" text-anchor="middle">Plotted 891</text>
+<circle cx="457.50" cy="234.00" r="8" fill="#006e68"/>
+<text x="457.5" y="218.0" fill="#006e68" font-size="21" font-weight="700" text-anchor="middle">Center 931</text>
+<text x="165.0" y="264.0" fill="#425e71" font-size="19" font-weight="400" text-anchor="middle">881</text>
+<text x="750.0" y="264.0" fill="#425e71" font-size="19" font-weight="400" text-anchor="middle">981</text>
+</g></svg>

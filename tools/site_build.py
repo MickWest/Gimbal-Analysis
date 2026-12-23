@@ -334,6 +334,20 @@ class Site:
         doc = BeautifulSoup(self.markdown.render(text), "html.parser")
         headings(doc)
         self.prepare(source, doc)
+        # A stand-alone illustration can be opened at native resolution. Leave
+        # linked posters, inline icons and comparison tables in their own layout.
+        for img in doc.select("p > img:only-child[src]"):
+            paragraph = img.parent
+            if len(paragraph.contents) != 1 or urlsplit(img["src"]).scheme:
+                continue
+            paragraph.name = "figure"
+            img.wrap(doc.new_tag("a", href=img["src"]))
+            caption = paragraph.find_next_sibling()
+            if (caption and caption.name == "p" and len(caption.contents) == 1
+                    and caption.em and caption.em.parent is caption):
+                caption.name = "figcaption"
+                caption.em.unwrap()
+                paragraph.append(caption.extract())
         for table in doc.find_all("table"):
             wrapper = doc.new_tag("div", attrs={"class": "table", "tabindex": 0, "role": "region",
                                                  "aria-label": "Scrollable table"})

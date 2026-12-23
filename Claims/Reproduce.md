@@ -4,6 +4,10 @@
 
 ## Three quick checks without installing anything
 
+![In the reconstructed side view the black hook traces the observing F/A-18. The pink line traces the modeled target.](../Studies/Reconstruction/figures/figure6-side.png)
+
+*Follow the black line to the F/A-18 label. This is a [side view of Figure 6](../Studies/Reconstruction/docs/Figure6.md).*
+
 1. Compare [08:16](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=496s) and [09:25](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=565s). Use the first figure’s legend to identify the black and pink lines before interpreting the oval.
 2. Find label 891 in [the speed table](data/model.csv). Read the three columns beginning with `mean_start`. The middle of 881 and 981 is 931. Compare rows with `paper_label` 891 and 931 in [the angle table](data/axis.csv).
 3. Read both the highlighted words and the sentences immediately following them on the [derotation](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=861s) and [patent](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=1104s) slides. The omitted context changes which hypothesis each test can exclude.

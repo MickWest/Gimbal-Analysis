@@ -4,6 +4,10 @@
 
 The [U.S. Navy’s 34-second Gimbal video](https://www.dvidshub.net/video/956955/gimbal-uap) was recorded in January 2015 by an [F/A-18 crew](https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/). Watch the bright patch near the center of [the recording](source/GIMBAL.wmv). When the display switches from white-hot to black-hot, the patch becomes dark. Follow its long axis, the line running lengthwise through the patch.
 
+![Nine enlarged crops of the Gimbal display from frame 100 to 1020](../../Claims/data/shape-examples.png)
+
+*The first two crops show the patch in white-hot. Compare the tilt in frames 800, 880 and 960. The crops are enlarged seven times and brightened 1.6× for viewing.*
+
 **The axis turns about 3.5° clockwise over the first 20 seconds. The largest of four later turns is about 65° counterclockwise.** Both angles describe the patch relative to the edges of the video. Its changing orientation alone cannot tell us whether the target itself rotated.
 
 [Mick West describes the image as fixed early in the clip](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=755s). [Marik von Rennenkampff argues](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=764s) that the shape's behavior relative to the stabilized picture and the clouds rules out rotating glare. What would the measurements look like if the early image stayed fixed?

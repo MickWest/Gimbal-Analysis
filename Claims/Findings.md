@@ -2,6 +2,10 @@
 
 [Claim index](Claims.md) · [Calculation guide](Reproduce.md)
 
+![The apparent drop ranges from 0.035° with projected aircraft up to 0.361° with bank plus pitch.](../images/panorama-drops.svg)
+
+*One example of why the last column matters. The [leveling rule](Leveling.md) changes the apparent drop even when the cloud matches stay the same.*
+
 | Question | Observation or calculation | Limit |
 |---|---|---|
 | [Does a 0.4° panorama drop require proximity?](Tilt.md) | The [actual panoramas](Tilt.md#where-is-the-frame-at-20-seconds) show 0.353° down after 20 seconds with bank plus pitch and 0.041° with projected aircraft up. A fitted 24.71 NM flight gives similar drops under both rules. | If horizontal, streaks favor projection in 89/100 early samples and 35/107 later ones. Physical tilt and distance remain open. |

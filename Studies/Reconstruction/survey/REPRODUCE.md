@@ -4,6 +4,10 @@ Work from `Studies/Reconstruction/survey/`. Start with `python3 scripts/check_fi
 
 You can [evaluate a saved scene](#evaluate-one-saved-model), [run the search](#repeat-the-broad-search) or [render a cloud example](#render-a-three-dimensional-cloud-example) with the supplied data. The detailed records of the original 450 fits are in five [separate archives](../../../Media/README.md). Check their availability before attempting the archive steps below.
 
+![The recorded frame next to three earlier renderings with different target paths.](figures/CloudExamples.png)
+
+*Example output from the earlier three-scene comparison. Only the first panel is the recorded scene. The cloud generator illustrates the motion without reproducing each cloud.*
+
 ## Requirements
 
 Use Python 3.11 with NumPy, SciPy, OpenCV and Matplotlib. Video generation also requires `ffmpeg`. Package installation needs access to your package source. The calculations run offline.

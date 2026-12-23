@@ -49,6 +49,27 @@ class ReadingSite(unittest.TestCase):
     def html(self, name="index.html"):
         return BeautifulSoup((self.out / name).read_text(), "html.parser")
 
+    def test_full_size_illustration_and_caption(self):
+        self.write("images/step.svg", '<svg xmlns="http://www.w3.org/2000/svg"/>')
+        self.write("Claims/Level.md", """# Leveling
+
+![The first step](../images/step.svg)
+
+*Compare the [measurements](../README.md).*
+
+Next paragraph.
+
+[![Linked preview](../images/step.svg)](../README.md)
+""")
+        build(self.root)
+        doc = self.html("Claims/Level.md.html")
+        self.assertEqual(len(doc.select("figure")), 1)
+        self.assertEqual(doc.figure.a["href"], doc.img["src"])
+        self.assertEqual(doc.img["alt"], "The first step")
+        self.assertEqual(doc.figcaption.a["href"], "../index.html")
+        self.assertEqual(doc.figure.find_next_sibling().text, "Next paragraph.")
+        self.assertEqual(doc.find("img", alt="Linked preview").parent["href"], "../index.html")
+
     def test_attachment_and_challenge_navigation(self):
         self.write("README.md", "# Home\n\n## Challenges and answers\n")
         self.write("Claims/Tilt.md", "# Tilt\n\n[Compare](../Media/README.md#a-clip)\n")

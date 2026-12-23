@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="296" viewBox="0 0 800 296" role="img" aria-labelledby="title desc">
+<title id="title">Rise against the clouds in three intervals</title><desc id="desc">Projected aircraft up, first template in Claims/data/rise-control.csv.</desc>
+<rect width="100%" height="100%" fill="#f5f9fa"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="25.0" y="39.0" fill="#132f40" font-size="26" font-weight="700" text-anchor="start">Rise against the clouds in three intervals</text>
+<text x="25.0" y="73.0" fill="#425e71" font-size="20" font-weight="400" text-anchor="start">Projected aircraft up   ·   150 × 75 px template   ·   Frame 1 first</text>
+<text x="307.0" y="111.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="middle">Direct match</text>
+<text x="25.0" y="157.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Frames 811–868</text>
+<path d="M235.00 139.00 L376.00 139.00" stroke="#006e68" stroke-width="10"/>
+<path d="M235.00 131.00 L235.00 148.00" stroke="#425e71" stroke-width="2"/>
+<text x="235.0" y="168.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="start">+5.88 px</text>
+<text x="25.0" y="213.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Frames 868–925</text>
+<path d="M235.00 195.00 L296.15 195.00" stroke="#006e68" stroke-width="10"/>
+<path d="M235.00 187.00 L235.00 204.00" stroke="#425e71" stroke-width="2"/>
+<text x="235.0" y="224.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="start">+2.55 px</text>
+<text x="25.0" y="269.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Frames 925–982</text>
+<path d="M235.00 251.00 L265.14 251.00" stroke="#006e68" stroke-width="10"/>
+<path d="M235.00 243.00 L235.00 260.00" stroke="#425e71" stroke-width="2"/>
+<text x="235.0" y="280.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="start">+1.26 px</text>
+<text x="25.0" y="325.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Frames 806–863</text>
+<path d="M235.00 307.00 L294.24 307.00" stroke="#006e68" stroke-width="10"/>
+<path d="M235.00 299.00 L235.00 316.00" stroke="#425e71" stroke-width="2"/>
+<text x="235.0" y="336.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="start">+2.47 px</text>
+<text x="25.0" y="381.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Frames 816–873</text>
+<path d="M235.00 363.00 L345.39 363.00" stroke="#006e68" stroke-width="10"/>
+<path d="M235.00 355.00 L235.00 372.00" stroke="#425e71" stroke-width="2"/>
+<text x="235.0" y="392.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="start">+4.60 px</text>
+<text x="25.0" y="437.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Frames 863–920</text>
+<path d="M235.00 419.00 L287.85 419.00" stroke="#006e68" stroke-width="10"/>
+<path d="M235.00 411.00 L235.00 428.00" stroke="#425e71" stroke-width="2"/>
+<text x="235.0" y="448.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="start">+2.20 px</text>
+<text x="25.0" y="493.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Frames 873–930</text>
+<path d="M235.00 475.00 L285.19 475.00" stroke="#006e68" stroke-width="10"/>
+<path d="M235.00 467.00 L235.00 484.00" stroke="#425e71" stroke-width="2"/>
+<text x="235.0" y="504.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="start">+2.09 px</text>
+<text x="25.0" y="549.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Frames 920–977</text>
+<path d="M235.00 531.00 L244.76 531.00" stroke="#006e68" stroke-width="10"/>
+<path d="M235.00 523.00 L235.00 540.00" stroke="#425e71" stroke-width="2"/>
+<text x="235.0" y="560.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="start">+0.41 px</text>
+<text x="25.0" y="605.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Frames 930–987</text>
+<path d="M235.00 587.00 L180.91 587.00" stroke="#006e68" stroke-width="10"/>
+<path d="M235.00 579.00 L235.00 596.00" stroke="#425e71" stroke-width="2"/>
+<text x="235.0" y="616.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="start">−2.25 px</text>
+<text x="483.0" y="111.0" fill="#295895" font-size="20" font-weight="700" text-anchor="middle">Panorama</text>
+<path d="M411.00 139.00 L465.18 139.00" stroke="#295895" stroke-width="10"/>
+<path d="M411.00 131.00 L411.00 148.00" stroke="#425e71" stroke-width="2"/>
+<text x="411.0" y="168.0" fill="#295895" font-size="20" font-weight="700" text-anchor="start">+2.26 px</text>
+<path d="M411.00 195.00 L473.13 195.00" stroke="#295895" stroke-width="10"/>
+<path d="M411.00 187.00 L411.00 204.00" stroke="#425e71" stroke-width="2"/>
+<text x="411.0" y="224.0" fill="#295895" font-size="20" font-weight="700" text-anchor="start">+2.59 px</text>
+<path d="M411.00 251.00 L406.13 251.00" stroke="#295895" stroke-width="10"/>
+<path d="M411.00 243.00 L411.00 260.00" stroke="#425e71" stroke-width="2"/>
+<text x="411.0" y="280.0" fill="#295895" font-size="20" font-weight="700" text-anchor="start">−0.20 px</text>
+<path d="M411.00 307.00 L451.73 307.00" stroke="#295895" stroke-width="10"/>
+<path d="M411.00 299.00 L411.00 316.00" stroke="#425e71" stroke-width="2"/>
+<text x="411.0" y="336.0" fill="#295895" font-size="20" font-weight="700" text-anchor="start">+1.70 px</text>
+<path d="M411.00 363.00 L466.15 363.00" stroke="#295895" stroke-width="10"/>
+<path d="M411.00 355.00 L411.00 372.00" stroke="#425e71" stroke-width="2"/>
+<text x="411.0" y="392.0" fill="#295895" font-size="20" font-weight="700" text-anchor="start">+2.30 px</text>
+<path d="M411.00 419.00 L482.85 419.00" stroke="#295895" stroke-width="10"/>
+<path d="M411.00 411.00 L411.00 428.00" stroke="#425e71" stroke-width="2"/>
+<text x="411.0" y="448.0" fill="#295895" font-size="20" font-weight="700" text-anchor="start">+2.99 px</text>
+<path d="M411.00 475.00 L465.93 475.00" stroke="#295895" stroke-width="10"/>
+<path d="M411.00 467.00 L411.00 484.00" stroke="#425e71" stroke-width="2"/>
+<text x="411.0" y="504.0" fill="#295895" font-size="20" font-weight="700" text-anchor="start">+2.29 px</text>
+<path d="M411.00 531.00 L424.74 531.00" stroke="#295895" stroke-width="10"/>
+<path d="M411.00 523.00 L411.00 540.00" stroke="#425e71" stroke-width="2"/>
+<text x="411.0" y="560.0" fill="#295895" font-size="20" font-weight="700" text-anchor="start">+0.57 px</text>
+<path d="M411.00 587.00 L358.82 587.00" stroke="#295895" stroke-width="10"/>
+<path d="M411.00 579.00 L411.00 596.00" stroke="#425e71" stroke-width="2"/>
+<text x="411.0" y="616.0" fill="#295895" font-size="20" font-weight="700" text-anchor="start">−2.17 px</text>
+<text x="659.0" y="111.0" fill="#ab4314" font-size="20" font-weight="700" text-anchor="middle">Level jet</text>
+<path d="M587.00 139.00 L647.62 139.00" stroke="#ab4314" stroke-width="10"/>
+<path d="M587.00 131.00 L587.00 148.00" stroke="#425e71" stroke-width="2"/>
+<text x="587.0" y="168.0" fill="#ab4314" font-size="20" font-weight="700" text-anchor="start">+2.53 px</text>
+<path d="M587.00 195.00 L648.14 195.00" stroke="#ab4314" stroke-width="10"/>
+<path d="M587.00 187.00 L587.00 204.00" stroke="#425e71" stroke-width="2"/>
+<text x="587.0" y="224.0" fill="#ab4314" font-size="20" font-weight="700" text-anchor="start">+2.55 px</text>
+<path d="M587.00 251.00 L648.47 251.00" stroke="#ab4314" stroke-width="10"/>
+<path d="M587.00 243.00 L587.00 260.00" stroke="#425e71" stroke-width="2"/>
+<text x="587.0" y="280.0" fill="#ab4314" font-size="20" font-weight="700" text-anchor="start">+2.56 px</text>
+<path d="M587.00 307.00 L647.72 307.00" stroke="#ab4314" stroke-width="10"/>
+<path d="M587.00 299.00 L587.00 316.00" stroke="#425e71" stroke-width="2"/>
+<text x="587.0" y="336.0" fill="#ab4314" font-size="20" font-weight="700" text-anchor="start">+2.53 px</text>
+<path d="M587.00 363.00 L647.73 363.00" stroke="#ab4314" stroke-width="10"/>
+<path d="M587.00 355.00 L587.00 372.00" stroke="#425e71" stroke-width="2"/>
+<text x="587.0" y="392.0" fill="#ab4314" font-size="20" font-weight="700" text-anchor="start">+2.53 px</text>
+<path d="M587.00 419.00 L648.06 419.00" stroke="#ab4314" stroke-width="10"/>
+<path d="M587.00 411.00 L587.00 428.00" stroke="#425e71" stroke-width="2"/>
+<text x="587.0" y="448.0" fill="#ab4314" font-size="20" font-weight="700" text-anchor="start">+2.54 px</text>
+<path d="M587.00 475.00 L648.39 475.00" stroke="#ab4314" stroke-width="10"/>
+<path d="M587.00 467.00 L587.00 484.00" stroke="#425e71" stroke-width="2"/>
+<text x="587.0" y="504.0" fill="#ab4314" font-size="20" font-weight="700" text-anchor="start">+2.56 px</text>
+<path d="M587.00 531.00 L648.37 531.00" stroke="#ab4314" stroke-width="10"/>
+<path d="M587.00 523.00 L587.00 540.00" stroke="#425e71" stroke-width="2"/>
+<text x="587.0" y="560.0" fill="#ab4314" font-size="20" font-weight="700" text-anchor="start">+2.56 px</text>
+<path d="M587.00 587.00 L648.53 587.00" stroke="#ab4314" stroke-width="10"/>
+<path d="M587.00 579.00 L587.00 596.00" stroke="#425e71" stroke-width="2"/>
+<text x="587.0" y="616.0" fill="#ab4314" font-size="20" font-weight="700" text-anchor="start">+2.56 px</text>
+</g></svg>

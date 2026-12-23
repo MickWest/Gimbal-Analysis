@@ -4,6 +4,10 @@
 
 This is a recipe for a second implementation. The panorama is a way of displaying the measurements. No points are read off the finished illustration. For a check without the published answer, start with [the inputs](../source/) and this page. Save your own results before opening the comparison tables.
 
+![Last decoded grayscale picture with dark borders, display symbols and slanting cloud bands.](../figures/frame-1030.png)
+
+*At frame 1030 the display lettering stays upright while the cloud bands slope across the lower part of the picture. The symbols and the clouds need separate treatment.*
+
 ## 1. Decode the video
 
 Use the WMV in [the source record](../PROVENANCE.md). Decode the video stream in presentation order, without seeking, rescaling, deinterlacing or duplicating frames. For example, from the study folder, use the following command in a program and read its standard output as bytes.

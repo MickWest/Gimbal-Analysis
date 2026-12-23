@@ -4,6 +4,10 @@
 
 **Exploratory.** We knew the rotation times and had tried a nearby example before setting up this search. We test existence and sensitivity. We have no independent distribution of plausible tracks from which to estimate odds.
 
+![The 27 paths selected by the first turn cluster near the start of the long turn.](../../figures/pair-selection.png)
+
+*Each dot in the upper panel marks a modeled air reversal after selecting paths by the first ground reversal. Moving both timing windows changes the count below.*
+
 ## Repeat offline
 
 From `Studies/Reconstruction` with Python 3.11.13, install the [pinned packages](../../requirements.txt) once in an isolated environment. The following commands then use only files in this repository.

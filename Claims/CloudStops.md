@@ -8,11 +8,15 @@ This follows our [test of Yannick Peings’s proposal](../Studies/Reconstruction
 
 ## Answer
 
-**A simulated level jet can give both apparent stops when projected onto a nearby line. We chose the example and nearby range after seeing the timing windows.** The close cloud match depends on six roll corrections fitted to the same motion. With the original camera leveling, the [straight-flight search](Straight.md#how-much-does-calibration-matter) missed the late rise. Under that leveling, the patch moved **2.65 pixels up** relative to the clouds during the long turn. The search kept the leveling fixed and adjusted the flight and scene. It found a jet starting 30.26 NM away that gave **5.34 pixels down**.
-
-We can test the timing separately. Take a simulated jet starting 24.34 NM away and flying straight and level at 261 knots through the air. Keep its viewing directions but put the object at 7.35 NM on the first ray. Constrain the nearby horizontal path to a line parallel to the wind. The reconstructed object reverses over the ground near frame **722** and through the air near **868**, at the start of the long turn. Frame 722 falls in the [first angular turn](../Studies/Reconstruction/timing/docs/TwoStops.md#which-bump) (718–724), after the initial upward movement (717–719). The nearby path stays within 8 NM and finishes 10.03% closer than it began.
+**A simulated level jet can give both apparent stops when projected onto a nearby line. We chose the example and nearby range after seeing the timing windows.** The close cloud match depends on six roll corrections fitted to the same motion.
 
 ![Original leveling predicts the wrong vertical trend. Fitting six roll values follows the measured curve. For the same flight, either calculation gives the same apparent horizontal reversals near 722 and 868.](data/CloudStops.png)
+
+*The plots hold the simulated 24.34 NM flight fixed. Changing the roll correction changes the cloud fit above. Both versions give the same apparent reversals on the nearby path below.*
+
+With the original camera leveling, the [straight-flight search](Straight.md#how-much-does-calibration-matter) missed the late rise. Under that leveling, the patch moved **2.65 pixels up** relative to the clouds during the long turn. The search kept the leveling fixed and adjusted the flight and scene. It found a jet starting 30.26 NM away that gave **5.34 pixels down**.
+
+We can test the timing separately. Take a simulated jet starting 24.34 NM away and flying straight and level at 261 knots through the air. Keep its viewing directions but put the object at 7.35 NM on the first ray. Constrain the nearby horizontal path to a line parallel to the wind. The reconstructed object reverses over the ground near frame **722** and through the air near **868**, at the start of the long turn. Frame 722 falls in the [first angular turn](../Studies/Reconstruction/timing/docs/TwoStops.md#which-bump) (718–724), after the initial upward movement (717–719). The nearby path stays within 8 NM and finishes 10.03% closer than it began.
 
 ## What did fitting the camera change?
 

@@ -12,6 +12,10 @@ In a [follow-up](https://www.metabunk.org/posts/358783/) he asked how to tell wh
 
 **We need a reference for level that we can check separately from the motion we are trying to explain.** Both a downward change in the sightline and an error in leveling the image can make a cloud feature move diagonally. Both can occur together.
 
+![Reading right to left, the frame center drops 0.72 px with projected aircraft up and 6.06 px with bank plus pitch.](../images/leveling-step.svg)
+
+*Start on the right. Both lines show the frame center moving left relative to the same clouds. The dashed line marks its starting height.*
+
 Try this with the [first five-frame step](../Studies/Katana/docs/CloudStreaks.md). With the aircraft’s up direction projected into the camera view, the frame center moves 33.33 pixels left and 0.72 down relative to the clouds. Using bank plus pitch turns the step about 9° farther. That makes the same step go **6.06 pixels down**. Rotating the axes changes how much sideways motion we count as vertical.
 
 [Compare the two animations at the same instant](Tilt.md#compare-the-two-animations). Over the full recording, the apparent drop is 0.361° with bank plus pitch or 0.035° with projected aircraft up. Both calculations use the same 8,179 matches. Neither requires the first and last cloud bands to be at the same height.

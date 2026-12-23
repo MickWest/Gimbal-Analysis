@@ -4,12 +4,6 @@
 
 The [U.S. Navy’s Gimbal video](https://www.dvidshub.net/video/956955/gimbal-uap) shows 34 seconds of infrared footage recorded in January 2015. The [All-domain Anomaly Resolution Office](https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/) identifies the recording aircraft as a Navy F/A-18.
 
-**Draft.** Mick West directed this investigation. He has [argued since 2017](https://arxiv.org/pdf/2306.08773v2#page=17) for one of the explanations tested here, a distant aircraft with rotating glare. He is very confident about the glare and moderately confident about the distant jet. Those are his personal judgments. The tests here establish neither. AI tools helped write the code and run [local checks](Verification.md) on the measurements, timing and model comparisons. No independent human replication is documented.
-
-**Our standard.** We adopt [Open Source Analysis (OSA) 0.1 draft](https://github.com/MickWest/Open-Source-Analysis/blob/82eef1deaf8ef6a5d503844e28bd5c5b26ddc9db/docs/Standard.md) for this investigation. Every response must open with the question or objection and give the answer, evidence and outcome together. [How we respond](Responses.md)
-
-Run `python3 tools/verify.py --recompute` from this folder with Python 3.11 to check the [saved results](Verification.md#run-the-short-checks) offline. The [Navy recording](Studies/Katana/source/GIMBAL.wmv), measurements and code are included. [Remeasuring other recordings](Claims/Reproduce.md#from-the-recordings-and-authors-code) takes additional inputs.
-
 Watch the bright shape near the center of the picture as the clouds move behind it. When the display switches from white-hot to black-hot, the shape becomes dark. In the last few seconds, it appears to rotate.
 
 **Did the object rotate, did the camera produce the rotation, or did both contribute?**
@@ -19,6 +13,12 @@ Watch the bright shape near the center of the picture as the clouds move behind 
 | ![A bright shape above the clouds, with 54 degrees left displayed at the top](images/frame-0.png) | ![A dark shape at a different angle, with 7 degrees right displayed at the top](images/frame-1030.png) |
 
 *The angle at the top changes from 54° left to 7° right. It tells us where the camera was pointing relative to the aircraft. How far along that line was the source? [Recording and frame conventions](Evidence.md#one-recording)*
+
+**Draft.** Mick West directed this investigation. He has [argued since 2017](https://arxiv.org/pdf/2306.08773v2#page=17) for one of the explanations tested here, a distant aircraft with rotating glare. He is very confident about the glare and moderately confident about the distant jet. Those are his personal judgments. The tests here establish neither. AI tools helped write the code and run [local checks](Verification.md) on the measurements, timing and model comparisons. No independent human replication is documented.
+
+**Our standard.** We adopt [Open Source Analysis (OSA) 0.1 draft](https://github.com/MickWest/Open-Source-Analysis/blob/82eef1deaf8ef6a5d503844e28bd5c5b26ddc9db/docs/Standard.md) for this investigation. Every response must open with the question or objection and give the answer, evidence and outcome together. [How we respond](Responses.md)
+
+Run `python3 tools/verify.py --recompute` from this folder with Python 3.11 to check the [saved results](Verification.md#run-the-short-checks) offline. The [Navy recording](Studies/Katana/source/GIMBAL.wmv), measurements and code are included. [Remeasuring other recordings](Claims/Reproduce.md#from-the-recordings-and-authors-code) takes additional inputs.
 
 **[When was Gimbal recorded?](Date.md)** A Navy report points to a night flight. A spokesman gave January 21. The strongest wind match among three tested evenings falls on January 24. The file dates and the counters visible on screen measure different things.
 

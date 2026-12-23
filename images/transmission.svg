@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-labelledby="title desc">
+<title id="title">Modeled infrared transmission in clear air</title><desc id="desc">Minimum and maximum over the sampled paths in data/IB6830/results/paths.json.</desc>
+<rect width="100%" height="100%" fill="#f5f9fa"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="25.0" y="39.0" fill="#132f40" font-size="26" font-weight="700" text-anchor="start">Modeled infrared transmission in clear air</text>
+<text x="25.0" y="73.0" fill="#425e71" font-size="20" font-weight="400" text-anchor="start">750 K source   ·   3–5 µm band   ·   Minimum to maximum across paths</text>
+<path d="M225.00 97.00 L225.00 275.00" stroke="#c9d9df" stroke-width="2"/>
+<text x="225.0" y="301.0" fill="#425e71" font-size="18" font-weight="400" text-anchor="middle">0%</text>
+<path d="M322.50 97.00 L322.50 275.00" stroke="#c9d9df" stroke-width="2"/>
+<text x="322.5" y="301.0" fill="#425e71" font-size="18" font-weight="400" text-anchor="middle">15%</text>
+<path d="M420.00 97.00 L420.00 275.00" stroke="#c9d9df" stroke-width="2"/>
+<text x="420.0" y="301.0" fill="#425e71" font-size="18" font-weight="400" text-anchor="middle">30%</text>
+<path d="M517.50 97.00 L517.50 275.00" stroke="#c9d9df" stroke-width="2"/>
+<text x="517.5" y="301.0" fill="#425e71" font-size="18" font-weight="400" text-anchor="middle">45%</text>
+<path d="M615.00 97.00 L615.00 275.00" stroke="#c9d9df" stroke-width="2"/>
+<text x="615.0" y="301.0" fill="#425e71" font-size="18" font-weight="400" text-anchor="middle">60%</text>
+<text x="25.0" y="122.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">IB6830</text>
+<path d="M324.47 115.00 L377.30 115.00" stroke="#ab4314" stroke-width="13"/>
+<text x="774.0" y="122.0" fill="#ab4314" font-size="21" font-weight="700" text-anchor="end">15.3–23.4%</text>
+<text x="25.0" y="170.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Gimbal · Jan 20</text>
+<path d="M475.94 163.00 L550.37 163.00" stroke="#006e68" stroke-width="13"/>
+<text x="774.0" y="170.0" fill="#006e68" font-size="21" font-weight="700" text-anchor="end">38.6–50.1%</text>
+<text x="25.0" y="218.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Gimbal · Jan 21</text>
+<path d="M516.04 211.00 L531.91 211.00" stroke="#006e68" stroke-width="13"/>
+<text x="774.0" y="218.0" fill="#006e68" font-size="21" font-weight="700" text-anchor="end">44.8–47.2%</text>
+<text x="25.0" y="266.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Gimbal · Jan 24</text>
+<path d="M491.96 259.00 L555.85 259.00" stroke="#006e68" stroke-width="13"/>
+<text x="774.0" y="266.0" fill="#006e68" font-size="21" font-weight="700" text-anchor="end">41.1–50.9%</text>
+</g></svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="268" viewBox="0 0 800 268" role="img" aria-labelledby="title desc">
+<title id="title">Three measurements of the long rotation</title><desc id="desc">Third rotation crossing times from the main run and two pixel selection checks.</desc>
+<rect width="100%" height="100%" fill="#f5f9fa"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="25.0" y="39.0" fill="#132f40" font-size="26" font-weight="700" text-anchor="start">Three measurements of the long rotation</text>
+<text x="25.0" y="73.0" fill="#425e71" font-size="20" font-weight="400" text-anchor="start">Lines span 10% to 90% of the change   ·   Dots mark halfway   ·   Frame 1 first</text>
+<text x="25.0" y="127.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Main measurement</text>
+<text x="261.0" y="127.0" fill="#425e71" font-size="19" font-weight="400" text-anchor="end">868</text>
+<path d="M273.00 121.00 L717.60 121.00" stroke="#006e68" stroke-width="5"/>
+<circle cx="452.40" cy="121.00" r="8" fill="#006e68"/>
+<text x="452.4" y="108.0" fill="#006e68" font-size="20" font-weight="700" text-anchor="middle">891</text>
+<text x="729.6" y="127.0" fill="#425e71" font-size="19" font-weight="400" text-anchor="start">925</text>
+<text x="25.0" y="185.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Edge ellipse</text>
+<text x="261.0" y="185.0" fill="#425e71" font-size="19" font-weight="400" text-anchor="end">868</text>
+<path d="M273.00 179.00 L686.40 179.00" stroke="#295895" stroke-width="5"/>
+<circle cx="460.20" cy="179.00" r="8" fill="#295895"/>
+<text x="460.2" y="166.0" fill="#295895" font-size="20" font-weight="700" text-anchor="middle">892</text>
+<text x="698.4" y="185.0" fill="#425e71" font-size="19" font-weight="400" text-anchor="start">921</text>
+<text x="25.0" y="243.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Contrast weighting</text>
+<text x="261.0" y="243.0" fill="#425e71" font-size="19" font-weight="400" text-anchor="end">868</text>
+<path d="M273.00 237.00 L725.40 237.00" stroke="#ab4314" stroke-width="5"/>
+<circle cx="460.20" cy="237.00" r="8" fill="#ab4314"/>
+<text x="460.2" y="224.0" fill="#ab4314" font-size="20" font-weight="700" text-anchor="middle">892</text>
+<text x="737.4" y="243.0" fill="#425e71" font-size="19" font-weight="400" text-anchor="start">926</text>
+</g></svg>

@@ -4,6 +4,10 @@
 
 We knew the disputed measurements and the possibility that projecting the aircraft’s up direction would give a smaller drop. The following checks are diagnostics on the same video. They were not preregistered.
 
+![Reading right to left, the frame center drops 0.72 px with projected aircraft up and 6.06 px with bank plus pitch.](../../../../images/leveling-step.svg)
+
+*The first [five-frame step](../../results/orientation_paths.csv) shows why the choice of up matters. Read the motion from right to left.*
+
 ## The two predictions
 
 Use `bank_deg` and `azimuth_deg` every fifth row starting at frame zero from [display.csv](../../results/display.csv). Let B be signed bank (left negative), A the displayed azimuth (right positive), P the assumed pitch `3.6° / cos B`, and E a nominal elevation of −2° suggested by the [left display readout](../../figures/frame-0.png). Treat A as a horizontal bearing relative to the nose. Treat E as fixed **for calculating roll only**. Neither the exact sub-degree elevation nor the pitch is being read from the recording. Convert angles to radians before trigonometry.

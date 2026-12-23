@@ -6,6 +6,10 @@
 
 [`source/GIMBAL.wmv`](source/GIMBAL.wmv) is the 640 × 480 WMV release, 13,517,612 bytes. This is a copy of the public recording, with audio. The analysis uses the video stream only. Neither unprocessed sensor frames nor the original calibration are available here.
 
+![First grayscale frame of the analyzed WMV showing the bright patch and the 54° left reading.](figures/frame-0.png)
+
+*This is [frame 0](figures/frame-0.png) after the grayscale conversion used for the measurements. The source recorded the display markings along with the clouds.*
+
 - [Naval Air Systems Command’s Gimbal listing](https://www.dvidshub.net/video/956955/gimbal-uap) dates the recording to January 2015 and gives its duration as 34 seconds. The [All-domain Anomaly Resolution Office](https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/) identifies a U.S. Navy F/A-18 crew in its Gimbal entry.
 - The [Department of Defense authorized release on April 27, 2020](https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/). The March 31, 2025 date on the Navy listing is when DVIDS posted that copy.
 - [Archived WMV on Metabunk](https://www.metabunk.org/attachments/2-gimbal-wmv.40582/) · [Archive notes](https://www.metabunk.org/threads/original-flir1-gimbal-and-go-fast-ufo-raw-video-files.10802/). Compare the file hash below before measuring another copy.

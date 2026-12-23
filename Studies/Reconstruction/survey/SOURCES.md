@@ -4,6 +4,10 @@
 
 [Naval Air Systems Command’s Gimbal entry on DVIDS](https://www.dvidshub.net/video/956955/gimbal-uap) dates the 34-second recording to January 2015. The [All-domain Anomaly Resolution Office](https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/) identifies a Navy F/A-18 crew. The [Department of Defense authorized release on April 27, 2020](https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/). DVIDS posted its copy on March 31, 2025 and lists the video as public domain subject to its [usage conditions](https://www.dvidshub.net/about/copyright).
 
+![Survey frame 500 showing the dark infrared patch, clouds and display symbology.](data/source_frames/f0500.png)
+
+*Frame 500 of the analyzed sequence, courtesy of Naval Air Systems Command. Compare it with the [source and simulated scenes](figures/CloudExamples.png).*
+
 The measurements in this project come from a 640 × 480 WMV-derived frame set, with 1,031 analyzed frames. We do not claim that it is detector-original imagery or that its encoded bytes match the DVIDS download. The observation-data manifest identifies the exact measured inputs and selected source-frame hashes. The original camera calibration and recording history are not available here.
 
 The source images and source panels of comparison videos are excerpts from that analyzed frame set. Reconstructed panels are simulations and are labeled accordingly. Presentation videos are compressed viewing copies; the supplied numerical observations, rather than newly extracted measurements from those compressed copies, are the inputs for reproducing the fits.

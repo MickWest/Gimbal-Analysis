@@ -4,6 +4,10 @@
 
 In the 8 nautical mile example in [Peings and von Rennenkampff, pp. 11–14](https://arxiv.org/pdf/2306.08773v2#page=11), the modeled object is moving slowly through the air during the long rotation. The lowest ten-frame horizontal airspeed with its midpoint inside the shaded band is 32.06 knots, just 1.19 knots above the minimum for the whole track. The model supports a broad overlap. The exact timing depends on how the graph assigns each speed to a frame.
 
+![Figure 7 plots the slowest ground and air averages at 711 and 891. Their intervals center on 751 and 931.](../../../../images/speed-windows.svg)
+
+*The two rows use the same scale and different starting frames. Each average covers ten consecutive speed intervals.*
+
 | Horizontal speed | Minimum as plotted | Frames averaged | Center of average | Lowest individual interval |
 |---|---|---|---|---|
 | Ground | 12.47 kt at 711 | 701–801 | 751 | 3.33 kt over 761–771 |

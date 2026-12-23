@@ -4,6 +4,10 @@
 
 [Naval Air Systems Command](https://www.dvidshub.net/video/956955/gimbal-uap) dates the Gimbal recording to January 2015. The [Department of Defense authorized its release on April 27, 2020](https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/). DVIDS posted its copy on March 31, 2025. Courtesy of Naval Air Systems Command via DVIDS. [Usage information](https://www.dvidshub.net/about/copyright).
 
+![The measured long axis turns from about 23° clockwise at frame 850 to 40° counterclockwise at 950.](../../../images/patch-axes.svg)
+
+*Each solid line shows the [five-picture median angle](../results/axis.csv) of the patch relative to the image horizontal. The line length stays fixed to isolate the turn.*
+
 The [WMV measured here](../source/GIMBAL.wmv) is a recording of a processed infrared display. It has 1,031 pictures at 640 × 480, nominally 30000/1001 frames per second. The original sensor frames are unavailable here. Other encodings can differ. [WMV archive](https://www.metabunk.org/attachments/2-gimbal-wmv.40582/) · [WMV file record](https://github.com/MickWest/Gimbal-IB6830-Attenuation/blob/207ec50b37659af2457e29f902be7fdbdc65c71e/PROVENANCE.md#L97).
 
 The WMV has 13,517,612 bytes. SHA-256 is `78a347be1bd12e28b26ca435d7bd30f4c746e20b34586d3ff1bd074a62e386cd`. See the [code](../scripts/measure.py) for the decoder command and window selections.

@@ -4,6 +4,10 @@
 
 **January 2015, probably at night off Jacksonville, Florida. The exact day and hour remain unresolved.** The [Department of Defense release](https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/) establishes the month. A Navy spokesman gave **January 21**. The best match to the crew’s wind remark among three evenings tested here is **January 24**. A [separate check of 30 evenings](data/gofast/evenings.csv) uses the [GFS model](GoFast.md#compare-three-evenings) at 7 p.m. EST and a height of 25,000 ft. The highest wind in the region that hour was 117.2 kt on January 24. The highest on any earlier January evening was 99.4 kt on January 7.
 
+![Regional evening maxima jump to 117.2 knots on January 24. Several later evenings also have strong winds.](images/january-winds.svg)
+
+*Each bar is the [highest modeled wind in the region](data/gofast/evenings.csv) at one hour that day. The aircraft could have been elsewhere in the region or flown at another hour.*
+
 The distinction matters. A reconstruction can use the wind heard on the video, or it can estimate the wind from a date, time, altitude and position. Selecting the date because it fits the spoken wind and then using that day's weather to confirm the remark counts the same evidence twice.
 
 [Was GoFast on the same flight?](GoFast.md) · [The Navy records](#what-the-navy-records-say) · [The dates](#why-so-many-dates) · [The clocks](#two-clocks-two-intervals) · [The weather](#can-the-weather-date-the-flight) · [Reproduce the checks](#reproduce-the-checks)

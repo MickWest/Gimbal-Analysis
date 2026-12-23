@@ -4,6 +4,10 @@
 
 In the first few seconds the streaks almost follow the motion. For the 19 samples at frames 5, 10, …, 95, they average **17.28°** clockwise from image right. The cloud patches move at **17.94°** on average, traveling 6.31 pixels per frame. Bank plus pitch predicts **28.49°** for a horizontal layer. Could blur pull that prediction down to 17°?
 
+![Enlarged frame 50 cloud texture before and after marking two dark bands.](../../figures/cloud-50.png)
+
+*The arrows identify bands in one recorded picture. The experiment below starts with textures like this and adds a known amount of blur.*
+
 The test turns each cloud texture to the angle predicted for that frame, then simulates uniform motion blur along its measured direction of travel. The table gives mean recovered directions. The last column adds about two frames’ worth of travel as a stress test. The actual exposure is unknown.
 
 | Texture and planted direction | No added blur | 6 px | 12.6 px |

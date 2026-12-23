@@ -4,6 +4,10 @@
 
 **Draft · 22 December 2026.** Both horizontal reversals can fall in the proposed image turns. The timing does not establish a radar match. The calculations reproduced. A numerical convention changed after review. The author's personal rerun and an outside check remain open.
 
+![A simulated source keeps moving while a nearby reconstruction gives two zero crossings. Straightening the observer’s route removes them.](../Studies/Reconstruction/figures/pair-control.png)
+
+*This is a control with a known simulated flight. Compare its speed in the upper panel with the apparent reversals in the lower panel.*
+
 The question comes from Peings’s [example](https://x.com/The_Cholla/status/2135476107541438935), [qualification about minima](https://x.com/The_Cholla/status/2135486261804638695) and [two-zero proposal](https://x.com/The_Cholla/status/2135507451994640516). The [response](../Studies/Reconstruction/timing/docs/TwoStops.md) preserves the last post and addresses all three. The [Figure 7 issue](https://github.com/ypeings/Gimbal-UAP/issues/1) concerns the labeling of means in the original example. It is separate from this test.
 
 ## Scope and responsibility

@@ -4,6 +4,10 @@
 
 Ryan Graves described an apparent pause and reversal on a top-down display before the 2022 reconstructions. He later attributed the proposed climb to analysis he saw online. His early accounts give no numerical prediction for the bend in the stitched cloud panorama, sometimes called the Katana.
 
+![The still closest to the 2021 presentation image shows the infrared patch between the gates, with clouds below.](../../../images/frame-514.png)
+
+*This [Navy frame](../../../Claims/Graves.md) matches the still on Graves’s 2021 slide about proximity. A still can identify a moment in the recording. A climb requires a change of height over time.*
+
 The crew’s range estimate and the reported reversal give us reasons to test nearby paths. Counting Graves’s later description of a climb as independent confirmation of the reconstruction would use the same evidence twice.
 
 [Source table](../results/graves-timeline.csv) · [Figure 6 movie and the colored tracks](Figure6.md) · [Speed timing](../timing/docs/Model.md)

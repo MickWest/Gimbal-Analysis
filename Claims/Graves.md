@@ -6,6 +6,10 @@
 
 [Slide 10 of Ryan Graves’s August 2021 AIAA presentation](https://www.youtube.com/watch?v=8R34a9_sRKQ&t=1129s) reads **“While stern converting the object and within 10nm, we see the following”** directly above an infrared still. In the accompanying speech at 18:31–19:03, Graves describes another aircraft’s investigation, the debrief after landing and the image on screen. The numeric qualification appears on the slide. The [next slide](https://www.youtube.com/watch?v=8R34a9_sRKQ&t=1166s) describes the formation and apparent stop.
 
+![Navy frame 514 with the dark patch between the tracking gates and thin bands of cloud in the lower left.](../images/frame-514.png)
+
+*The nearest match to the still on slide 10, about 17.15 seconds into the [Navy recording](../Studies/Katana/PROVENANCE.md). The distance comes from the words on the slide. This frame has no legible target range.*
+
 **The still is from the released sequence.** At the original talk’s 18:49, compare [slide 10 in the talk](https://www.youtube.com/watch?v=8R34a9_sRKQ&t=1129s) with [the Navy recording](../Studies/Katana/source/GIMBAL.wmv). The wide crop and a separate cloud-only region both select zero-based WMV frame **514**, about **17.15 seconds** after the first picture. Adjacent frames are similar. The still is almost exactly at the movie’s midpoint. We do not know why it was chosen. The wording supplies a testimonial link between proximity and what is shown. The picture itself carries no legible range or closest-approach marker.
 
 **Distance and timing.** A natural reading places the filmed observation inside ten nautical miles. Describing it only as an approach at some point in the sortie loses this evidence. It is possible the still illustrates a longer intercept. Neither reading locates the minimum at that still, at the final tilt or anywhere else in the excerpt. A separation of 9 [NM](README.md#terms-in-the-tests) halfway through the excerpt could coexist with a minimum earlier, during the excerpt or afterward.

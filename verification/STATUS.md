@@ -4,6 +4,10 @@
 
 **Draft · Both endpoint displacements reproduced.** The same 8,179 cloud matches give a difference of **399.50 pixels** between two ways of leveling the pictures. The smaller drop can even change sign under modest changes to the assumed angles. Neither result alone establishes a camera tilt or a target range.
 
+![The two panorama constructions end 441.7 and 42.2 pixels below their respective starting levels.](../Claims/data/TiltPanorama.png)
+
+*Read from right to left and compare the two endpoints. The extra marker at 20 seconds illustrates the [timing question](../Claims/Tilt.md). The review below covers the endpoint comparison.*
+
 **22 December 2026 · Tested commit `f85c0d8c50b23296adef509cd5e144338e5b0096`.** Mick West arranged both checks. Two fresh OpenAI Codex agents (GPT-6) worked in separate clean checkouts without the earlier conversation or each other’s reports. Both saw the expected result and recorded criteria before testing. A third Codex agent coordinated and reran the checks. One human organizer, no human reviewers. The author’s own rerun remains undocumented. This status covers the endpoint comparison only.
 
 ## Reproduction from the recording

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" role="img" aria-labelledby="title desc">
+<title id="title">One step, two ways to level the image</title><desc id="desc">Frame center relative to the clouds, from orientation_paths.csv. Equal scales.</desc>
+<rect width="100%" height="100%" fill="#f5f9fa"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="25.0" y="39.0" fill="#132f40" font-size="26" font-weight="700" text-anchor="start">One step, two ways to level the image</text>
+<text x="25.0" y="72.0" fill="#425e71" font-size="20" font-weight="400" text-anchor="start">Frames 0 to 5   ·   Equal scales on both axes</text>
+<path d="M80.00 111.00 L720.00 111.00" stroke="#425e71" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="721.0" y="97.0" fill="#132f40" font-size="20" font-weight="700" text-anchor="middle">Start</text>
+<path d="M720.00 111.00 L125.23 220.08" stroke="#ab4314" stroke-width="5"/>
+<path d="M125.23 111.00 L125.23 220.08" stroke="#ab4314" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="125.23" cy="220.08" r="6" fill="#ab4314"/>
+<text x="100.0" y="245.0" fill="#ab4314" font-size="21" font-weight="700" text-anchor="start">Bank plus pitch   ·   6.06 px down</text>
+<path d="M720.00 111.00 L120.08 123.95" stroke="#006e68" stroke-width="5"/>
+<path d="M120.08 111.00 L120.08 123.95" stroke="#006e68" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="120.08" cy="123.95" r="6" fill="#006e68"/>
+<text x="100.0" y="101.0" fill="#006e68" font-size="21" font-weight="700" text-anchor="start">Projected aircraft up   ·   0.72 px down</text>
+<circle cx="720.00" cy="111.00" r="7" fill="#132f40"/>
+</g></svg>

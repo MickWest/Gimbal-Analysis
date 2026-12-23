@@ -4,6 +4,10 @@
 
 A feature has a velocity in the image. A streak has an axis. The assumed horizon has another axis. Even a perfectly level camera can record clouds moving obliquely. The comparisons below quantify how well the axes line up with the motion. We never use an assumed horizontal direction to choose matches.
 
+[![Cloud motion arrows in frame 50 and lines marking the streak direction and proposed horizons.](../../figures/cloud-tracking.png)](../../../../Media/README.md#tracking-the-clouds)
+
+*Follow the turquoise arrows as the cloud features move. Compare their directions with the slopes estimated from individual frames.*
+
 ## Single pictures and the third panorama
 
 [streaks.py](../../scripts/streaks.py) checks all 207 sampled orientations from [the gradient estimator](../rotation/NOTES.md#measure-streaks-in-one-frame-at-a-time). It applies the negative of each observed slope and fits translations to the original 8,179 matches. This differs from free registration, where rotations and translations are both fitted to the matches. All treatments keep the original center, scale, solver and weights. The streak test assumes the bands themselves are level and therefore has no independent horizontal reference.

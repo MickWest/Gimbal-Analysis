@@ -4,6 +4,10 @@
 
 Two alternative measurements use the [same recording](../source/GIMBAL.wmv). **Both new estimates place the midpoint of the third late rotation at frame 892.** The early change is smaller and depends more on how we measure the patch.
 
+![The midpoint of the long rotation falls at 891 for the main measurement and at 892 for both alternatives.](../../../images/rotation-checks.svg)
+
+*Changing the selected pixels shifts the halfway point by one frame. The end of the turn varies more.*
+
 | Measurement | Early change | Bright only | Dark only, early | Third change | Third rotation at 10%, 50%, 90% |
 |---|---:|---:|---:|---:|---:|
 | Main result | +3.46° | +2.27° | +1.25° | −65.22° | 868, 891, 925 |

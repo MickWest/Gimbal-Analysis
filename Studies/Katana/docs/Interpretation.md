@@ -6,6 +6,10 @@ When a cloud rises in the picture, how far has the camera tilted down? Two thing
 
 The examples below test the argument based on the **0.361°** drop from bank plus pitch. A [second way to level each frame](Rotation.md) gives **0.035°** with the same matches. Both values describe motion relative to the clouds.
 
+![At frame 600 the center has dropped 432 pixels with bank plus pitch and 50 pixels with projected aircraft up.](../../../Claims/data/TiltPanorama.png)
+
+*Read both strips from right to left. The orange and turquoise lines trace the centers of the frames. The dashed lines mark their starting heights. [Check the timing](../../../Claims/Tilt.md).*
+
 ## Two operations anyone can compare
 
 **Turn the finished panorama.** The clouds still line up. Each frame center stays the same distance from the line joining the two ends. But the strip is over 4,000 pixels long. Even a small tilt can move the far end up or down by tens of pixels.

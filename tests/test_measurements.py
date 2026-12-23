@@ -4,6 +4,8 @@ from hashlib import sha256
 import json
 from pathlib import Path
 from statistics import fmean, median
+import subprocess
+import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,6 +17,9 @@ def rows(name):
 
 
 class Measurements(unittest.TestCase):
+    def test_intro_figures_match_saved_results(self):
+        subprocess.run([sys.executable, "-B", str(ROOT / "scripts/intro_figures.py")], check=True)
+
     def test_gofast_windows(self):
         table = json.loads((ROOT/"Claims/data/controller/gofast_windows.json").read_bytes())
         self.assertEqual(table["direction_tolerance_deg"], 30)

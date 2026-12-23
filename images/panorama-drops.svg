@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="289" viewBox="0 0 800 289" role="img" aria-labelledby="title desc">
+<title id="title">Apparent drop by leveling method</title><desc id="desc">Frame center against clouds   ·   Frames 0–1030   ·   0.35° per 428 px</desc>
+<rect width="100%" height="100%" fill="#f5f9fa"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="25.0" y="39.0" fill="#132f40" font-size="26" font-weight="700" text-anchor="start">Apparent drop by leveling method</text>
+<text x="25.0" y="72.0" fill="#425e71" font-size="20" font-weight="400" text-anchor="start">Frame center against clouds   ·   Frames 0–1030   ·   0.35° per 428 px</text>
+<path d="M270.00 88.00 L270.00 272.00" stroke="#425e71" stroke-width="2"/>
+<text x="25.0" y="117.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Bank plus pitch</text>
+<path d="M270.00 110.00 L667.33 110.00" stroke="#ab4314" stroke-width="20"/>
+<text x="681.3" y="117.0" fill="#ab4314" font-size="21" font-weight="700" text-anchor="start">0.361°</text>
+<text x="25.0" y="165.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Bank alone</text>
+<path d="M270.00 158.00 L522.08 158.00" stroke="#295895" stroke-width="20"/>
+<text x="536.1" y="165.0" fill="#295895" font-size="21" font-weight="700" text-anchor="start">0.229°</text>
+<text x="25.0" y="213.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Cloud streaks</text>
+<path d="M270.00 206.00 L346.00 206.00" stroke="#425e71" stroke-width="20"/>
+<text x="360.0" y="213.0" fill="#425e71" font-size="21" font-weight="700" text-anchor="start">0.069°</text>
+<text x="25.0" y="261.0" fill="#132f40" font-size="20" font-weight="400" text-anchor="start">Projected aircraft up</text>
+<path d="M270.00 254.00 L307.96 254.00" stroke="#006e68" stroke-width="20"/>
+<text x="322.0" y="261.0" fill="#006e68" font-size="21" font-weight="700" text-anchor="start">0.035°</text>
+</g></svg>

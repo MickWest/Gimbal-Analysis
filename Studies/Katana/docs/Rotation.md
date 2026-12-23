@@ -6,6 +6,10 @@ Imagine turning a print on your desk. One way to align the clouds calls for almo
 
 The **0.36° drop** measures something else. It describes how far the center of the view appears to move down across the clouds. Change the rule for leveling the pictures and the drop falls from 0.361° to 0.035°. A second tracker gives nearly the same split.
 
+![Relative turns from frame zero, measured streak direction against two predicted horizons, and the resulting apparent drops](../figures/rotation.png)
+
+*Top, the rotations after subtracting the first value in each series. Middle, the gray dots come from individual images. A predicted horizon slopes the opposite way to the rotation that would level it. Bottom, frame-center displacement relative to the clouds from the start, assuming 0.35° across 428 px, positive downward. [Plotting code](../scripts/rotation_figure.py)*
+
 ## What each method measures
 
 | Method | What determines the turn? | First frame | Last frame | Change | Apparent drop |
@@ -17,10 +21,6 @@ The **0.36° drop** measures something else. It describes how far the center of 
 Clockwise rotations applied to each picture are positive. All three use the same 8,179 matches. For the last two rows, each rule sets the rotations before we refit the positions. Both use the same baseline pitch, direction readings and scale. [Original fits](../results/summary.json) · [New fits](../results/orientation.json) · [Frame table](../results/orientation.csv).
 
 Compare the **changes** in the first two rows. We set the first angle of the free fit to zero, so the similar final angles hide a difference of **−29.94° − (−4.34°) ≈ −25.60°**.
-
-![Relative turns from frame zero, measured streak direction against two predicted horizons, and the resulting apparent drops](../figures/rotation.png)
-
-*Top, the rotations after subtracting the first value in each series. Middle, the gray dots come from individual images. A predicted horizon slopes the opposite way to the rotation that would level it. Bottom, frame-center displacement relative to the clouds from the start, assuming 0.35° across 428 px, positive downward.* [Plotting code](../scripts/rotation_figure.py)
 
 ## Why the two leveling rules differ
 
