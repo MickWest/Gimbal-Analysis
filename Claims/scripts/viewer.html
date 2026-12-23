@@ -37,28 +37,29 @@ header{padding:1rem 4vw}header nav{font-size:.91rem}button{min-height:2.6rem}}
 </style></head>
 <body>
 <header><strong>Gimbal · Claim reader</strong><nav aria-label="Investigation">
-<a href="README.md">Overview</a><a id="index" href="Claims.md">All claims</a>
+<a href="README.md">Overview</a><a id="index" href="Claims.md">All entries</a>
 <a id="methods" href="Methods.md">Methods</a><a id="passages" href="Passages.md">Passages</a>
 <a href="Reproduce.md">Reproduce</a></nav></header>
-<noscript>Open the <a href="Claims.md">text index</a> for all 94 claims and sources.</noscript>
-<main><aside aria-label="Find a claim">
-<label>Search claims and tests<input id="q" type="search" placeholder="Try C38, range or glare"></label>
+<noscript>Open the <a href="Claims.md">text index</a> for all 94 presentation entries.</noscript>
+<main><aside aria-label="Find an entry">
+<label>Search entries and tests<input id="q" type="search" placeholder="Try C38, range or glare"></label>
 <div class="filters"><label>Subject<select id="category"><option value="">All subjects</option></select></label>
 <button id="clear">Clear</button></div>
-<div id="count" role="status"></div><nav id="list" aria-label="Matching claims"></nav>
+<div id="count" role="status"></div><nav id="list" aria-label="Matching entries"></nav>
 </aside>
 <div>
-<p class="intro">This index maps 94 arguments to proposed checks. It does not assign an outcome to every claim.
+<p class="intro">The 94 entries cover 65 claims, 19 slide or quotation details, 9 items of cited evidence and 1 qualification.
+The 13 claims discussed in <a href="Outcomes.md">Outcomes</a> link to their discussions.
 See the <a href="Findings.md">findings</a> and <a href="FrameTiming.md">the timing test for C38</a>.</p>
-<p class="intro">These entries paraphrase claims in <a href="https://www.youtube.com/watch?v=hk_cuDp3pY4">Marik von Rennenkampff’s presentation</a>,
-its slides, quotations and description. Each test suggests how to check a claim.
+<p class="intro">These entries paraphrase material in <a href="https://www.youtube.com/watch?v=hk_cuDp3pY4">Marik von Rennenkampff’s presentation</a>,
+its slides, quotations and description. Each entry suggests a check.
 Some tests require additional records. Times refer to the presentation.</p>
 <p id="nomatch" hidden>No matches. Try a different term or clear the filters.</p>
 <article id="article" tabindex="-1">
-<nav id="move" aria-label="Move between claims"><button id="back">← Previous</button>
-<button id="forward">Next →</button><a id="link">Claim link</a><a id="plain">Text entry</a></nav>
+<nav id="move" aria-label="Move between entries"><button id="back">← Previous</button>
+<button id="forward">Next →</button><a id="link">Entry link</a><a id="plain">Text entry</a></nav>
 <div id="tag"></div><h1 id="title"></h1>
-<h2>How to test the claim</h2><p id="check"></p>
+<h2>Proposed check</h2><p id="check"></p>
 <p class="links"><a id="method">Method and data</a><a id="external" target="_blank" rel="noopener">Watch on YouTube</a></p>
 <div id="related" class="links"></div>
 <h2>Slide times</h2><div id="slides"></div>
@@ -145,7 +146,7 @@ function filter(keep=true){
   const query=el('q').value.toLowerCase().trim(),category=el('category').value;
   filtered=rows.filter(r=>(!category||r.test===category)&&
     [r.id,r.chapter,r.claim,r.check,topics[r.test],...r.parts.map(p=>clock(p.start)),...r.stills.map(clock)].join(" ").toLowerCase().includes(query));
-  el('count').textContent=filtered.length+" of "+rows.length+" claims";
+  el('count').textContent=filtered.length+" of "+rows.length+" entries";
   el('list').replaceChildren();
   for(const r of filtered){
     const b=add(el('list'),'button','',()=>display(r,true));

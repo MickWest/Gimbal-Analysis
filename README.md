@@ -32,14 +32,15 @@ The competing explanation that West favors is that the camera tracked a distant 
 
 ## Testing the case for a nearby maneuver
 
-[The case for a nearby object](Claims/README.md) draws on crew accounts, image measurements and a proposed flight path. The [94 claims](Claims/Claims.md) follow Marik von Rennenkampff’s presentation. Each entry gives a way to check the argument. [What the tests establish](Claims/Findings.md) · [Interactive reader](Claims/Reader.html)
+[The case for a nearby object](Claims/README.md) draws on crew accounts, image measurements and a proposed flight path. The [94 presentation entries](Claims/Claims.md) cover 65 claims from Marik von Rennenkampff’s talk, 19 slide or quotation details, 9 items of cited evidence and 1 qualification. Each entry suggests a check. [What the tests establish](Claims/Findings.md) · [Interactive reader](Claims/Reader.html)
 
 See [what the evidence settles about reversal, downward pan and rotating glare](Claims/Outcomes.md).
 
-- [Did the rotation coincide with a reversal?](Claims/Outcomes.md#reversal-and-rotation) In the published example the ground track reverses about three seconds before the long turn. The motion through the air reverses about half a second after it. [One graph](Claims/FrameTiming.md) shows both.
+- [Did the rotation coincide with a reversal?](Claims/Outcomes.md#reversal-and-rotation) In the published example the ground track reverses about three seconds before the long turn. The air-relative component along the track reverses about half a second after the turn ends. [One graph](Claims/FrameTiming.md) shows both.
 - [Can a different path put two stops in two turns?](Studies/Reconstruction/timing/docs/TwoStops.md) Yes. Peings’s proposed sequence works for horizontal motion. A [simulated source](Studies/Reconstruction/timing/docs/TwoStops.md#can-the-match-occur-when-the-source-never-stops) that keeps moving also gives both apparent stops.
 - [What rises relative to the clouds?](Claims/RiseMeasurements.md) The dark patch rises about 2.6 pixels in the main comparison. An error of 1.5° in the level would cancel that. The aircraft symbol moves farther.
-- [Does the panorama show 0.4° of camera tilt?](Claims/Tilt.md) At 20 seconds the [same cloud matches](Claims/Tilt.md#where-is-the-frame-at-20-seconds) give 0.353° down with bank plus pitch and 0.041° with projected aircraft up. Early cloud streaks favor projected up if they trace horizontal.
+- [Does the panorama show 0.4° of camera tilt?](Claims/Tilt.md) At 20 seconds the [same cloud matches](Claims/Tilt.md#where-is-the-frame-at-20-seconds) give 0.353° down with bank plus pitch and 0.041° with projected aircraft up. If the cloud streaks are horizontal, projected up fits their direction better in [89 of the first 100 samples and 35 of the remaining 107](Studies/Katana/docs/CloudStreaks.md).
+- [Does the modeled area grow like the patch?](Claims/Range.md#how-do-the-area-changes-compare) The patch grows 8.85% in white-hot. Four turns with similar cloud errors predict −1.07% to +2.03% for a fixed disk. In black-hot the measured 4.02% falls within the predicted range of 1.15% to 5.26%. Glare can change the apparent area.
 - [Does glare survive the shape tests?](Claims/Glare.md) A fixed outline turning in place fails. Other optical models reproduce some of the changes and miss others.
 
 Watch all 19 demonstration videos in the [media catalog](Media/README.md). The five survey archives are still pending.
@@ -51,7 +52,7 @@ Start with the question that interests you. Each study has its own inputs, tests
 | Study | Question | Result so far |
 |---|---|---|
 | [Katana](Studies/Katana/README.md) | Does the cloud panorama require a downward pan? | The same cloud matches give a drop of 0.361° or 0.035° depending on how the images are leveled. |
-| [Reconstruction](Studies/Reconstruction/README.md) | Does the long rotation coincide with a vertical U-turn? | A nearby model slows during the rotation. The timing depends on how speed is averaged. The clouds alone cannot rank near against far, because objects at any distance on the same lines of sight give the same cloud motion. A turn starting at 32 nautical miles fits better than the survey’s own nearby reversals in all 45 comparisons. Those reversals followed a restrictive speed rule, and relaxing one limit leaves 40. |
+| [Reconstruction](Studies/Reconstruction/README.md) | Does the long rotation coincide with a vertical U-turn? | A nearby model slows during the rotation. The clouds alone cannot determine range. A 32 NM turn fits local cloud motion and the panorama better than nearby reversals in all 45 comparisons under the survey’s speed rule. Allowing a negative cubic term leaves 40 of 45, with 22 refits reporting no convergence. |
 | [Rotation](Studies/Rotation/README.md) | Do the pixels rule out rotating glare? | The long axis turns about 65° in the third change (64.4° to 66.5° across nine ways of selecting pixels). The measured angle alone cannot distinguish a rotating source from an optical effect. |
 | [IB6830 comparison](https://github.com/MickWest/Gimbal-IB6830-Attenuation/blob/207ec50b37659af2457e29f902be7fdbdc65c71e/README.md) | Was the air unusually favorable to seeing the known airliner? | Not overall, in this model. Clear air passed 15–23% of the signal on the airliner’s paths of 38–90 nautical miles and 39–51% on Gimbal paths of 32 nautical miles. The airliner’s paths were longer and lower. On equal paths, the air near the Chilean camera was slightly clearer than the Gimbal air tested. |
 
@@ -81,7 +82,7 @@ Start with the question that interests you. Each study has its own inputs, tests
 
 - **The recording** · [Evidence and frame numbers](Evidence.md) · [Date, time and winds](Date.md) · [GoFast and the possible shared flight](GoFast.md) · [Sources and credits](Sources.md)
 - **Ryan Graves’s account** · [What the range estimates refer to](Claims/Graves.md) · [Other possible encounter times](Claims/Range.md) · [When the climb entered the account](Studies/Reconstruction/docs/Graves.md) · [Statements and sources](Claims/GravesSources.md)
-- **The case for a nearby maneuver** · [Overview](Claims/README.md) · [94 claims](Claims/Claims.md) · [Passages by timestamp](Claims/Passages.md) · [Interactive reader](Claims/Reader.html) · [Findings](Claims/Findings.md) · [Which explanations survive?](Claims/Outcomes.md)
+- **The case for a nearby maneuver** · [Overview](Claims/README.md) · [94 presentation entries](Claims/Claims.md) · [Passages by timestamp](Claims/Passages.md) · [Interactive reader](Claims/Reader.html) · [Findings](Claims/Findings.md) · [Which explanations survive?](Claims/Outcomes.md)
 
 ### Camera tilt and the cloud panorama
 
@@ -129,6 +130,6 @@ Find the person who raised a point. **Select a question for our answer** or a na
 | [Yannick Peings](https://www.metabunk.org/posts/358630/) | [Would a real 0.35° downward pan remove the need for a climb?](Claims/Crosschecks.md#how-much-does-the-upturn-add) | It could remove the net gain at the assumed ranges. A late rise remains in both examples. |
 | [Ryan Graves](Claims/GravesSources.md#g25) | [How could a distant jet fit the reported approach to within 6–8 nautical miles?](Claims/Range.md#three-possible-histories) | The [crew account](Claims/Graves.md) weighs against a distant source. We lack a synchronized radar track linking the range to the image. |
 
-**Our follow-up to Peings** · [Can a straight, level jet give both apparent stops and match the observed cloud motion?](Claims/CloudStops.md) The apparent stops persist with fixed leveling. The close cloud fit used six roll corrections fitted to the motion being tested.
+**Our follow-up to Peings** · [Can a straight, level jet give both apparent stops and match the observed cloud motion?](Claims/CloudStops.md) We chose the example and nearby range after examining the timing. The apparent stops persist with fixed leveling. The close cloud fit used six roll corrections fitted to the motion being tested.
 
-[Raise a challenge](Verification.md#report-a-correction) · [How we respond](Responses.md) · [All 94 presentation claims](Claims/Claims.md) · [Back to the site map](#site-map)
+[Raise a challenge](Verification.md#report-a-correction) · [How we respond](Responses.md) · [All 94 presentation entries](Claims/Claims.md) · [Back to the site map](#site-map)

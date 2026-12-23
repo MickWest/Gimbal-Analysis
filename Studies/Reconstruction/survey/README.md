@@ -25,7 +25,13 @@ The wider search finds good cloud-motion and Katana matches for several level-fl
 | Turning, initially 32 NM | 1.68 pixels | 4.51 pixels |
 | Stop/reversal with climb, initially 8 NM | 2.98 pixels | 26.56 pixels |
 
-Lower error is better, but these examples use different winds, calibration settings and trajectory assumptions. Their fitted camera corrections are not measured hardware behavior. The 32 NM turning fit reached its numerical budget. A nautical mile is 1.852 kilometres; these distances are at the start, not necessarily closest approach.
+Lower error is better. The turning examples use different winds and fields of view and each fits six roll corrections. The 32 NM turning fit reached its evaluation limit. A nautical mile is 1.852 kilometres. The distances in this table are initial ranges.
+
+## Which comparisons depend on the speed rule?
+
+In the initial survey, **level turns** at 32 NM had lower local and panorama errors than level turns at 8 NM in 14 of 15 settings. Only two pairs had two successful fits clear of parameter limits. The 32 NM turn won on both measures in one of them.
+
+Against **nearby reversals**, the 32 NM turns had lower errors on both measures in 45 of 45 comparisons. The survey required a nonnegative cubic term in the reversal speed. Allowing negative values left 40 of 45. The solver reported no convergence in 22 refits. [Compare the motion rules and solver results](report.md#what-changes-when-the-speed-rule-changes).
 
 ## Why the Katana does not settle the question by itself
 

@@ -2,9 +2,9 @@
 
 # Read the investigation and watch the comparisons
 
-Start with the [site map](README.md#site-map), [challenges and answers](README.md#challenges-and-answers) or [94 presentation claims](Claims/Claims.md). On GitHub the Markdown pages link directly to the studies. For each demonstration the [media catalog](Media/README.md) gives a still, duration and exact file fingerprint. On GitHub, smaller videos appear beside the argument and larger videos have YouTube links. Use the catalog links if an embedded player is unavailable.
+Start with the [site map](README.md#site-map), [challenges and answers](README.md#challenges-and-answers) or [94 presentation entries](Claims/Claims.md). On GitHub the Markdown pages link directly to the studies. For each demonstration the [media catalog](Media/README.md) gives a still, duration and exact file fingerprint. On GitHub, smaller videos appear beside the argument and larger videos have YouTube links. Use the catalog links if an embedded player is unavailable.
 
-The [interactive claim reader](Claims/Reader.html) runs in a browser. Download the repository and open `Claims/Reader.html` to search 94 claims, select slide times and jump to the presentation. The YouTube links open at the relevant passage. For offline playback you can select your own local copy of the same presentation. Its timing must match. No file is sent to a server by the file picker.
+The [interactive claim reader](Claims/Reader.html) runs in a browser. Download the repository and open `Claims/Reader.html` to search 94 presentation entries, select slide times and jump to the presentation. The YouTube links open at the relevant passage. For offline playback you can select your own local copy of the same presentation. Its timing must match. No file is sent to a server by the file picker.
 
 ## Build the reading site
 

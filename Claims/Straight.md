@@ -31,7 +31,7 @@ The target has no fitted turn, acceleration, stop, climb or change of heading. I
 
 ## How much does calibration matter?
 
-The reference for every row is the same measured track. Only the prediction changes. Each pair below gives the RMS position error on the 1,031 frames.
+Every row gives the RMS error against the same 1,031 patch positions under projected up. Only the prediction changes. The [panorama comparison](Tilt.md#can-a-distant-flight-give-the-same-apparent-drop) uses 207 frame centers under bank plus pitch.
 
 | Run | Horizontal | Vertical | What was allowed |
 |---|---:|---:|---|

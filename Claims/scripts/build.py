@@ -35,6 +35,15 @@ TIMING = [
 ]
 
 
+# Keep these destinations in sync with the IDs discussed in Outcomes.md.
+OUTCOMES = {
+    **dict.fromkeys(("C27", "C38"), "Outcomes.md#reversal-and-rotation"),
+    **dict.fromkeys(("C18", "C19", "C29"), "Outcomes.md#downward-pan"),
+    **dict.fromkeys(("C04", "C39", "C40", "C42", "C43", "C49", "C50"), "Outcomes.md#rotating-glare"),
+    "C60": "Outcomes.md",
+}
+
+
 def clock(t):
     return "%02d:%02d" % divmod(int(t), 60)
 
@@ -91,6 +100,8 @@ def entry(row):
                      f"[Cues {part['cues']}](Passages.md#q{part['first']})")
     slides = " · ".join(f"[{clock(s)}]({VIDEO}&t={s}s)" for s in row["stills"])
     methods = [("Method and data", "Methods.md#" + row["test"].lower()), ("Reader", "Reader.html#" + key)]
+    if key in OUTCOMES:
+        methods.insert(0, ("Discussed in Outcomes", OUTCOMES[key]))
     if key == "C38":
         methods.extend(TIMING)
     if key == "D01":
@@ -119,11 +130,12 @@ def generate(inputs):
         return f"[{key}](Claims.md#{key.lower()})"
 
     index = [
-        "# The 94 claims in viewing order", "",
-        "This index maps 94 arguments to proposed checks. It does not assign an outcome to every claim. "
-        "[Outcomes](Outcomes.md) discusses 13 of them. The others are proposed checks, some still to be run. "
+        "# The 94 presentation entries in viewing order", "",
+        "The 94 entries cover 65 claims, 19 slide or quotation details, 9 items of cited evidence and 1 qualification. "
+        "Each of the 13 claims discussed in [Outcomes](Outcomes.md) links to its discussion. "
+        "Other entries propose checks, some still to be run. "
         "See [findings](Findings.md) for measured results and [the timing test for C38](FrameTiming.md) for one example.", "",
-        f"Each bold statement paraphrases a claim from [Marik von Rennenkampff’s presentation]({VIDEO}), "
+        f"Each bold statement paraphrases material from [Marik von Rennenkampff’s presentation]({VIDEO}), "
         "its slides, quoted sources or description. Each test identifies "
         "a way to check the statement. Some tests require additional records.", "",
         "[Open the reader](Reader.html) · [Methods](Methods.md) · [Passage index](Passages.md) · "
@@ -137,7 +149,7 @@ def generate(inputs):
         f"Each time opens [the presentation]({VIDEO}) near the start of a passage. "
         "The summaries paraphrase claims. Check who is speaking and listen to the complete passage before quoting it. "
         "Excerpts of West speaking partly overlap cues 287–291 and 410–417.", "",
-        "[All claims](Claims.md) · [Reader](Reader.html) · [Cue times](source/times.csv) · "
+        "[All entries](Claims.md) · [Reader](Reader.html) · [Cue times](source/times.csv) · "
         "[Cue to claim mapping](source/coverage.csv) · [Sources](Methods.md#record)", "",
     ]
     summaries = {row["id"]: row["claim"] for row in rows}
@@ -179,12 +191,16 @@ def generate(inputs):
     for test, sources in SOURCES.items():
         urls = [s[3:] if s.startswith("../") else "data/" + s for s in sources]
         refs.append(template(test, [(Path(s).name, s) for s in urls]))
-    refs.append(template("C38", TIMING))
     # Text is placed in the DOM as text nodes, with links emitted separately.
     for row in rows:
         check_links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", row["check"])
+        key = row["id"]
+        if key in OUTCOMES:
+            check_links.insert(0, ("Discussed in Outcomes", OUTCOMES[key]))
+        if key == "C38":
+            check_links.extend(TIMING)
         if check_links:
-            refs.append(template(row["id"], check_links))
+            refs.append(template(key, check_links))
             row["check"] = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", row["check"])
     data = json.dumps(rows, ensure_ascii=False).replace("<", r"\u003c")
     html = (read("scripts/viewer.html").replace("__REFERENCES__", "\n".join(refs))
@@ -216,7 +232,7 @@ def main():
             (root/name).write_bytes(data)
         elif (root/name).read_bytes() != data:
             raise SystemExit("Changed reading file " + name)
-    print(f"{'Regenerated' if args.write else 'Verified'} 94 claims, 515 cue timings and 69 slide times.")
+    print(f"{'Regenerated' if args.write else 'Verified'} 94 presentation entries, 515 cue timings and 69 slide times.")
 
 
 if __name__ == "__main__":

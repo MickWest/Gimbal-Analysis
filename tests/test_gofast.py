@@ -1,5 +1,6 @@
 """Recheck the comparison without original video, report downloads or a network."""
 import csv
+import math
 from pathlib import Path
 import sys
 import unittest
@@ -46,6 +47,21 @@ class GoFast(unittest.TestCase):
         self.assertEqual([round(r[7],1) for r in obs if r[1][-5:]=='19:00'
                           and int(r[1][8:10]) in (20,21,24)],[43.1,40.7,27.3])
 
+    def test_same_sounding_at_two_levels(self):
+        # January 21 at 7 p.m. EST is nominally January 22, 00 UTC.
+        levels = [tuple(map(int, r[2:])) for r in g.read_rows('levels.csv')
+                  if r[0] == '2015-01-22T00Z']
+        height_wind = g.polar(g.wind_at(levels, 25000))[0]
+        pressure_wind = g.polar(g.wind_at(levels, 25010, 'pressure'))[0]
+        self.assertEqual((round(height_wind, 3), round(pressure_wind, 3)), (61.409, 67.434))
+        sounding = dates.read('station')['2015-01-22']
+        self.assertAlmostEqual(dates.sounding(sounding, dates.PRESSURE)[0], pressure_wind)
+        target_pa = 100 * dates.PRESSURE
+        p1, h1, *_ = max(row for row in levels if row[0] <= target_pa)
+        p2, h2, *_ = min(row for row in levels if row[0] >= target_pa)
+        fraction = math.log(target_pa / p1) / math.log(p2 / p1)
+        self.assertEqual(round(h1 + fraction * (h2 - h1)), 7865)
+
     def test_vectors(self):
         self.assertAlmostEqual(g.uv(10,270)[0],10)
         self.assertAlmostEqual(g.uv(10,0)[1],-10)
@@ -81,7 +97,13 @@ class GoFast(unittest.TestCase):
         # Between the ship's reported departure on January 8 and the file stamp, the next best is January 18.
         window=sorted((r for r in rows if '2015-01-08'<=r[0][:10]<='2015-01-24'),key=lambda r:r[10])
         self.assertEqual([(r[0][5:10],round(r[10],1)) for r in window[:2]],[('01-24',9.3),('01-18',16.6)])
-        self.assertEqual(round(max(r[11] for r in rows if r[0]<'2015-01-24')),99)
+        # Date.md compares the maximum speed in the region, not the best wind pair.
+        earlier = max(rows[:23], key=lambda r: r[11])
+        self.assertEqual((earlier[0], earlier[11]), ('2015-01-07 19:00', 99.4402))
+        self.assertEqual((rows[23][0], rows[23][11]), ('2015-01-24 19:00', 117.1803))
+        date_page = (g.DATA.parents[1] / 'Date.md').read_text()
+        for row in (earlier, rows[23]):
+            self.assertIn(f"{row[11]:.1f} kt on January {int(row[0][8:10])}", date_page)
 
     def test_horizontal_resolution(self):
         rows=list(model.mesh())

@@ -2,7 +2,7 @@
 
 # When was Gimbal recorded?
 
-**January 2015, probably at night off Jacksonville, Florida. The exact day and hour remain unresolved.** The [Department of Defense release](https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/) establishes the month. A Navy spokesman gave **January 21**. The best match to the crew’s wind remark among three evenings tested here is **January 24**. In a [wider check at 7 p.m.](data/gofast/evenings.csv) with another weather model, no earlier January evening exceeds 99 kt at 25,000 ft in the same area. January 24 reaches 117 kt. These are different kinds of evidence.
+**January 2015, probably at night off Jacksonville, Florida. The exact day and hour remain unresolved.** The [Department of Defense release](https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/) establishes the month. A Navy spokesman gave **January 21**. The best match to the crew’s wind remark among three evenings tested here is **January 24**. A [separate check of 30 evenings](data/gofast/evenings.csv) uses the [GFS model](GoFast.md#compare-three-evenings) at 7 p.m. EST and a height of 25,000 ft. The highest wind in the region that hour was 117.2 kt on January 24. The highest on any earlier January evening was 99.4 kt on January 7.
 
 The distinction matters. A reconstruction can use the wind heard on the video, or it can estimate the wind from a date, time, altitude and position. Selecting the date because it fits the spoken wind and then using that day's weather to confirm the remark counts the same evidence twice.
 
@@ -87,15 +87,17 @@ We counted **2,449** rows in the [2026 high-wind table](https://www.metabunk.org
 
 ### A like-for-like wind check
 
-We tested the same four hourly samples, 6, 7, 8 and 9 p.m. EST (23, 00, 01 and 02 UTC), on each candidate evening. The four offshore sites come from the [attenuation study](https://github.com/MickWest/Gimbal-IB6830-Attenuation/blob/207ec50b37659af2457e29f902be7fdbdc65c71e/scripts/common.py#L198-L224). The wider box tests how much the answer changes if the location is free to vary. **All winds below are in knots.**
+The table compares the Jacksonville balloon sounding with ERA5 winds at 6, 7, 8 and 9 p.m. EST (23, 00, 01 and 02 UTC) on each candidate evening. Both calculations use the pressure corresponding to the displayed 25,010 ft, about **375.845 hPa**. The four offshore sites come from the [attenuation study](https://github.com/MickWest/Gimbal-IB6830-Attenuation/blob/207ec50b37659af2457e29f902be7fdbdc65c71e/scripts/common.py#L198-L224). The wider box tests how much the answer changes if the location is free to vary. **All winds below are in knots.**
 
-| January evening, EST | Jacksonville balloon near 7 p.m. | Four offshore sites, range | Highest wind in wider box | Samples over 120 in box |
+| January evening, EST | Jacksonville balloon near 7 p.m. | ERA5 range at four offshore sites | ERA5 maximum in wider box | Samples over 120 in box |
 |---|---:|---:|---:|---:|
 | 20 | 60.4 | 42.0–66.4 | 69.3 | 0 of 1,156 |
 | 21 | 67.4 | 59.3–68.1 | 75.4 | 0 of 1,156 |
 | 24 | 111.1 | 74.1–110.6 | 122.7 | 47 of 1,156 |
 
-We treated the displayed 25,010 ft as standard pressure altitude, about **375.845 hPa**. For comparison, using 400 hPa gives **zero** samples above 120 kt on January 24. At 350 hPa it gives **267**. The 47 above 120 at the display level come from **252–261° true**. The fastest is on the northern edge of our box, at 32° N, 77.5° W at 6 p.m. At [one point discussed on the forum](https://www.metabunk.org/posts/361425/), 31° N, 76° W, the four values are 100.7, 103.1, 107.8 and 108.8 kt.
+Interpolating the January 21 balloon winds to 375.845 hPa gives **67.4 kt**. The [GoFast comparison](GoFast.md#a-check-from-jacksonville) gives **61 kt** from the same sounding at a lower height.
+
+The choice of altitude matters offshore too. Using 400 hPa gives **zero** samples above 120 kt on January 24. At 350 hPa it gives **267**. The 47 above 120 at the display level come from **252–261° true**. The fastest is on the northern edge of our box, at 32° N, 77.5° W at 6 p.m. At [one point discussed on the forum](https://www.metabunk.org/posts/361425/), 31° N, 76° W, the four values are 100.7, 103.1, 107.8 and 108.8 kt.
 
 The comparison box runs from 28° to 32° N and 80° to 76° W on a quarter-degree grid, 289 points at four hours. The samples are spatially and temporally correlated. **47 out of 1,156 is not a probability of the flight date.** We interpolated east and north wind components bilinearly to the four sites, then linearly in log pressure between 350 and 400 hPa before calculating speed. [Sites, wind components and regional results](data/dates/winds.json)
 

@@ -35,7 +35,31 @@ From the Claims folder run `python3 scripts/range_check.py` then `cmp out/range_
 
 **How much adjustment does the cloud fit require?** For both converged 8 versus 32 NM pairs away from parameter limits, each fit has 14 active parameters, including six smooth roll corrections. In the nominal pair the largest absolute extra roll is 8.55° at 8 NM and 1.56° at 32 NM. For the other pair it is 8.73° and 2.62°. The distant examples need less correction to the assumed camera orientation. This is a fitted quantity. Its importance depends on independent calibration of the instrument.
 
-## Does the best cloud example predict growth?
+## How do the area changes compare?
+
+**The patch grew more during white-hot than any of the four modeled disks.** During black-hot, one prediction is above the measurement and three are below. Compare each part of the recording separately. The camera switches polarity between them.
+
+For each picture, use the [patch area at half contrast](data/gimbal_blob.csv). Within each polarity, compare the medians of the first and last 30 successful measurements. Use exactly the same pictures for the modeled disk. The table gives the percentage change from the first median to the last.
+
+| Measurement or 32 NM turn | White-hot, WMV 2–31 to 341–370 | Black-hot, WMV 375–404 to 1001–1030 | Local cloud RMS, px | Panorama RMS, px |
+|---|---:|---:|---:|---:|
+| Measured patch | +8.85% | +4.02% | — | — |
+| [Nominal](data/growth/cells/nominal_r32_turn_smooth6/Scene.json) | −1.07% | +1.15% | 1.8313 | 33.81 |
+| [Zero wind](data/growth/cells/zerowind_r32_turn_smooth6/Scene.json) | +0.34% | +3.41% | 1.8281 | 26.65 |
+| [Wind and camera setting 1](data/growth/cells/matchedlhs01_r32_turn_smooth6/Scene.json) | +2.03% | +5.26% | 1.8283 | 15.53 |
+| [Wind and camera setting 2](data/growth/cells/matchedlhs02_r32_turn_smooth6/Scene.json) | +0.02% | +1.98% | 1.8292 | 27.89 |
+
+![Area changes on matched pictures. All four disks fall short of the white-hot measurement. The black-hot predictions span the measurement.](data/growth.svg)
+
+**Why these four?** The [nominal 32 NM turn](../Studies/Reconstruction/survey/report.md) has the smallest local cloud error among 90 nominal fits. It ranks fourth among [all 450 initial fits](data/survey.csv). The other three rows include every fit with a lower local error. They also have lower panorama errors. All four allow six fitted camera roll corrections. We selected the paths by cloud error and kept their fitted parameters fixed for the area calculation.
+
+The disk represents a resolved surface of fixed size, facing backward along the modeled air heading. Its projected area depends on viewing angle and distance. The measured patch also depends on glare, clipping and image processing. [A separate mask calculation](Crosschecks.md#does-size-track-the-predicted-distance) gives about 14.7% growth across the polarity change using an assumed conversion between the two display modes. That is a different test. None of these measurements alone rules out a distant aircraft.
+
+[Matched changes](data/growth.csv) · [Calculation](scripts/growth.py) · [Reproduce from the four saved scenes](Reproduce.md#compare-growth-within-each-polarity)
+
+## What changes between the first and last pictures?
+
+The following calculation uses the two endpoints of the whole recording. A change between those endpoints cannot be compared directly with a measurement over white-hot alone.
 
 Test cloud motion and aspect on the same path. Apply the identical projected rear-disk calculation to the actual simulated endpoints. Assume a horizontal normal along the air heading and a fixed resolved disk. Projected angular area scales with the cosine of the viewing angle divided by the squared distance. These are the nominal runs with six fitted roll corrections unless specified otherwise.
 
@@ -46,7 +70,7 @@ Test cloud motion and aspect on the same path. Apply the identical projected rea
 | 32 NM | 32.80 NM | −0.011% | 1.83 px |
 | 32 NM, bank plus pitch | 32.74 NM | +7.50% | 6.40 px |
 
-The nominal fit with 1.83 px error predicts almost no change. The earlier example with +7.50% predicts the right sign at the cost of much larger cloud error. The 8 NM turn in this comparison also recedes and does poorly on this test. It differs from the 8 NM closing reversal in the paper. These are checks on a geometric assumption. They do not model extracted thermal area, image polarity changes, radiance or saturation, and they provide no aircraft identification.
+The nominal 32 NM disk changes by only −0.011% between endpoints. The 32 NM example with bank plus pitch grows by 7.50% and has much larger local cloud error. The 8 NM turning example recedes, unlike the paper’s 8 NM closing reversal.
 
 [Six endpoint records with original scene hashes](data/turn-endpoints.json) · [Results including the other interior pair](data/aspect.csv) · [Calculation](scripts/aspect.py)
 

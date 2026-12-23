@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 446" width="1040" height="446">
+<title>Change in area over the same pictures for the measurement and four disk models</title>
+<rect width="1040" height="446" fill="#fbfcfe"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#12283b">
+<text x="24.00" y="37" font-size="27" font-weight="700" text-anchor="start">How much did the area change?</text>
+<text x="24.00" y="65" font-size="18" font-weight="400" text-anchor="start">Each comparison uses the first and last 30 successful measurements in that display mode.</text>
+<rect x="12" y="123" width="1016" height="55" fill="#e9f1fa"/>
+<text x="24.00" y="157" font-size="18" font-weight="700" text-anchor="start">Measured patch</text>
+<text x="24.00" y="211" font-size="18" font-weight="400" text-anchor="start">Nominal disk</text>
+<text x="24.00" y="265" font-size="18" font-weight="400" text-anchor="start">Zero wind</text>
+<text x="24.00" y="319" font-size="18" font-weight="400" text-anchor="start">Wind and camera 1</text>
+<text x="24.00" y="373" font-size="18" font-weight="400" text-anchor="start">Wind and camera 2</text>
+<text x="298.00" y="106" font-size="21" font-weight="700" text-anchor="start">White-hot</text>
+<path d="M248 122 V393" stroke="#d4dee7"/>
+<text x="248.00" y="420" font-size="16" font-weight="400" text-anchor="middle">−2%</text>
+<path d="M298 122 V393" stroke="#617484"/>
+<text x="298.00" y="420" font-size="16" font-weight="400" text-anchor="middle">0%</text>
+<path d="M348 122 V393" stroke="#d4dee7"/>
+<text x="348.00" y="420" font-size="16" font-weight="400" text-anchor="middle">2%</text>
+<path d="M398 122 V393" stroke="#d4dee7"/>
+<text x="398.00" y="420" font-size="16" font-weight="400" text-anchor="middle">4%</text>
+<path d="M448 122 V393" stroke="#d4dee7"/>
+<text x="448.00" y="420" font-size="16" font-weight="400" text-anchor="middle">6%</text>
+<path d="M498 122 V393" stroke="#d4dee7"/>
+<text x="498.00" y="420" font-size="16" font-weight="400" text-anchor="middle">8%</text>
+<path d="M548 122 V393" stroke="#d4dee7"/>
+<text x="548.00" y="420" font-size="16" font-weight="400" text-anchor="middle">10%</text>
+<path d="M298 150 H519.31" stroke="#155594" stroke-width="6"/>
+<circle cx="519.31" cy="150" r="6" fill="#155594"/>
+<text x="531.31" y="156" font-size="18" font-weight="700" text-anchor="start">+8.85%</text>
+<path d="M298 204 H271.19" stroke="#09766c" stroke-width="6"/>
+<circle cx="271.19" cy="204" r="6" fill="#09766c"/>
+<text x="259.19" y="210" font-size="18" font-weight="700" text-anchor="end">−1.07%</text>
+<path d="M298 258 H306.55" stroke="#09766c" stroke-width="6"/>
+<circle cx="306.55" cy="258" r="6" fill="#09766c"/>
+<text x="318.55" y="264" font-size="18" font-weight="700" text-anchor="start">+0.34%</text>
+<path d="M298 312 H348.70" stroke="#09766c" stroke-width="6"/>
+<circle cx="348.70" cy="312" r="6" fill="#09766c"/>
+<text x="360.70" y="318" font-size="18" font-weight="700" text-anchor="start">+2.03%</text>
+<path d="M298 366 H298.51" stroke="#09766c" stroke-width="6"/>
+<circle cx="298.51" cy="366" r="6" fill="#09766c"/>
+<text x="310.51" y="372" font-size="18" font-weight="700" text-anchor="start">+0.02%</text>
+<text x="706.00" y="106" font-size="21" font-weight="700" text-anchor="start">Black-hot</text>
+<path d="M656 122 V393" stroke="#d4dee7"/>
+<text x="656.00" y="420" font-size="16" font-weight="400" text-anchor="middle">−2%</text>
+<path d="M706 122 V393" stroke="#617484"/>
+<text x="706.00" y="420" font-size="16" font-weight="400" text-anchor="middle">0%</text>
+<path d="M756 122 V393" stroke="#d4dee7"/>
+<text x="756.00" y="420" font-size="16" font-weight="400" text-anchor="middle">2%</text>
+<path d="M806 122 V393" stroke="#d4dee7"/>
+<text x="806.00" y="420" font-size="16" font-weight="400" text-anchor="middle">4%</text>
+<path d="M856 122 V393" stroke="#d4dee7"/>
+<text x="856.00" y="420" font-size="16" font-weight="400" text-anchor="middle">6%</text>
+<path d="M906 122 V393" stroke="#d4dee7"/>
+<text x="906.00" y="420" font-size="16" font-weight="400" text-anchor="middle">8%</text>
+<path d="M956 122 V393" stroke="#d4dee7"/>
+<text x="956.00" y="420" font-size="16" font-weight="400" text-anchor="middle">10%</text>
+<path d="M706 150 H806.47" stroke="#155594" stroke-width="6"/>
+<circle cx="806.47" cy="150" r="6" fill="#155594"/>
+<text x="818.47" y="156" font-size="18" font-weight="700" text-anchor="start">+4.02%</text>
+<path d="M706 204 H734.73" stroke="#09766c" stroke-width="6"/>
+<circle cx="734.73" cy="204" r="6" fill="#09766c"/>
+<text x="746.73" y="210" font-size="18" font-weight="700" text-anchor="start">+1.15%</text>
+<path d="M706 258 H791.33" stroke="#09766c" stroke-width="6"/>
+<circle cx="791.33" cy="258" r="6" fill="#09766c"/>
+<text x="803.33" y="264" font-size="18" font-weight="700" text-anchor="start">+3.41%</text>
+<path d="M706 312 H837.41" stroke="#09766c" stroke-width="6"/>
+<circle cx="837.41" cy="312" r="6" fill="#09766c"/>
+<text x="849.41" y="318" font-size="18" font-weight="700" text-anchor="start">+5.26%</text>
+<path d="M706 366 H755.57" stroke="#09766c" stroke-width="6"/>
+<circle cx="755.57" cy="366" r="6" fill="#09766c"/>
+<text x="767.57" y="372" font-size="18" font-weight="700" text-anchor="start">+1.98%</text>
+</g>
+</svg>

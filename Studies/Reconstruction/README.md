@@ -47,7 +47,9 @@ Wind can move an object over the ground even when it barely moves through the ai
 
 Centering the lowest average **ground speed** moves its marker from 711 to 751. The first reversed ground interval starts at 771 and ends at 781. The program prints the end label.
 
-**How much does the chosen path matter?** With a different wind direction and track angle, another 8 nautical mile path ends at nearly the same range but changes from upwind to downwind at 881. It also reverses three times over the ground. The [48 settings](timing/docs/Sensitivity.md) show how selecting a path after seeing the rotation could produce a timing match.
+**How much does the chosen path matter?** With a different wind direction and track angle, another 8 nautical mile path ends at nearly the same range but changes from upwind to downwind at 881. It also reverses three times over the ground.
+
+Of the [48 settings](timing/docs/Sensitivity.md#what-the-other-cases-show), 32 reduce the range by 10–20%. During labels 861–920, air-relative velocity changes sign along the prescribed track in **15 of 32** settings. Ground velocity along that line changes sign in **none**. Only six of the 15 have a single such air-relative change over the whole track. The upwind component changes sign during this band in 12 of 32 settings. The midpoint of the slowest ten-frame airspeed interval falls there in 13 of 32. Selecting a path or a definition after seeing the rotation can produce a timing match.
 
 [How the averaging works](timing/docs/Model.md) · [How the rotation was measured](docs/Verify.md#the-image-clock) · [What changes with the assumptions](timing/docs/Sensitivity.md)
 
@@ -70,21 +72,31 @@ Within each of the 15 combinations of camera and environment, the turn starting 
 
 Each error column gives the median of 15 root-mean-square errors per path, one per setting, before the [18 refinements](survey/results/joint/Results.csv). Smaller values mean a closer fit. All distances are initial ranges. One nautical mile is 1.852 km.
 
-**The type of motion matters as well as distance.** At 8 NM the turn fits both measures better than the reversal in 12 of 15 settings. The median panorama error at 20 NM is slightly smaller than at 32 NM.
+**What changes if we hold distance fixed?** The turn has lower errors than the reversal on both measures in 12 of 15 settings at 8 NM and 13 of 15 at 32 NM. The reversal has two more adjustable parameters than the turn.
 
-Each 32 NM turn appears in three comparisons. Both errors use the same clouds. [All 45 reversal fits](results/comparison.json) reach a parameter limit, including 11 at the limit for stop time. None of the 15 turns at 32 NM reach a parameter limit, but four run out of solver evaluations. The reversal has two more free parameters than the turn and still fits worse at 32 NM on both measures in 13 of 15 settings.
+**What if we keep the same kind of motion?** Comparing [level turns at a prescribed airspeed](../../Claims/Crosschecks.md#same-motion-at-different-distances), the 32 NM turn has lower errors than the 8 NM turn on both measures in 14 of 15 settings. That becomes 9 of 10 when both solvers report success and 1 of 2 when we also exclude fits touching a parameter limit. The median panorama error at 20 NM is slightly smaller than at 32 NM.
+
+Each 32 NM turn appears in three of the 45 comparisons with nearby reversals. Both errors use the same clouds. [All 45 reversal fits](results/comparison.json) reach a parameter limit, including 11 at the limit for stop time. None of the 15 turns at 32 NM reach a parameter limit, but four run out of solver evaluations.
 
 ### The scores cannot rank distance
 
 The predicted cloud motion depends only on the directions to the object. Its distance along each line of sight drops out. Take the [refined 32 NM turn](survey/results/joint/Results.csv), which has a local error of 1.683 pixels. Put another object on the same lines of sight, starting at 8 NM and ending at 5.25. It follows a straight track over the ground at 184 knots, reverses once at 30 seconds and leaves at 35 knots, with a peak of 0.57 g along the track and a climb of about 630 ft. Its local error is also **1.683 pixels**. The [saved run](results/same_rays.json) gives both. That scene has no wind. We picked the track for its low acceleration, with the reversal limited to 20–32 seconds. It shows what the scores can tell apart. It is no proposal for what happened.
 
-The survey’s reversals fit worse because of their speed rule. They move at −a(t−s) − b(t−s)³ along a straight ground track, where s is the time of the stop and b cannot be negative. The deceleration is therefore weakest at the stop. The example above brakes hardest near its stop. In 36 of the 45 reversal fits, and all six refined ones, b ends at its limit of zero.
-
-**Relaxing that one limit changes the count from 45 to 40.** We refitted all 45 reversals with b allowed down to −0.025 m/s⁴ and changed nothing else. At 8 NM the median local error falls from 3.63 to 3.43 pixels and the median panorama error from 180 to 93. The 32 NM turn still fits better on both measures in 15 of 15 settings at 4 NM, 14 at 6 NM and 11 at 8 NM. In the five exceptions the reversal follows local cloud motion more closely and the turn still follows the panorama better. All five use bank plus pitch for the camera. [Refitted pairs](results/relaxed_reversals.csv) · [How to repeat](docs/Verify.md#relax-the-speed-limit)
-
-What separates near from far is the motion we are willing to accept. Turns held to a prescribed airspeed and height fit better at 32 NM than at 8 NM. After refinement, turns starting at 12, 20 and 32 NM have local errors of 1.79, 1.70 and 1.68 pixels and panorama errors of 4.0, 3.0 and 4.5. The scores give no odds for a distance.
-
 From this study’s folder, with [NumPy installed](requirements.txt), run `python3 scripts/same_rays.py` then `cmp out/same_rays.json results/same_rays.json`.
+
+### How much does the speed rule matter?
+
+The survey models signed speed along a straight ground track as −a(t−s) − b(t−s)³. Here s is the time of the stop. The cubic coefficient b must be zero or positive, so braking is weakest at the stop or constant throughout the approach. The example above brakes hardest near its stop. In 36 of the 45 reversal fits and all six refined reversals, b lies at or near its lower limit of zero.
+
+**Relaxing that one limit changes the count from 45 to 40.** We refitted all 45 reversals with b allowed down to −0.025 m/s⁴ and kept the same starting guesses and evaluation budget. The smallest fitted value was −0.005304 m/s⁴. No fit reached the new lower limit. Negative values allow stronger braking near the stop. They can also permit additional sign changes, so this comparison scores cloud errors without requiring exactly one reversal. At 8 NM the median local error falls from 3.63 to 3.43 pixels and the median panorama error from 180 to 93. The 32 NM turn still fits better on both measures in 15 of 15 settings at 4 NM, 14 at 6 NM and 11 at 8 NM. In the five exceptions the reversal follows local cloud motion more closely and the turn still follows the panorama better. All five use bank plus pitch for the camera.
+
+**How stable is 40 of 45?** In 22 refits the solver reached 60 evaluations without reporting success. These include four of the five exceptions. Among the 19 pairs where both solvers reported success, the turn had lower errors on both measures in 18. This restriction changes the sample. Three refits increased the quantity the solver tries to minimize by more than 10%, even though the original solutions were still available. Keeping the lower of the two values for each reversal leaves the count at 40. A more thorough search could change it.
+
+[Refitted pairs and solver results](results/relaxed_reversals.csv) · [How to repeat and check the scores](docs/Verify.md#relax-the-speed-limit)
+
+### How close are the refined turns?
+
+After [joint refinement](survey/report.md#fitting-local-motion-and-the-katana-together), turns starting at 12, 20 and 32 NM have local errors of 1.79, 1.70 and 1.68 pixels and panorama errors of 4.0, 3.0 and 4.5. All three use six fitted roll corrections. The 12 NM fit uses a 0.387° field of view and different winds. The 20 and 32 NM fits use 0.350° and zero wind. Both exhausted their 100 evaluations. The scores describe fits under different assumptions and give no odds for a distance.
 
 [Matched pairs](results/pairs.csv) · [All fits](survey/results/survey/Results.csv) · [Methods](survey/METHODS.md) · [What each observation constrains](survey/OBSERVATIONS.md)
 

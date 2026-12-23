@@ -1,8 +1,8 @@
-# The 94 claims in viewing order
+# The 94 presentation entries in viewing order
 
-This index maps 94 arguments to proposed checks. It does not assign an outcome to every claim. [Outcomes](Outcomes.md) discusses 13 of them. The others are proposed checks, some still to be run. See [findings](Findings.md) for measured results and [the timing test for C38](FrameTiming.md) for one example.
+The 94 entries cover 65 claims, 19 slide or quotation details, 9 items of cited evidence and 1 qualification. Each of the 13 claims discussed in [Outcomes](Outcomes.md) links to its discussion. Other entries propose checks, some still to be run. See [findings](Findings.md) for measured results and [the timing test for C38](FrameTiming.md) for one example.
 
-Each bold statement paraphrases a claim from [Marik von Rennenkampff’s presentation](https://www.youtube.com/watch?v=hk_cuDp3pY4), its slides, quoted sources or description. Each test identifies a way to check the statement. Some tests require additional records.
+Each bold statement paraphrases material from [Marik von Rennenkampff’s presentation](https://www.youtube.com/watch?v=hk_cuDp3pY4), its slides, quoted sources or description. Each test identifies a way to check the statement. Some tests require additional records.
 
 [Open the reader](Reader.html) · [Methods](Methods.md) · [Passage index](Passages.md) · [Claims table](source/claims.psv) · [Overview](README.md)
 
@@ -56,7 +56,7 @@ Slide times · [00:08](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=8s) · [14:
 
 Slide times · [00:36](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=36s) · [21:22](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=1282s)
 
-[Method and data](Methods.md#joint) · [Reader](Reader.html#C04)
+[Discussed in Outcomes](Outcomes.md#rotating-glare) · [Method and data](Methods.md#joint) · [Reader](Reader.html#C04)
 
 ## 00:34 · Overview
 
@@ -82,7 +82,7 @@ Slide times · [01:22](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=82s) · [01
 
 Slide times · [15:59](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=959s) · [16:49](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=1009s)
 
-[Method and data](Methods.md#joint) · [Reader](Reader.html#C50)
+[Discussed in Outcomes](Outcomes.md#rotating-glare) · [Method and data](Methods.md#joint) · [Reader](Reader.html#C50)
 
 ## 01:30 · The "Distant Jet" Theory
 
@@ -328,7 +328,7 @@ Slide times · [04:55](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=295s) · [1
 
 Slide times · [04:55](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=295s) · [05:27](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=327s)
 
-[Method and data](Methods.md#pan) · [Reader](Reader.html#C18)
+[Discussed in Outcomes](Outcomes.md#downward-pan) · [Method and data](Methods.md#pan) · [Reader](Reader.html#C18)
 
 ### C19
 
@@ -340,7 +340,7 @@ Slide times · [04:55](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=295s) · [0
 
 Slide times · [04:55](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=295s) · [08:41](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=521s)
 
-[Method and data](Methods.md#geometry) · [Reader](Reader.html#C19)
+[Discussed in Outcomes](Outcomes.md#downward-pan) · [Method and data](Methods.md#geometry) · [Reader](Reader.html#C19)
 
 ### C20
 
@@ -450,7 +450,7 @@ Slide times · [07:20](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=440s)
 
 Slide times · [07:20](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=440s) · [07:42](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=462s) · [09:04](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=544s)
 
-[Method and data](Methods.md#track) · [Reader](Reader.html#C27)
+[Discussed in Outcomes](Outcomes.md#reversal-and-rotation) · [Method and data](Methods.md#track) · [Reader](Reader.html#C27)
 
 ## 07:26 · 3D Flight Path Reconstructions
 
@@ -476,7 +476,7 @@ Slide times · [07:42](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=462s) · [0
 
 Slide times · [07:42](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=462s) · [08:16](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=496s) · [09:25](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=565s)
 
-[Method and data](Methods.md#geometry) · [Reader](Reader.html#C29)
+[Discussed in Outcomes](Outcomes.md#downward-pan) · [Method and data](Methods.md#geometry) · [Reader](Reader.html#C29)
 
 ### C30
 
@@ -660,7 +660,7 @@ Slide times · [11:35](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=695s) · [1
 
 Slide times · [11:35](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=695s) · [11:44](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=704s) · [11:52](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=712s)
 
-[Method and data](Methods.md#track) · [Reader](Reader.html#C38) · [Timing graph](FrameTiming.md) · [Figure 7 calculation](../Studies/Reconstruction/README.md#1-when-does-the-turn-happen) · [Image measurements](../Studies/Rotation/README.md)
+[Discussed in Outcomes](Outcomes.md#reversal-and-rotation) · [Method and data](Methods.md#track) · [Reader](Reader.html#C38) · [Timing graph](FrameTiming.md) · [Figure 7 calculation](../Studies/Reconstruction/README.md#1-when-does-the-turn-happen) · [Image measurements](../Studies/Rotation/README.md)
 
 ## 11:53 · The "Rotating Glare" Theory
 
@@ -674,7 +674,7 @@ Slide times · [11:35](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=695s) · [1
 
 Slide times · [11:44](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=704s)
 
-[Method and data](Methods.md#joint) · [Reader](Reader.html#C39)
+[Discussed in Outcomes](Outcomes.md#rotating-glare) · [Method and data](Methods.md#joint) · [Reader](Reader.html#C39)
 
 ### C40
 
@@ -686,7 +686,7 @@ Slide times · [11:44](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=704s)
 
 Slide times · [12:35](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=755s) · [12:43](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=763s)
 
-[Method and data](Methods.md#axis) · [Reader](Reader.html#C40)
+[Discussed in Outcomes](Outcomes.md#rotating-glare) · [Method and data](Methods.md#axis) · [Reader](Reader.html#C40)
 
 ### V11
 
@@ -736,7 +736,7 @@ Slide times · [13:02](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=782s) · [1
 
 Slide times · [13:02](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=782s) · [13:17](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=797s) · [13:30](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=810s)
 
-[Method and data](Methods.md#axis) · [Reader](Reader.html#C42)
+[Discussed in Outcomes](Outcomes.md#rotating-glare) · [Method and data](Methods.md#axis) · [Reader](Reader.html#C42)
 
 ### C43
 
@@ -748,7 +748,7 @@ Slide times · [13:02](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=782s) · [1
 
 Slide times · [13:17](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=797s) · [13:30](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=810s)
 
-[Method and data](Methods.md#axis) · [Reader](Reader.html#C43)
+[Discussed in Outcomes](Outcomes.md#rotating-glare) · [Method and data](Methods.md#axis) · [Reader](Reader.html#C43)
 
 ### C44
 
@@ -808,7 +808,7 @@ Slide times · [14:21](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=861s)
 
 Slide times · [14:21](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=861s) · [15:19](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=919s) · [15:59](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=959s)
 
-[Method and data](Methods.md#optics) · [Reader](Reader.html#C49)
+[Discussed in Outcomes](Outcomes.md#rotating-glare) · [Method and data](Methods.md#optics) · [Reader](Reader.html#C49)
 
 ### C47
 
@@ -1100,7 +1100,7 @@ Slide times · [19:44](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=1184s)
 
 Slide times · [20:00](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=1200s) · [20:46](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=1246s) · [21:22](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=1282s)
 
-[Method and data](Methods.md#joint) · [Reader](Reader.html#C60)
+[Discussed in Outcomes](Outcomes.md) · [Method and data](Methods.md#joint) · [Reader](Reader.html#C60)
 
 ### V18
 

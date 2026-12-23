@@ -24,6 +24,21 @@ The first checks the listed files, recomputes ten outputs under `out/` and compa
 - The 103 finite samples in the curved example begin at model label 11. `figure6-height.csv` also supplies the intended initial horizontal distance at label 1. For mapping across sources, keep seconds of Marik’s film, zero-based WMV pictures, model labels and controller-specific field measurements separate.
 - Verify quotations and speaker identity against the source recording. A statement of range does not establish that a synchronized measurement is available.
 
+## Compare growth within each polarity
+
+From `Claims/`, run the following with Python 3.11. The [program](scripts/growth.py) needs only the standard library. It prints the [matched area changes](data/growth.csv) and checks both the table and [chart](data/growth.svg) without changing files.
+
+```sh
+python3 scripts/growth.py --check
+```
+
+1. Rank [the initial survey fits](data/survey.csv) by local cloud error across all matches. Keep the lowest nominal fit and every fit with a smaller error. Check the four included scene files against the byte counts and SHA-256 hashes in the [original survey inventory](../Studies/Reconstruction/survey/results/survey/RecordManifest.json). No survey archives are needed for this calculation.
+2. Use the saved target positions. Integrate the observer motion from airspeed, bank and wind using the [survey equations](../Studies/Reconstruction/survey/code/engine/joint_validation.py). Keep the initial repeated pictures on the survey clock. Check all 207 saved observer positions for each path to within one micrometre.
+3. For each of the 1,031 pictures use the [same disk model as the endpoint test](scripts/aspect.py). Divide the cosine of the viewing angle by squared range. The constant area factor cancels in the ratio.
+4. Use the first and last 30 successful [half-contrast areas](data/gimbal_blob.csv) in each polarity. On these same zero-based WMV frames calculate 100 × (last median / first median − 1) for the patch and each disk. [Compare the results and limitations](Range.md#how-do-the-area-changes-compare).
+
+To regenerate the outputs, redirect `python3 scripts/growth.py` to a new CSV file or `python3 scripts/growth.py --svg` to a new SVG file. The calculation uses the saved tracks and patch measurements. It does not repeat the cloud fits or decode the WMV.
+
 ## Check the two figure measurements
 
 The tables below are inputs to the analysis. They let you check the arithmetic without obtaining two exact screenshots. They cannot establish whether the screenshots accurately represent the original scenes.

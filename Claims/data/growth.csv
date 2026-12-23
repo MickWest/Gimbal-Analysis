@@ -1,0 +1,11 @@
+polarity,source,first_wmv,last_wmv,change_pct
+white-hot,measured,2-31,341-370,8.85246
+white-hot,nominal_r32_turn_smooth6,2-31,341-370,-1.07242
+white-hot,zerowind_r32_turn_smooth6,2-31,341-370,0.34190
+white-hot,matchedlhs01_r32_turn_smooth6,2-31,341-370,2.02810
+white-hot,matchedlhs02_r32_turn_smooth6,2-31,341-370,0.02038
+black-hot,measured,375-404,1001-1030,4.01891
+black-hot,nominal_r32_turn_smooth6,375-404,1001-1030,1.14904
+black-hot,zerowind_r32_turn_smooth6,375-404,1001-1030,3.41330
+black-hot,matchedlhs01_r32_turn_smooth6,375-404,1001-1030,5.25640
+black-hot,matchedlhs02_r32_turn_smooth6,375-404,1001-1030,1.98287

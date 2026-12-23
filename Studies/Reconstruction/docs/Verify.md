@@ -106,4 +106,27 @@ For a correction, give the file version, table row or frame, and the first place
 
 The survey keeps the cubic term of the reversal’s speed at zero or above. To repeat the [45 refits](../results/relaxed_reversals.csv) without that rule, work in a copy of the `survey` folder with its own environment. In `code/survey_api.py` set the lower limits of the four reversal parameters to `[.05, 15, -.025, 0]`. Follow the [survey instructions](../survey/REPRODUCE.md) to prepare a protocol in a new output folder, then run `code/fit_survey.py --cell NAME` for each name in the `reversal` column. An AI reviewer and the coordinating agent ran this separately and got identical scores. Neither run changes the published survey.
 
+To check the saved comparison without fitting, run these two commands from the repository root with Python 3.11.
+
+```sh
+python3 -m unittest discover -s tests -p test_reconstruction_counts.py
+python3 -m unittest discover -s tests -p test_headlines.py
+```
+
+To check a fresh fit, open `cells/NAME/Result.json` in your new output directory. For the matching `reversal` in the [refit table](../results/relaxed_reversals.csv), compare the following fields. The solver tries two starting guesses. The table records the selected result.
+
+| Field in Result.json | Column in refit table |
+|---|---|
+| `all_local_rms_px` | `refit_reversal_local_px` |
+| `geometry_path_rms_px` | `refit_reversal_path_px` |
+| `solver_success` | `refit_solver_success` |
+| `nfev` | `refit_nfev` |
+| `objective` | `refit_objective` |
+
+For `refit_cubic_mps4`, find `cubic_speed_coefficient_mps4` in `Scene.json` under `fit_parameter_names` and use the same position in `fit_parameters`. The [solver](../survey/code/engine/joint_validation.py) counts evaluations in `nfev`. Check the success flag separately. One refit met a stopping condition at evaluation 60. Another 22 reached 60 without meeting one.
+
+**Did a larger search space give a better fit?** Match the original [survey table](../survey/results/survey/Results.csv) by `cell` and compare `refit_objective` with `objective`. Lower is better. The [objective](../survey/code/engine/near_problem.py) combines several terms including training cloud errors and display residuals. The panorama error is scored separately. The original parameters remain feasible, yet three selected objectives increased by 10.55%, 10.80% and 48.94%. The last solver reported success. Two other increases were below one part per million.
+
+Keeping the lower objective in each pair of original and relaxed fits still gives 40 of 45 wins for the turn on both errors. This selection check uses existing rows. A stronger search would keep the original solution as a candidate, add a run starting there, increase the evaluation limit and check whether the comparison changes.
+
 The survey allows stops from **15 to 34 seconds**. A note saved inside its scene files says 20–32 seconds. The [program](../survey/code/survey_api.py) and the [saved results](../survey/results/survey/Results.csv) use the wider range.

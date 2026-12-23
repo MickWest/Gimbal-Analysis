@@ -58,6 +58,22 @@ These plots answer different questions. A configuration can fit small local move
 
 Each dot represents one tested configuration. The horizontal spread of dots is only to keep them visible; it is not distance uncertainty. These alternatives show how changing assumptions can move or broaden an apparent best-fitting range.
 
+## What changes when the speed rule changes?
+
+The [initial survey scores](results/survey/Results.csv) allow three comparisons. Hold the camera and environmental settings fixed in each pair. Count a win only if both the local motion error and the whole panorama error are lower.
+
+| Which path has both errors lower? | Settings |
+|---|---:|
+| 8 NM level turn versus 8 NM reversal | 12 of 15 |
+| 32 NM level turn versus 32 NM reversal | 13 of 15 |
+| 32 NM level turn versus 8 NM level turn | 14 of 15 |
+
+The [level-turn comparison](../../../Claims/Crosschecks.md#same-motion-at-different-distances) uses the same motion rule at both ranges. Requiring two successful fits reduces the last row to 9 of 10. Excluding fits at parameter limits as well leaves 1 of 2. Each pair uses one recording.
+
+The [45 pairs](../results/pairs.csv) comparing a 32 NM turn with 4, 6 and 8 NM reversals change both range and motion. Each turn enters three pairs. It wins on both measures in all 45 under the original speed rule. That rule requires a nonnegative cubic coefficient, so the object brakes least strongly at the stop. Allowing the coefficient to go negative lets the object brake harder near the stop.
+
+In the [refits](../results/relaxed_reversals.csv), the 32 NM turn wins on both measures in 40 of 45 pairs and on panorama error in all 45. The solver reported no convergence in 22 refits, including four of the five where the reversal fit local motion better. Restricting the comparison to pairs with two successful fits gives 18 of 19. [Details and limits](../README.md#how-much-does-the-speed-rule-matter) · [How to repeat](../docs/Verify.md#relax-the-speed-limit)
+
 ## Fitting local motion and the Katana together
 
 The second stage deliberately tries to improve both. For each motion family at 6, 8, 12, 20, 32 and 50 nautical miles, it starts from the best admissible training-objective result at that family and range. It then fits all cloud matches and adds an explicit whole-path penalty.
@@ -74,9 +90,9 @@ Each table entry below is **local motion RMS / whole Katana path RMS**, in sourc
 | 50 NM | 8.86 / 149.9 | 3.24 / 53.4 | 3.53 / 45.9 |
 
 
-The broader search changes the earlier near-versus-far comparison. A **20 NM straight path** reaches about **1.69 pixels of local error and 7.97 pixels of whole-path error**. Turning paths at **12, 20 and 32 NM** all produce small errors in these two cloud-derived measures. That is a set of conditional constructions, not a uniquely identified distance.
+[Turning paths at 12, 20 and 32 NM](results/joint/Results.csv) all have small errors. All three use six fitted camera roll corrections. The 12 NM turn uses a 0.387° field of view and different winds from the 20 and 32 NM turns, which use 0.350°, 340 knots and zero winds. Both zero-wind turns reached the evaluation limit. Similar scores under different assumptions leave the distance open.
 
-The assumptions differ materially. The 20 NM straight example uses a field of view of about 0.302°, a prescribed target airspeed of about 182 knots and substantial winds. The 20 NM turning example uses the nominal 0.350° field of view, 340 knots and zero winds. The best stopping-family example also starts at 20 NM, with another setting: about 0.387° field of view and different winds. It stops horizontally around 25.1 seconds and climbs about 82 metres. These settings are not recovered weather or independently measured calibration.
+A **20 NM straight path** reaches about **1.69 pixels of local error and 7.97 pixels of whole-path error**. It uses a 0.302° field of view, a prescribed target airspeed of about 182 knots and substantial winds. The best stopping example also starts at 20 NM, with a 0.387° field of view and different winds. It stops horizontally around 25.1 seconds and climbs about 82 metres. These weather and camera settings are assumptions.
 
 The **6 and 8 NM stopping fits** have larger cloud and path errors. Both push the horizontal stop to about **34 seconds**, the allowed upper time bound. They therefore do not demonstrate a well-constrained mid-clip reversal. Their late climbs are about 88 and 86 metres. The family can also suppress climbing entirely; the 32 and 50 NM stopping fits do so. This restricted family should not be mistaken for every nearby proposal.
 

@@ -60,7 +60,9 @@ class Headlines(unittest.TestCase):
         refits = rows(RECONSTRUCTION / "results/relaxed_reversals.csv")
         self.assertEqual({(r["reversal"], r["turn"]) for r in refits},
                          {(r["reversal"], r["turn"]) for r in rows(RECONSTRUCTION / "results/pairs.csv")})
+        self.assertEqual(len(refits), 45)
         wins = {}
+        failed = failed_exceptions = both = both_wins = 0
         for r in refits:
             for key, name in zip(SCORES, ("local", "path")):
                 self.assertEqual(float(r[f"published_reversal_{name}_px"]), float(fits[r["reversal"]][key]))
@@ -70,13 +72,30 @@ class Headlines(unittest.TestCase):
             self.assertTrue(path)
             if not local:
                 self.assertTrue(r["reversal"].endswith("bankpitch"))
+            self.assertIn(r["refit_solver_success"], ("True", "False"))
+            if r["refit_solver_success"] == "False":
+                self.assertEqual(int(r["refit_nfev"]), 60)
+                failed += 1
+                failed_exceptions += not (local and path)
+            elif fits[r["turn"]]["solver_success"] == "True":
+                both += 1
+                both_wins += local and path
             distance = int(float(fits[r["reversal"]]["range_initial_nm"]))
             wins[distance] = wins.get(distance, 0) + (local and path)
+        self.assertEqual(wins, {4: 15, 6: 14, 8: 11})
+        self.assertEqual((sum(wins.values()), failed, failed_exceptions), (40, 22, 4))
+        self.assertEqual((both_wins, both), (18, 19))
         page = text("Studies/Reconstruction/README.md")
         self.assertIn(f"changes the count from {len(refits)} to {sum(wins.values())}.", page)
         self.assertIn(f"in {wins[4]} of 15 settings at 4 NM, {wins[6]} at 6 NM and {wins[8]} at 8 NM", page)
-        for name in ("README.md", "studies.json"):
-            self.assertIn(f"relaxing one limit leaves {sum(wins.values())}", text(name))
+        self.assertIn(f"In {failed} refits the solver reached 60 evaluations without reporting success", page)
+        self.assertIn(f"Among the {both} pairs where both solvers reported success, the turn had lower "
+                      f"errors on both measures in {both_wins}.", page)
+        summary = (f"Allowing a negative cubic term leaves {sum(wins.values())} of {len(refits)}, "
+                   f"with {failed} refits reporting no convergence.")
+        self.assertIn(summary, text("README.md"))
+        studies = json.loads((ROOT / "studies.json").read_text())
+        self.assertIn(summary, studies["Gimbal-Reconstruction"]["result"])
 
     def test_rotation(self):
         angles = {int(r["paper_label"]): float(r["angle_deg"])

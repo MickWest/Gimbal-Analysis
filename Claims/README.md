@@ -2,7 +2,7 @@
 
 [Marik von Rennenkampff](https://www.youtube.com/watch?v=hk_cuDp3pY4) argues that the object was nearby, climbed and reversed course as its image turned. With [projected leveling](#terms-in-the-tests), the dark patch rises [about 2.6 pixels against the clouds](RiseMeasurements.md) during the long rotation. The ring in the aircraft symbol rises about 7.5 pixels. The footage alone leaves the distance, the timing of any radar reversal and the cause of the rotation open.
 
-[Reversal, downward pan and glare](Outcomes.md) · [94 claims](Claims.md) · [Interactive reader](Reader.html) · [Findings](Findings.md) · [How to repeat the tests](Reproduce.md)
+[Reversal, downward pan and glare](Outcomes.md) · [94 presentation entries](Claims.md) · [Interactive reader](Reader.html) · [Findings](Findings.md) · [How to repeat the tests](Reproduce.md)
 
 ## Four questions
 

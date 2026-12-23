@@ -6,7 +6,9 @@ https://github.com/user-attachments/assets/0b7980bd-b532-4bf1-b588-4df2b30bf5ab
 
 https://github.com/user-attachments/assets/c41d6b77-751e-4a5d-b3ee-235177b9711d
 
-**Yes.** Start with a distant source moving straight and level. Use the observer’s curved route and force the source onto the nearby track plane used in Figure 6. The resulting apparent target climbs and doubles back. Straighten only the observer’s route between the same endpoints, recompute the rays to the same source, and the reversal disappears. This is a controlled demonstration. The synthetic rays differ measurably from the published ones.
+**Yes, on simulated sightlines that approximate those in Figure 6.** On the exact sampled directions, the best straight, level, constant-speed path misses by 117.2 m RMS. The paper assumes an elevation sequence that the video cannot establish on its own.
+
+Start with a distant source moving straight and level. Use the observer’s curved route and force the source onto the nearby track plane used in Figure 6. The resulting apparent target climbs and doubles back. Straighten only the observer’s route between the same endpoints, recompute the rays to the same source, and the reversal disappears. This control isolates the effect of the observer’s turn.
 
 ![Observer turn and two near reconstructions compared to the actual Figure 6 target](data/Coryat.png)
 

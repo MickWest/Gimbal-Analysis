@@ -4,7 +4,7 @@
 
 Start with a sentence you can test. Record the Git commit or save the exact page with its date. A video time, a picture number and a model label can refer to different instants. Include the convention you used. [How the clocks differ](Evidence.md#one-recording)
 
-The [full review](verification/FullReview.md) lists 25 problems found in this repository and how each was answered. The [Katana endpoint review](verification/STATUS.md) includes the reproduction from the recording, a challenge to the leveling rules and a cloud model that failed between the endpoints.
+The [internal review](verification/FullReview.md#what-changed) lists 25 findings and the coordinator’s responses. No second sign-off by the original reviewers is recorded. A [later audit by Muse](verification/FullReview.md#follow-up-audit-by-muse) examined the summaries and saved tables. The [Katana endpoint review](verification/STATUS.md) includes the reproduction from the recording, a challenge to the leveling rules and a cloud model that failed between the endpoints.
 
 The [two-stop review](verification/TwoStops.md) tests Peings’s proposed sequence on a different path. The short checks [recount the matches](tests/test_paired.py). For a full recalculation, use `python3 timing/scripts/paired.py --check` in `Studies/Reconstruction` with the [study environment](Studies/Reconstruction/timing/docs/TwoStopsMethods.md#repeat-offline).
 
@@ -14,7 +14,9 @@ Open the [modeled speeds](Studies/Reconstruction/timing/results/model.csv). The 
 
 ## Run the short checks
 
-From this repository’s root, use Python 3.11 and Git. Read the [checker](tools/verify.py) first. The commands below work without a network connection or additional Python packages.
+Use Python 3.11 from this repository’s root. Read the [checker](tools/verify.py) first. The commands below work without a network connection or additional Python packages.
+
+**The first command writes files.** It creates or replaces `pairs.csv` and `comparison.json` in `Studies/Reconstruction/out/` and [ten results](Claims/scripts/test.py) in `Claims/out/`. Use a disposable copy if you want to keep earlier outputs. Python may also create bytecode caches.
 
 ```sh
 python3 tools/verify.py --recompute
@@ -23,7 +25,10 @@ python3 Studies/Katana/scripts/check.py
 python3 Studies/Reconstruction/scripts/check_alignment.py
 ```
 
-The first command recalculates the 45 path comparisons and ten claim results in the studies’ `out/` folders using only the bundled files. It checks the reader links, the files listed in [studies.json](studies.json), shared measurements, the media inventory and the numerical checksums. The [comparison tests](tests/test_measurements.py) recompute the Figure 7 window, the slide 10 frame match from the saved scores and the IB6830 transmission ranges without importing the study programs. This can catch an error in a summary. The tests share the original measurements. Other tests cover the [date](Date.md#reproduce-the-checks) and [GoFast](GoFast.md#reproduce-the-checks) comparisons. The last two commands check the saved geometry and two registrations of the video against the paper’s frame numbers. These checks cannot establish range or identify the source.
+1. **Check the files and repeat the calculations.** The checker compares files with [their recorded hashes](Files.sha256), checks reader links, shared measurements and the media inventory, then runs three programs. They [recount 45 path comparisons](Studies/Reconstruction/scripts/compare.py), [repeat ten claim calculations](Claims/scripts/test.py) and [check the generated reader and text](Claims/scripts/build.py). The checker compares the listed files and the manifest itself with their original bytes after each program. A hash match identifies a copy. It cannot validate a measurement.
+2. **Test the results.** The [measurement tests](tests/test_measurements.py) recompute the Figure 7 window, the slide 10 frame match from saved scores and the IB6830 transmission ranges. [Headline tests](tests/test_headlines.py) and [checks on growth and other results](tests/test_public_results.py) compare selected numbers with expected values. Other tests cover the [date](Date.md#reproduce-the-checks) and [GoFast](GoFast.md#reproduce-the-checks) comparisons. These checks can catch transcription or calculation errors. They share the underlying observations.
+3. **Check the saved Katana geometry.** This uses the measured cloud matches without decoding the video again.
+4. **Check the frame alignment.** Compare two ways of registering the recording with the paper’s labels. The short checks cannot establish range or identify the source.
 
 [The GitHub workflow](.github/workflows/verify.yml) runs the short checks, tests the reader and builds the site on pushes and pull requests. Starting it manually also repeats the Katana and Rotation measurements from the WMV on an x86 and an ARM computer. Look for a completed run at the revision you are checking.
 
@@ -39,6 +44,8 @@ Each study has its own Python environment. Change to the folder in the table **b
 | What supports a nearby maneuver? | `Claims` | [Test the saved measurements and verify the reader](Claims/Reproduce.md) |
 
 ## Restore the media for full checks
+
+For measurements use the [Navy WMV](Studies/Katana/source/GIMBAL.wmv) in the study. The [media catalog](Media/README.md) offers a silent MP4 for viewing. It has a different file size and hash.
 
 **Watch all 19 demonstration videos** (11 on GitHub and 8 on YouTube). The Navy WMV is included here. Original files are not yet available through GitHub Releases. The five survey archives are still pending.
 

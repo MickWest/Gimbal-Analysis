@@ -34,7 +34,7 @@ Both panels use the same 8,179 matches, the same assumed field of 0.35° across 
 
 **Which way is level?** Early in the clip the camera looks far to the side. Applying the full bank rotates the first frame about 9° farther than [projecting aircraft up](../Studies/Katana/docs/Rotation.md). That sends part of the large sideways sweep into the vertical direction.
 
-The [cloud streaks in individual frames](../Studies/Katana/docs/CloudStreaks.md#what-is-a-cloud-streak) are closer to projected up in **89 of the first 100 samples**, when 89% of the final difference develops. Later, neither rule has a clear advantage in average angular error. Leveling directly on the streaks gives [0.070° at 20 seconds and 0.069° at the end](../Studies/Katana/results/streaks.csv). Streaks can slope and blur can affect their direction. The recording gives us a useful check, without a calibrated horizon.
+The [cloud streaks in individual frames](../Studies/Katana/docs/CloudStreaks.md#what-is-a-cloud-streak) are closer to projected up in **89 of the first 100 samples**, when 89% of the final difference develops. In the remaining 107 samples, projected up is closer in only 35. The two rules have similar average errors in that later interval. Leveling directly on the streaks gives [0.070° at 20 seconds and 0.069° at the end](../Studies/Katana/results/streaks.csv). Streaks can slope and blur can affect their direction. The recording gives us a useful check, without a calibrated horizon.
 
 ## Compare the two animations
 
@@ -62,7 +62,7 @@ https://github.com/user-attachments/assets/db14158b-ecd2-4399-938d-ca53fef34e43
 
 ![Using bank plus pitch, a straight flight gives a very similar panorama drop with almost no actual tilt.](data/TiltJet.png)
 
-Hold the [saved model settings](data/straight-fit.json) fixed. Center the target in every picture. At the start of each short cloud match, take the measured pixel and predict where that cloud point goes as both aircraft and the cloud layer move. Replace the second pixel with this prediction. Then stitch all the predicted pairs using the same bank plus pitch rule as for the video. No flight or camera parameters were refitted for this comparison.
+Hold the [saved model settings](data/straight-fit.json) fixed. Center the target in every picture. At the start of each short cloud match, take the measured pixel and predict where that cloud point goes as both aircraft and the cloud layer move. Replace the second pixel with this prediction. Then stitch all the predicted pairs using the same bank plus pitch rule as for the video. The table compares 207 frame centers under bank plus pitch. The [straight-flight errors](Straight.md#how-much-does-calibration-matter) use 1,031 measured patch positions under projected up. No flight or camera parameters were refitted for this comparison.
 
 | Earlier straight flight | Sightline change | Bank plus pitch, 20 s → end | Projected up, 20 s → end | Bank plus pitch vertical RMS |
 |---|---:|---:|---:|---:|

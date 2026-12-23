@@ -41,6 +41,8 @@ for(const b of all("#list button")){
   }
 }
 assert.equal(seen.size,94);
+assert.equal(el("count").textContent,"94 of 94 entries");
+assert.equal(all("template").filter(t=>t.content.querySelector('a[href^="Outcomes.md"]')).length,13);
 function change(id,value,type){el(id).value=value;el(id).dispatchEvent(new w.Event(type))}
 change("q","C38","input");assert.equal(all("#list button").length,1);
 change("q","no matches for this 0123456789","input");assert.equal(el("article").hidden,true);
@@ -51,4 +53,4 @@ all("#list button")[0].click();
 el("forward").click();assert.equal(w.location.hash,'#'+all("#list button")[1].dataset.id);
 el("back").click();assert.equal(el("back").disabled,true);
 assert.deepEqual(errors,[]);
-console.log("Checked all 94 claims, source links, slide times, search and subject controls.");
+console.log("Checked all 94 presentation entries, source links, slide times, search and subject controls.");

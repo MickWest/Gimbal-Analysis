@@ -2,7 +2,7 @@
 
 Each time opens [the presentation](https://www.youtube.com/watch?v=hk_cuDp3pY4) near the start of a passage. The summaries paraphrase claims. Check who is speaking and listen to the complete passage before quoting it. Excerpts of West speaking partly overlap cues 287–291 and 410–417.
 
-[All claims](Claims.md) · [Reader](Reader.html) · [Cue times](source/times.csv) · [Cue to claim mapping](source/coverage.csv) · [Sources](Methods.md#record)
+[All entries](Claims.md) · [Reader](Reader.html) · [Cue times](source/times.csv) · [Cue to claim mapping](source/coverage.csv) · [Sources](Methods.md#record)
 
 ## 00:00 · Introduction
 

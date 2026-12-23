@@ -2,7 +2,9 @@
 
 # Was GoFast recorded on the same flight as Gimbal?
 
-**Probably, with GoFast first.** The [Defense Department](https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/) dates both videos to **January 2015**. [AARO’s GoFast report](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf#page=1) places the Navy F/A-18F off Florida’s east coast. A Navy spokesman gave **January 21** for both sightings. Ryan Graves later described the same crew recording them minutes apart. Assuming GoFast first and a continuous shared clock with no hour rollover, the starts were about **10 minutes 25 seconds apart**.
+**[Ryan Graves says the same crew recorded both on one flight, GoFast first](#which-came-first).** The recordings are consistent with that account. The counters alone cannot establish that it was the same flight. If they ran on a continuous shared clock with no hour rollover, the starts were about **10 minutes 25 seconds apart** in that order.
+
+The [Defense Department](https://www.war.gov/News/Releases/release/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/) dates both videos to **January 2015**. [AARO’s GoFast report](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf#page=1) places the Navy F/A-18F off Florida’s east coast. A Navy spokesman gave **January 21** for both sightings.
 
 Of the 30 evenings from January 1 to 30, **January 7** matches AARO’s two GoFast winds best and **January 24** second. The carrier’s [reported departure on January 8](#dates-and-documents) argues against the 7th. From then until the file stamp, January 24 is the closest by a wide margin. That conflicts with the reported day. The weather can help us investigate which data AARO used. Establishing when the crew took the video still requires a record linking that time to the flight.
 
@@ -65,7 +67,7 @@ There is a useful conditional check. If the display gives minutes and seconds of
 
 ### Compare three evenings
 
-We tested both winds together at each of 81 grid points spanning 28–32° N and 80–76° W, using [NOAA’s archived GFS](https://www.ncei.noaa.gov/thredds/catalog/model-gfs-g4-anl-files-old/201501/20150125/catalog.html). We compared the same local hour on all three evenings. For each wind we measured the length of the difference between the two wind vectors, then took the root mean square (RMS) across heights. This counts both speed and direction. A smaller error means a closer match.
+We tested both winds together at each of 81 grid points spanning 28–32° N and 80–76° W, using [NOAA’s archived GFS](https://www.ncei.noaa.gov/thredds/catalog/model-gfs-g4-anl-files-old/201501/20150125/catalog.html). We treated 13,000 ft and 25,000 ft as heights above sea level, using the model’s geopotential heights. We compared the same local hour on all three evenings. For each wind we measured the length of the difference between the two wind vectors, then took the root mean square (RMS) across heights. This counts both speed and direction. A smaller error means a closer match.
 
 | January evening, 7 p.m. EST | UTC analysis | Best point for the pair | 13,000 ft | 25,000 ft | Pair error |
 |---|---|---|---:|---:|---:|
@@ -113,6 +115,8 @@ The [earlier discussion](https://www.metabunk.org/posts/285277/) used January 20
 | January 21, 7 a.m. | 31 kt | 85 kt | 49.6 kt |
 | January 21, 7 p.m. | 27 kt | 61 kt | 40.7 kt |
 | January 24, 7 p.m. | 40 kt | 110 kt | 27.3 kt |
+
+Why does [Gimbal’s wind table](Date.md#a-like-for-like-wind-check) give **67.4 kt** on January 21 at 7 p.m.? Both numbers come from the [same balloon sounding](data/gofast/levels.csv). The **61 kt** here uses 25,000 ft (7,620 geopotential meters). The Gimbal test treats the displayed 25,010 ft as pressure altitude. The corresponding pressure, 375.845 hPa, was at about 7,865 geopotential meters in that sounding.
 
 The closest of [61 available January profiles](data/gofast/jacksonville.csv) was **January 25 at 7 p.m. EST**, after the file was made if its stamp is correct. January 7 was next at 19.3 kt. January 24 at 7 p.m. ranks sixth. Balloons drift as they climb and a coastal sounding can miss offshore winds. Models may also incorporate these observations.
 

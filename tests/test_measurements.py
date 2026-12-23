@@ -116,6 +116,11 @@ class Measurements(unittest.TestCase):
 
     def test_clear_air_reference_paths(self):
         data = json.loads((ROOT/"data/IB6830/results/paths.json").read_bytes())["paths"]
+        far = [p for p in data if p["group"] == "G_time" and p["hypothesis"] == "far"]
+        self.assertEqual(len(far), 84)
+        heights = [p["a_h_m"] for p in far]
+        self.assertEqual((round(min(heights)), round(max(heights))), (7779, 7917))
+        self.assertAlmostEqual(min(p["h_min_m"] for p in far), 5975.37, places=2)
         expected = {"IB6830":(12,56.5,96.2,0.153,0.234),
                     "E20":(28,4.0,37.1,0.386,0.501),
                     "E21":(28,8.5,13.9,0.448,0.472),

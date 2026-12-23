@@ -1,5 +1,6 @@
 """Check the local Gimbal edition. Python 3.11, standard library, no network."""
 import argparse
+from collections import Counter
 import csv
 from hashlib import sha256
 import io
@@ -22,18 +23,22 @@ def check(ok, error):
         raise ValueError(error)
 
 
+def read_file(root, name):
+    path = root/name
+    check(not Path(name).is_absolute() and path.resolve()==path and path.is_relative_to(root)
+          and ".git" not in path.parts, "Invalid path "+name)
+    check(path.is_file(), "Missing file "+name)
+    return path.read_bytes()
+
+
 def export(root):
-    files = {}
-    for row in (root/INDEX).read_text().splitlines():
+    files = {INDEX: read_file(root, INDEX)}
+    for row in files[INDEX].decode().splitlines():
         expected, name = row.split("  ", 1)
-        path = root/name
-        check(not Path(name).is_absolute() and path.resolve()==path and path.is_relative_to(root)
-              and ".git" not in path.parts, "Invalid path "+name)
-        check(name not in files and path.is_file(), f"Missing or repeated file {name}")
-        data = path.read_bytes()
+        check(name not in files, "Repeated file "+name)
+        data = read_file(root, name)
         check(sha256(data).hexdigest() == expected, "Changed file "+name)
         files[name] = data
-    files[INDEX] = (root/INDEX).read_bytes()
     return files
 
 
@@ -54,6 +59,8 @@ def claims(files):
     ids = [r["id"] for r in rows]
     by_id={s["id"]:s for s in source}
     check(len(ids)==len(set(ids))==len(source)==94 and set(ids)==set(by_id), "Claim index differs")
+    check(Counter(key[:1] for key in ids)=={"C":65, "V":19, "E":9, "D":1},
+          "Presentation entry types differ")
     fields = {"id", "claim", "cues", "stills", "test", "check"}
     anchors = re.findall(r"^### ([A-Z]\d+[a-z]?)$", files["Claims/Claims.md"].decode(), re.M)
     check(anchors == ids, "Reader and text index order differ")
@@ -110,7 +117,7 @@ def verify(root=ROOT, full=False, recompute=False):
     ids=links(files)
     entries=media.load(root)
     missing=media.process(root, entries)
-    print(f"Verified {len(files)-1} files, {groups} sets of shared inputs and {ids} claims. "
+    print(f"Verified {len(files)-1} files, {groups} sets of shared inputs and {ids} presentation entries. "
           f"Checked reader links and {len(entries)} media records. {missing} files stored separately.")
     if full:
         check(not missing, "Restore videos and archives first. See Verification.md")
@@ -118,10 +125,13 @@ def verify(root=ROOT, full=False, recompute=False):
         for directory, command in [("Studies/Reconstruction","compare"), ("Claims","test"),("Claims","build")]:
             extra=["--full"] if full and command=="compare" else []
             subprocess.run([sys.executable,"-B",f"scripts/{command}.py",*extra],cwd=root/directory,check=True)
+            # Compare against the original bytes, even if the script also replaced the manifest.
+            for name, original in files.items():
+                check(read_file(root, name)==original, f"{directory}/scripts/{command}.py changed {name}")
         rec=root/"Studies/Reconstruction"
         for name in ["pairs.csv","comparison.json"]:
             check((rec/"out"/name).read_bytes()==(rec/"results"/name).read_bytes(),name+" changed")
-        print("Survey comparison, claim calculations and reader checks passed.")
+        print("Survey comparison, claim calculations and reader checks passed. Listed files unchanged.")
 
 
 if __name__=="__main__":

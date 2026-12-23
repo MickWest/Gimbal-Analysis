@@ -10,7 +10,7 @@
   },
   "Gimbal-Reconstruction": {
     "question": "Does the long rotation coincide with a vertical U-turn?",
-    "result": "A nearby model slows during the rotation. The timing depends on how speed is averaged. The clouds alone cannot rank near against far, because objects at any distance on the same lines of sight give the same cloud motion. A turn starting at 32 nautical miles fits better than the survey’s own nearby reversals in all 45 comparisons. Those reversals followed a restrictive speed rule, and relaxing one limit leaves 40.",
+    "result": "A nearby model slows during the rotation. The clouds alone cannot determine range. A 32 NM turn fits local cloud motion and the panorama better than nearby reversals in all 45 comparisons under the survey’s speed rule. Allowing a negative cubic term leaves 40 of 45, with 22 refits reporting no convergence.",
     "evidence": {
       "timing/results/model.csv": "4eb74c74081125555e6c9590a0676fd889e3e7c334a74498d19cd7481398e02b",
       "results/comparison.json": "4cd15d510672c7d3cfd9ca15999554f08122cfb3cb6e9a6b5c4f6480d41e7466",
