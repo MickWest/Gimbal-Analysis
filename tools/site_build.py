@@ -2,7 +2,7 @@
 
 Install tools/requirements-site.txt. Run python3 tools/site_build.py, or include
 --media-dir DIR to bundle checked local MP4s for offline playback. A build without
-that flag uses configured YouTube players, GitHub links or the saved stills.
+that flag uses configured YouTube players, GitHub attachments or the saved stills.
 """
 from __future__ import annotations
 
@@ -23,8 +23,10 @@ from markdown_it import MarkdownIt
 
 if __package__:
     from . import media as catalogue
+    from .ReaderLinks import SITE_URL
 else:
     import media as catalogue
+    from ReaderLinks import SITE_URL
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -86,6 +88,10 @@ def inventory(root):
 
 
 def page(name):
+    # The Pages uploader always excludes .github, even with hidden files enabled.
+    # Preserve the public workflow and issue templates linked by the articles.
+    if name.startswith(".github/"):
+        name = "repository/" + name.removeprefix(".github/")
     if name.endswith(".md"):
         if PurePosixPath(name).name == "README.md":
             return name.removesuffix("README.md") + "index.html"
@@ -121,13 +127,34 @@ def headings(doc):
         used.add(ident)
 
 
+def youtube_embed(href):
+    """Recognize video citations, including second and h/m/s timestamps."""
+    url = urlsplit(href)
+    if url.scheme != "https":
+        return None
+    query = parse_qs(url.query)
+    if url.netloc in {"www.youtube.com", "youtube.com"} and url.path == "/watch":
+        vid = query.get("v", [""])[0]
+    elif url.netloc == "youtu.be":
+        vid = url.path[1:]
+    else:
+        return None
+    when = query.get("t", query.get("start", ["0"]))[0]
+    match = re.fullmatch(r"(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?", when)
+    if not match or not re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
+        return None
+    h, m, s = map(int, match.groups("0"))
+    start = h * 3600 + m * 60 + s
+    return f"https://www.youtube-nocookie.com/embed/{vid}" + (f"?start={start}" if start else "")
+
+
 class Site:
     def __init__(self, root, out, media):
         self.root, self.out, self.media = root, out, media
         self.files = inventory(root)
         self.has_challenges = "## Challenges and answers" in (root / "README.md").read_text(encoding="utf-8")
         self.markdown = MarkdownIt("commonmark", {"html": True}).enable(["table", "strikethrough"])
-        self.assets, self.lookup, self.local = {}, {}, {}
+        self.assets, self.lookup, self.local, self.hosted = {}, {}, {}, {}
         self.folders = {str(p) for f in self.files for p in PurePosixPath(f).parents}
         self.listings = set()
 
@@ -138,6 +165,9 @@ class Site:
         for row in catalogue.load(self.root):
             ident = row["id"]
             self.assets[ident] = row
+            for url in (row.get("youtube"), row.get("github")):
+                if url:
+                    self.hosted[url] = ident
             for name in row["paths"]:
                 self.lookup[name] = ident
             if not self.media or not row["asset"].endswith(".mp4"):
@@ -181,10 +211,10 @@ class Site:
             content = (f'<video controls playsinline preload="none"{attr} aria-label="{title}" '
                        f'src="{clip}"><a href="{clip}">Play {title}</a></video>')
         elif video:
-            vid = parse_qs(urlsplit(video).query).get("v", [""])[0]
-            if not re.fullmatch(r"[\w-]{11}", vid):
+            embed = youtube_embed(video)
+            if not embed:
                 raise ValueError(f"Unexpected YouTube link for {ident}")
-            content = (f'<iframe src="https://www.youtube-nocookie.com/embed/{vid}" '
+            content = (f'<iframe src="{embed}" allow="autoplay; fullscreen; picture-in-picture" '
                        f'title="{title}" loading="lazy" allowfullscreen '
                        'referrerpolicy="strict-origin-when-cross-origin"></iframe>')
         elif poster:
@@ -199,20 +229,29 @@ class Site:
         if source != "Media/README.md":
             links.append(f'<a href="{relative(source, "Media/index.html")}#{ident}">Media record</a>')
         caption = " · ".join([title, *links])
-        return BeautifulSoup(f'<figure class="player">{content}<figcaption>{caption}</figcaption></figure>',
+        return BeautifulSoup(f'<figure class="player" id="play-{ident}">{content}<figcaption>{caption}</figcaption></figure>',
                              "html.parser").figure
 
     def prepare(self, source, doc):
         """Turn Markdown links into site links, with one player per clip per page."""
+        if source == "README.md":
+            # The repository points to the reader. Offer the reverse link here.
+            home = doc.find("a", href=SITE_URL)
+            if home:
+                home["href"] = "https://github.com/MickWest/Gimbal-Analysis"
+                home.string = "View on GitHub"
+        index = source == "Media/README.md"
+        article = not index and (source.endswith(".md") or not doc.find("video"))
         for tag in doc.select("video[data-src]"):
             ident = self.lookup.get(resolve(source, tag["data-src"]))
             if ident in self.local:
                 tag["src"] = relative(source, self.local[ident])
+            elif self.assets.get(ident, {}).get("github"):
+                tag["src"] = self.assets[ident]["github"]
             else:
                 tag.attrs.pop("controls", None)
             tag.attrs.pop("data-src")
-        embeds = {}
-        index = source == "Media/README.md"
+        embeds, links = {}, {}
         if index:
             for heading in doc.find_all("h2"):
                 if heading.get("id") in self.assets:
@@ -224,6 +263,10 @@ class Site:
                     continue
                 name = resolve(source, href)
                 asset_id = urlsplit(href).fragment if name == "Media/README.md" else self.lookup.get(name)
+                if article and tag.name == "a" and not name:
+                    asset_id = self.hosted.get(href)
+                    if not asset_id and (embed := youtube_embed(href)):
+                        tag["data-youtube"] = embed
                 if asset_id in self.assets:
                     if tag.name in {"video", "source"}:
                         if asset_id in self.local:
@@ -231,18 +274,19 @@ class Site:
                         else:
                             tag.attrs.pop(attr)
                         continue
-                    if source.endswith(".md") and not index and tag.name == "a":
-                        embeds.setdefault(asset_id, tag.find_parent(["table", "p", "li"]) or tag)
+                    if article and tag.name == "a":
+                        embeds.setdefault(asset_id, tag.find_parent("table") or tag.find_parent(["p", "li"]) or tag)
+                        links.setdefault(asset_id, []).append(tag)
                 tag[attr] = self.link(source, href)
         for tag in doc.find_all("img"):
             if not tag.has_attr("loading") and source != "README.md":
                 tag["loading"] = "lazy"
         # Avoid a second bare attachment URL when the Markdown already has an inline video.
         github = {row["github"]: key for key, row in self.assets.items() if row["github"]}
-        for paragraph in doc.find_all("p") if source.endswith(".md") else ():
+        for paragraph in doc.find_all("p") if article or index else ():
             ident = github.get(paragraph.get_text(strip=True))
             if ident:
-                if ident in embeds:
+                if ident in embeds and paragraph is not embeds[ident]:
                     paragraph.decompose()
                 else:
                     embeds[ident] = paragraph
@@ -255,6 +299,34 @@ class Site:
             figure = self.player(source, self.assets[ident])
             if figure:
                 tag.insert_after(figure)
+                if not (figure.video or figure.iframe):
+                    continue
+                for link in links.get(ident, []):
+                    if link.parent and link.get_text(strip=True) not in {"YouTube", "GitHub"}:
+                        link["href"] = "#" + figure["id"]
+                        link["data-play"] = figure["id"]
+                # Keep a linked still as the playable poster, with an option to
+                # inspect it at full resolution instead of duplicating the image.
+                if tag.name == "p" and len(tag.contents) == 1 and tag.select_one("a[data-play] > img"):
+                    still = tag.img["src"]
+                    if figure.video:
+                        figure.video["poster"] = still
+                    figure.figcaption.append(" · ")
+                    full = doc.new_tag("a", href=still)
+                    full.string = "Full-size still"
+                    if tag.img.get("alt"):
+                        full["aria-label"] = "Full-size still. " + tag.img["alt"]
+                    figure.figcaption.append(full)
+                    tag.decompose()
+        if doc.select_one("[data-play], [data-youtube]"):
+            if not source.endswith(".md"):
+                # Standalone reports have their own typography and no reader.css.
+                style = doc.new_tag("style")
+                style.string = (".player video, .player iframe { width:100%; height:auto; border:0 }"
+                                ".player iframe { aspect-ratio:16/9; min-height:200px }")
+                (doc.head or doc.html or doc).append(style)
+            script = doc.new_tag("script", src=relative(source, "playback.js"), defer="")
+            (doc.body or doc.html or doc).append(script)
 
     def render(self, source, text):
         if re.search(r"\]\(<?file:", text, re.I):
@@ -324,6 +396,7 @@ class Site:
         (self.out / ".nojekyll").touch()
         (self.out / MARKER).write_text("Generated by tools/site_build.py\n")
         shutil.copyfile(Path(__file__).with_name("reader.css"), self.out / "reader.css")
+        shutil.copyfile(Path(__file__).with_name("playback.js"), self.out / "playback.js")
         outputs = set()
         for name in sorted(self.files):
             if name.lower().endswith(".wmv"):

@@ -14,6 +14,7 @@ from urllib.parse import unquote, urlsplit
 
 MARKDOWN = (".md", ".markdown", ".mdown", ".mkd", ".mkdn")
 HTML = (".html", ".htm", ".xhtml", ".svg")
+SITE_URL = "https://mickwest.github.io/Gimbal-Analysis/"
 
 
 class _Link(NamedTuple):
@@ -201,6 +202,10 @@ def _project(url, parts, path, projects):
                 and pieces[1].startswith(("gimbal-", "open-source-analysis"))):
             raise ValueError("Unknown study repository")
         return False
+    # Only the reader's home page is a navigation link. Keep the revision
+    # checks for evidence links, including alternate spellings of project URLs.
+    if url == SITE_URL:
+        return True
     base = f"/MickWest/{project}"
     if (parts.netloc not in {"github.com", "raw.githubusercontent.com"}
             or parts.scheme != "https" or not url.startswith("https://")

@@ -9,8 +9,10 @@ import unittest
 from bs4 import BeautifulSoup
 
 if __package__:
+    from . import ReaderLinks
     from .site_build import build, check
 else:
+    import ReaderLinks
     from site_build import build, check
 
 
@@ -75,21 +77,98 @@ class ReadingSite(unittest.TestCase):
         self.assertEqual(self.html().iframe["src"], "https://www.youtube-nocookie.com/embed/abcdefghijk")
         self.assertFalse((self.out / "Studies/Katana/clip.mp4").exists())
 
+    def test_clip_references_share_one_player_and_keep_sources(self):
+        self.entry["youtube"] = "https://www.youtube.com/watch?v=abcdefghijk"
+        self.manifest()
+        self.write("Studies/Katana/frame.png", b"still")
+        self.write("Studies/Katana/README.md", """# Comparison
+
+[![Frame](frame.png)](../../Media/README.md#a-clip)
+
+[Watch](clip.mp4) or [compare](https://www.youtube.com/watch?v=abcdefghijk).
+
+[Watch again](../../Media/README.md#a-clip)
+""")
+        build(self.root, self.assets)
+        doc = self.html("Studies/Katana/index.html")
+        self.assertEqual(len(doc.select("figure.player")), 1)
+        self.assertEqual(doc.video["poster"], "frame.png")
+        self.assertIsNone(doc.img)
+        self.assertIn("Frame", doc.select_one('figcaption a[href="frame.png"]')["aria-label"])
+        self.assertTrue(doc.select_one('figcaption a[href="../../Media/index.html#a-clip"]'))
+        self.assertTrue(doc.figcaption.find("a", href=self.entry["youtube"]))
+        self.assertEqual(len(doc.select('a[data-play="play-a-clip"][href="#play-a-clip"]')), 3)
+        self.assertEqual(doc.script["src"], "../../playback.js")
+        self.assertTrue((self.out / "playback.js").is_file())
+        build(self.root)
+        doc = self.html("Studies/Katana/index.html")
+        self.assertEqual(len(doc.select("figure#play-a-clip iframe")), 1)
+        self.assertTrue(doc.select_one('figcaption a[href="frame.png"]'))
+
+    def test_citation_times_are_preserved_without_loading_players(self):
+        self.write("Claims/Passages.md", """# Citations
+
+[Passage](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=288s)
+[Clip](https://youtu.be/kIWEPmyf86U?t=1h2m3s)
+[Other](https://example.org/watch?v=hk_cuDp3pY4)
+[Invalid](https://youtu.be/kIWEPmyf86U?t=no)
+""")
+        build(self.root)
+        doc = self.html("Claims/Passages.md.html")
+        self.assertFalse(doc.iframe)
+        links = doc.select("a[data-youtube]")
+        self.assertEqual([a["data-youtube"] for a in links], [
+            "https://www.youtube-nocookie.com/embed/hk_cuDp3pY4?start=288",
+            "https://www.youtube-nocookie.com/embed/kIWEPmyf86U?start=3723",
+        ])
+        self.assertEqual(links[0]["href"], "https://www.youtube.com/watch?v=hk_cuDp3pY4&t=288s")
+        self.assertEqual(doc.script["src"], "../playback.js")
+
+    def test_standalone_article_gets_player_and_no_duplicate_attachment(self):
+        url = "https://" + "github.com/user-attachments/assets/12345678-1234-1234-1234-123456789abc"
+        self.entry.update(github=url, github_bytes=5, github_sha256=self.entry["sha256"])
+        self.manifest()
+        self.write("report.html", '<main><p><a href="Media/README.md#a-clip">Watch</a></p>'
+                   f'<p>{url}</p></main>')
+        build(self.root)
+        doc = self.html("report.html")
+        self.assertEqual(len(doc.select("main video")), 1)
+        self.assertEqual(doc.main.a["href"], "#play-a-clip")
+        self.assertEqual(doc.video["src"], url)
+        self.assertNotIn(url, doc.main.get_text())
+
+    def test_pages_address_is_only_for_site_navigation(self):
+        def validate(url):
+            files = {"README.md": f"[Read online]({url})".encode()}
+            return ReaderLinks.check("Gimbal-Analysis", files, {"Gimbal-Analysis"})
+
+        site = "https://mickwest.github.io/Gimbal-Analysis/"
+        self.assertEqual(validate(site), [site])
+        for url in (site + "data.csv", site.replace("https:", "http:"), site.replace("mickwest", "other")):
+            with self.assertRaisesRegex(ValueError, "Expected the public GitHub project URL"):
+                validate(url)
+
     def test_directory_links_templates_and_names(self):
         self.write("README.md", """# Guide
 
 [File list](source/) · [Template](.github/ISSUE_TEMPLATE/check.md) · [Report](report.md#s1--a-test)
+[Read with inline video](https://mickwest.github.io/Gimbal-Analysis/)
 
 | One | Two |
 | --- | --- |
 | 1 | 2 |
 """)
-        self.write(".github/ISSUE_TEMPLATE/check.md", "# Test\n")
+        self.write(".github/ISSUE_TEMPLATE/check.md", "# Test\n\n[Workflow](../workflows/verify.yml)\n")
+        self.write(".github/workflows/verify.yml", "name: Verify\n")
         self.write("source/numbers.csv", "one,two\n")
         self.write("report.html", '<a href="report.md#s1--a-test-1">Next</a>')
         self.write("report.md", "# Report\n\n## S1 · A test\n\n## S1 · A test\n")
         build(self.root)
         self.assertIsNotNone(self.html().table)
+        self.assertTrue(self.html().find("a", href="https://github.com/MickWest/Gimbal-Analysis"))
+        self.assertFalse((self.out / ".github").exists())
+        self.assertTrue(self.html().find("a", href="repository/ISSUE_TEMPLATE/check.md.html"))
+        self.assertTrue((self.out / "repository/workflows/verify.yml").is_file())
         self.assertEqual(self.html("report.html").a["href"], "report.md.html#s1--a-test-1")
         self.assertTrue(self.html("source/index.html").find("a", href="numbers.csv"))
 

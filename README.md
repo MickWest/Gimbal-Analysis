@@ -1,6 +1,6 @@
 # Gimbal · What can one infrared video tell us?
 
-**[Challenges and answers](#challenges-and-answers) · [Site map](#site-map) · [Watch the videos](Media/README.md) · [Raise a challenge](Verification.md#report-a-correction)**
+**[Read with inline video](https://mickwest.github.io/Gimbal-Analysis/) · [Challenges and answers](#challenges-and-answers) · [Site map](#site-map) · [Watch the videos](Media/README.md) · [Raise a challenge](Verification.md#report-a-correction)**
 
 The [U.S. Navy’s Gimbal video](https://www.dvidshub.net/video/956955/gimbal-uap) shows 34 seconds of infrared footage recorded in January 2015. The [All-domain Anomaly Resolution Office](https://www.aaro.mil/UAP-Cases/Official-UAP-Imagery/) identifies the recording aircraft as a Navy F/A-18.
 

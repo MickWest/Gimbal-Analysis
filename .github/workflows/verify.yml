@@ -5,6 +5,11 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+# Keep main builds in order so an older verification cannot publish last.
+# Other branches, pull requests and manual reproductions run independently.
+concurrency:
+  group: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && 'github-pages' || github.run_id }}
+  queue: max
 jobs:
   verify:
     runs-on: ubuntu-24.04
@@ -28,6 +33,27 @@ jobs:
           python -m pip install -r tools/requirements-site.txt
           python -m unittest discover -s tools
           python tools/site_build.py
+      - name: Package the verified site for GitHub Pages
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: site
+  deploy:
+    name: Publish the reading site
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the verified site
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
   reproduce:
     needs: verify
     if: github.event_name == 'workflow_dispatch'
