@@ -19,6 +19,8 @@ The table uses the [main axis measurement](Methods.md#axis). The lowest average 
 
 **Those results are for the default settings.** The paper compares paths that close by 10% to 20%. Of the [32 tested settings](../Studies/Reconstruction/timing/docs/Sensitivity.md) in that band, 15 put the reversal through the air inside the long turn. None puts the ground reversal there. Choosing a setting after seeing the rotation could produce the match, so the count supports neither side.
 
+**[Peings’s two-stop proposal](../Studies/Reconstruction/timing/docs/TwoStops.md) works for some other settings.** One path reverses horizontally over the ground at the first turn and through the air during the long turn. Both timings also appear when we impose a nearby path on synthetic directions to a moving, level source.
+
 **The [radar path](Claims.md#c27) and the radar timing in C38 remain undetermined.** The [reported reversal](../Studies/Reconstruction/docs/Graves.md) lacks a synchronized sequence of radar positions for comparison.
 
 ## Downward pan
@@ -31,6 +33,8 @@ The table uses the [main axis measurement](Methods.md#axis). The lowest average 
 | Projected aircraft up | 0.042° | 0.035° |
 
 The physical pan remains undetermined. Neither rule has an independent calibration, and the moving observer sees clouds at finite distances.
+
+**[Can a distant flight give the same apparent drop?](Tilt.md)** Yes. Stitching predicted cloud positions for a fitted straight, level flight starting at 24.71 NM gives 0.366° down with bank plus pitch and 0.039° with projected aircraft up. The sightline ends slightly higher.
 
 **A real drop of 0.36° would remove the net climb from the nearby model.** The [published path](https://arxiv.org/pdf/2306.08773v2#page=8) assumes that the camera moves *up* by 0.05° and gains about 263 ft. With the same ranges and the bank plus pitch angles, the [net change is −40 ft](Crosschecks.md#how-much-does-the-upturn-add). The reversal over the ground and the rise during the long turn remain. Peings [made the same point](https://www.metabunk.org/posts/358630/) in December 2025.
 

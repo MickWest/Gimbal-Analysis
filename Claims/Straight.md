@@ -8,6 +8,8 @@
 
 Teal shows the measured dark or bright patch relative to the moving clouds. Orange shows a projection of the modeled scene into those same coordinates. Left and up are positive, measured from frame zero. The two motion plots have very different scales. The fit error plot keeps the small discrepancies visible. The dotted series in the vertical panel uses a separate optimization with the original leveling. The shaded band covers frames 867–924.
 
+[Can a level jet also give the two apparent stops?](CloudStops.md) Using an existing fit with the long rotation omitted from the fit penalties, the nearby reconstruction gives both horizontal reversals.
+
 ## What the best track actually does
 
 | Quantity | Value in the plotted fit |

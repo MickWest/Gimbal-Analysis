@@ -1,0 +1,1584 @@
+{
+  "exclusions": {
+    "behind": 481,
+    "beyond": 606,
+    "direction": 93,
+    "ok": 4478,
+    "parallel": 123
+  },
+  "windows": [
+    [
+      718,
+      722,
+      724
+    ],
+    [
+      813,
+      818,
+      825
+    ],
+    [
+      868,
+      891,
+      925
+    ],
+    [
+      980,
+      983,
+      986
+    ]
+  ],
+  "tests": {
+    "crossing": {
+      "paths": 454,
+      "ground": 27,
+      "air": 114,
+      "both": 19,
+      "single": 5
+    },
+    "_boundary": {
+      "paths": 454,
+      "ground": 45,
+      "air": 160,
+      "both": 40,
+      "single": 12
+    },
+    "_min": {
+      "paths": 454,
+      "ground": 0,
+      "air": 55,
+      "both": 0,
+      "single": 0
+    },
+    "_mean": {
+      "paths": 454,
+      "ground": 95,
+      "air": 442,
+      "both": 90,
+      "single": 90
+    },
+    "all_valid": {
+      "paths": 4478,
+      "ground": 56,
+      "air": 2935,
+      "both": 19,
+      "single": 5
+    },
+    "paper_markers": {
+      "paths": 454,
+      "ground": 48,
+      "air": 291,
+      "both": 48,
+      "single": 15
+    },
+    "other_alignment": {
+      "paths": 454,
+      "ground": 23,
+      "air": 73,
+      "both": 13,
+      "single": 1
+    },
+    "fixed_reference": {
+      "windows": [
+        [
+          720,
+          724,
+          726
+        ],
+        [
+          870,
+          893,
+          926
+        ]
+      ],
+      "paths": 454,
+      "ground": 23,
+      "air": 73,
+      "both": 13,
+      "single": 1
+    },
+    "6_to_8": {
+      "paths": 190,
+      "ground": 27,
+      "air": 114,
+      "both": 19,
+      "single": 5
+    },
+    "unrestricted_closure_1_to_10": {
+      "paths": 8807,
+      "ground": 135,
+      "air": 7026,
+      "both": 98,
+      "single": 82
+    },
+    "1_to_10": {
+      "paths": 640,
+      "ground": 36,
+      "air": 300,
+      "both": 28,
+      "single": 12
+    },
+    "one_frame": {
+      "paths": 458,
+      "ground": 32,
+      "air": 171,
+      "both": 26,
+      "single": 0
+    },
+    "one_frame_min": {
+      "paths": 458,
+      "ground": 19,
+      "air": 171,
+      "both": 16,
+      "single": 0
+    },
+    "smooth_bearing": {
+      "paths": 458,
+      "ground": 16,
+      "air": 90,
+      "both": 8,
+      "single": 8
+    },
+    "smooth_bearing_min": {
+      "paths": 458,
+      "ground": 16,
+      "air": 90,
+      "both": 8,
+      "single": 8
+    },
+    "fine": {
+      "paths": 1831,
+      "ground": 113,
+      "air": 456,
+      "both": 73,
+      "single": 20
+    },
+    "fine_min": {
+      "paths": 1831,
+      "ground": 0,
+      "air": 214,
+      "both": 0,
+      "single": 0
+    },
+    "fine_one_frame": {
+      "paths": 1846,
+      "ground": 129,
+      "air": 677,
+      "both": 101,
+      "single": 0
+    },
+    "fine_one_frame_min": {
+      "paths": 1846,
+      "ground": 72,
+      "air": 677,
+      "both": 57,
+      "single": 0
+    },
+    "fine_smooth_bearing": {
+      "paths": 1846,
+      "ground": 65,
+      "air": 343,
+      "both": 31,
+      "single": 31
+    },
+    "fine_smooth_bearing_min": {
+      "paths": 1846,
+      "ground": 65,
+      "air": 343,
+      "both": 31,
+      "single": 31
+    },
+    "upward_1": {
+      "paths": 454,
+      "ground": 11,
+      "air": 114,
+      "both": 7,
+      "single": 5
+    },
+    "interval_min_1": {
+      "paths": 454,
+      "ground": 0,
+      "air": 55,
+      "both": 0,
+      "single": 0
+    },
+    "upward_3": {
+      "paths": 454,
+      "ground": 10,
+      "air": 73,
+      "both": 5,
+      "single": 3
+    },
+    "interval_min_3": {
+      "paths": 454,
+      "ground": 19,
+      "air": 55,
+      "both": 8,
+      "single": 0
+    },
+    "slower_1_to_10": {
+      "paths": 637,
+      "ground": 36,
+      "air": 155,
+      "both": 12,
+      "single": 11
+    },
+    "observer_0.99": {
+      "paths": 468,
+      "ground": 19,
+      "air": 1,
+      "both": 0,
+      "single": 0
+    },
+    "observer_1.01": {
+      "paths": 455,
+      "ground": 41,
+      "air": 306,
+      "both": 40,
+      "single": 7
+    },
+    "wind_100": {
+      "paths": 454,
+      "ground": 52,
+      "air": 114,
+      "both": 9,
+      "single": 0
+    },
+    "wind_110": {
+      "paths": 454,
+      "ground": 48,
+      "air": 114,
+      "both": 20,
+      "single": 5
+    },
+    "wind_130": {
+      "paths": 454,
+      "ground": 9,
+      "air": 114,
+      "both": 9,
+      "single": 3
+    },
+    "wind_140": {
+      "paths": 454,
+      "ground": 0,
+      "air": 114,
+      "both": 0,
+      "single": 0
+    }
+  },
+  "centroids": [
+    {
+      "wmv": [
+        716,
+        717,
+        718
+      ],
+      "up_pixels": 3.01953
+    },
+    {
+      "wmv": [
+        716,
+        717,
+        718
+      ],
+      "up_pixels": 3.087175
+    }
+  ],
+  "overlap": {
+    "with_mean": 0,
+    "main_linear": 11,
+    "main_smooth": 0,
+    "main_common": [],
+    "fine_linear": 42,
+    "fine_smooth": 2,
+    "fine_common": [
+      [
+        6.1,
+        -25.5
+      ],
+      [
+        6.25,
+        -26.0
+      ]
+    ]
+  },
+  "continuous": [
+    {
+      "labels": [
+        721.5,
+        871.5
+      ],
+      "start_nm": 6.445188,
+      "wind_deg": -26.13836,
+      "min_nm": 5.422361,
+      "max_nm": 6.834866,
+      "close_pct": 15.869618,
+      "switches": [
+        1,
+        1
+      ],
+      "residual_kt": [
+        0.0,
+        0.0
+      ],
+      "climb_kt": [
+        9.306344,
+        13.143611
+      ]
+    },
+    {
+      "labels": [
+        718.5,
+        871.5
+      ],
+      "start_nm": 6.476287,
+      "wind_deg": -25.781119,
+      "min_nm": 5.423263,
+      "max_nm": 6.844883,
+      "close_pct": 16.259688,
+      "switches": [
+        1,
+        1
+      ],
+      "residual_kt": [
+        0.0,
+        0.0
+      ],
+      "climb_kt": [
+        9.309413,
+        13.143611
+      ]
+    },
+    {
+      "labels": [
+        722.0,
+        891.0
+      ],
+      "start_nm": 3.903565,
+      "wind_deg": -18.673378,
+      "min_nm": 2.588241,
+      "max_nm": 4.104197,
+      "close_pct": 33.695461,
+      "switches": [
+        1,
+        1
+      ],
+      "residual_kt": [
+        0.0,
+        -0.0
+      ],
+      "climb_kt": [
+        9.34861,
+        12.819618
+      ]
+    }
+  ],
+  "air_after_first": [
+    27,
+    864.634354,
+    874.46476
+  ],
+  "rotations": [
+    {
+      "run": 1,
+      "offset": 1,
+      "windows": [
+        [
+          718,
+          722,
+          724
+        ],
+        [
+          868,
+          891,
+          925
+        ]
+      ],
+      "paths": 454,
+      "ground": 27,
+      "air": 114,
+      "both": 19,
+      "single": 5
+    },
+    {
+      "run": 1,
+      "offset": 3,
+      "windows": [
+        [
+          720,
+          724,
+          726
+        ],
+        [
+          870,
+          893,
+          927
+        ]
+      ],
+      "paths": 454,
+      "ground": 23,
+      "air": 73,
+      "both": 13,
+      "single": 1
+    },
+    {
+      "run": 2,
+      "offset": 1,
+      "windows": [
+        [
+          718,
+          722,
+          727
+        ],
+        [
+          870,
+          892,
+          927
+        ]
+      ],
+      "paths": 454,
+      "ground": 36,
+      "air": 73,
+      "both": 19,
+      "single": 5
+    },
+    {
+      "run": 2,
+      "offset": 3,
+      "windows": [
+        [
+          720,
+          724,
+          729
+        ],
+        [
+          872,
+          894,
+          929
+        ]
+      ],
+      "paths": 454,
+      "ground": 31,
+      "air": 37,
+      "both": 10,
+      "single": 1
+    },
+    {
+      "run": 3,
+      "offset": 1,
+      "windows": [
+        [
+          718,
+          721,
+          723
+        ],
+        [
+          866,
+          891,
+          924
+        ]
+      ],
+      "paths": 454,
+      "ground": 23,
+      "air": 160,
+      "both": 20,
+      "single": 5
+    },
+    {
+      "run": 3,
+      "offset": 3,
+      "windows": [
+        [
+          720,
+          723,
+          725
+        ],
+        [
+          868,
+          893,
+          926
+        ]
+      ],
+      "paths": 454,
+      "ground": 21,
+      "air": 114,
+      "both": 16,
+      "single": 1
+    },
+    {
+      "run": 4,
+      "offset": 1,
+      "windows": [
+        [
+          718,
+          722,
+          729
+        ],
+        [
+          868,
+          893,
+          926
+        ]
+      ],
+      "paths": 454,
+      "ground": 41,
+      "air": 114,
+      "both": 32,
+      "single": 5
+    },
+    {
+      "run": 4,
+      "offset": 3,
+      "windows": [
+        [
+          720,
+          724,
+          731
+        ],
+        [
+          870,
+          895,
+          928
+        ]
+      ],
+      "paths": 454,
+      "ground": 35,
+      "air": 73,
+      "both": 22,
+      "single": 1
+    },
+    {
+      "run": 5,
+      "offset": 1,
+      "windows": [
+        [
+          719,
+          722,
+          729
+        ],
+        [
+          869,
+          895,
+          926
+        ]
+      ],
+      "paths": 454,
+      "ground": 36,
+      "air": 93,
+      "both": 25,
+      "single": 3
+    },
+    {
+      "run": 5,
+      "offset": 3,
+      "windows": [
+        [
+          721,
+          724,
+          731
+        ],
+        [
+          871,
+          897,
+          928
+        ]
+      ],
+      "paths": 454,
+      "ground": 30,
+      "air": 55,
+      "both": 14,
+      "single": 0
+    },
+    {
+      "run": 6,
+      "offset": 1,
+      "windows": [
+        [
+          719,
+          721,
+          729
+        ],
+        [
+          867,
+          891,
+          920
+        ]
+      ],
+      "paths": 454,
+      "ground": 36,
+      "air": 137,
+      "both": 32,
+      "single": 3
+    },
+    {
+      "run": 6,
+      "offset": 3,
+      "windows": [
+        [
+          721,
+          723,
+          731
+        ],
+        [
+          869,
+          893,
+          922
+        ]
+      ],
+      "paths": 454,
+      "ground": 30,
+      "air": 93,
+      "both": 23,
+      "single": 0
+    },
+    {
+      "run": 7,
+      "offset": 1,
+      "windows": [
+        [
+          718,
+          722,
+          726
+        ],
+        [
+          868,
+          891,
+          926
+        ]
+      ],
+      "paths": 454,
+      "ground": 33,
+      "air": 114,
+      "both": 24,
+      "single": 5
+    },
+    {
+      "run": 7,
+      "offset": 3,
+      "windows": [
+        [
+          720,
+          724,
+          728
+        ],
+        [
+          870,
+          893,
+          928
+        ]
+      ],
+      "paths": 454,
+      "ground": 29,
+      "air": 73,
+      "both": 17,
+      "single": 1
+    },
+    {
+      "run": 8,
+      "offset": 1,
+      "windows": [
+        [
+          718,
+          722,
+          727
+        ],
+        [
+          867,
+          891,
+          927
+        ]
+      ],
+      "paths": 454,
+      "ground": 36,
+      "air": 137,
+      "both": 31,
+      "single": 5
+    },
+    {
+      "run": 8,
+      "offset": 3,
+      "windows": [
+        [
+          720,
+          724,
+          729
+        ],
+        [
+          869,
+          893,
+          929
+        ]
+      ],
+      "paths": 454,
+      "ground": 31,
+      "air": 93,
+      "both": 22,
+      "single": 1
+    },
+    {
+      "run": 9,
+      "offset": 1,
+      "windows": [
+        [
+          718,
+          721,
+          725
+        ],
+        [
+          867,
+          891,
+          925
+        ]
+      ],
+      "paths": 454,
+      "ground": 31,
+      "air": 137,
+      "both": 26,
+      "single": 5
+    },
+    {
+      "run": 9,
+      "offset": 3,
+      "windows": [
+        [
+          720,
+          723,
+          727
+        ],
+        [
+          869,
+          893,
+          927
+        ]
+      ],
+      "paths": 454,
+      "ground": 26,
+      "air": 93,
+      "both": 17,
+      "single": 1
+    }
+  ],
+  "shifts": [
+    {
+      "shift": -100,
+      "paths": 454,
+      "ground": 0,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "shift": -90,
+      "paths": 454,
+      "ground": 0,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "shift": -80,
+      "paths": 454,
+      "ground": 6,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "shift": -70,
+      "paths": 454,
+      "ground": 13,
+      "air": 5,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "shift": -60,
+      "paths": 454,
+      "ground": 22,
+      "air": 270,
+      "both": 22,
+      "single": 22
+    },
+    {
+      "shift": -50,
+      "paths": 454,
+      "ground": 26,
+      "air": 453,
+      "both": 26,
+      "single": 26
+    },
+    {
+      "shift": -40,
+      "paths": 454,
+      "ground": 34,
+      "air": 454,
+      "both": 34,
+      "single": 34
+    },
+    {
+      "shift": -30,
+      "paths": 454,
+      "ground": 42,
+      "air": 454,
+      "both": 42,
+      "single": 42
+    },
+    {
+      "shift": -20,
+      "paths": 454,
+      "ground": 48,
+      "air": 454,
+      "both": 48,
+      "single": 48
+    },
+    {
+      "shift": -10,
+      "paths": 454,
+      "ground": 43,
+      "air": 391,
+      "both": 42,
+      "single": 40
+    },
+    {
+      "shift": 0,
+      "paths": 454,
+      "ground": 27,
+      "air": 114,
+      "both": 19,
+      "single": 5
+    },
+    {
+      "shift": 10,
+      "paths": 454,
+      "ground": 10,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "shift": 20,
+      "paths": 454,
+      "ground": 0,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "shift": 30,
+      "paths": 454,
+      "ground": 29,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "shift": 40,
+      "paths": 454,
+      "ground": 3,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "shift": 50,
+      "paths": 454,
+      "ground": 0,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "shift": 60,
+      "paths": 454,
+      "ground": 0,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "shift": 70,
+      "paths": 454,
+      "ground": 0,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "shift": 80,
+      "paths": 454,
+      "ground": 0,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "shift": 90,
+      "paths": 454,
+      "ground": 0,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "shift": 100,
+      "paths": 454,
+      "ground": 0,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    }
+  ],
+  "combinations": [
+    {
+      "first": 1,
+      "second": 2,
+      "paths": 454,
+      "ground": 27,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "first": 1,
+      "second": 3,
+      "paths": 454,
+      "ground": 27,
+      "air": 114,
+      "both": 19,
+      "single": 5
+    },
+    {
+      "first": 1,
+      "second": 4,
+      "paths": 454,
+      "ground": 27,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "first": 2,
+      "second": 3,
+      "paths": 454,
+      "ground": 0,
+      "air": 114,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "first": 2,
+      "second": 4,
+      "paths": 454,
+      "ground": 0,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    },
+    {
+      "first": 3,
+      "second": 4,
+      "paths": 454,
+      "ground": 0,
+      "air": 0,
+      "both": 0,
+      "single": 0
+    }
+  ],
+  "examples": {
+    "paper_default": {
+      "start_nm": 8,
+      "wind_from_deg": -35,
+      "offset_deg": 15,
+      "wind_kt": 120.0,
+      "min_nm": 6.9329,
+      "max_nm": 8.2404,
+      "end_nm": 6.9329,
+      "close_pct": 13.33875,
+      "max_step_nm": 0.0358,
+      "max_off_line_m": 0.543941,
+      "ground": {
+        "boundaries": [
+          771
+        ],
+        "crossings": [
+          770.607514
+        ],
+        "vertical_at_crossing_kt": [
+          9.310545
+        ],
+        "min_kt": 3.329102,
+        "min_frame": 766.0,
+        "min_3d_kt": 9.778317,
+        "lowest_100_frame_mean_kt": 12.471299,
+        "mean_center": 751
+      },
+      "air": {
+        "boundaries": [
+          941
+        ],
+        "crossings": [
+          943.275633
+        ],
+        "vertical_at_crossing_kt": [
+          12.540372
+        ],
+        "min_kt": 30.87281,
+        "min_frame": 946.0,
+        "min_3d_kt": 33.340854,
+        "lowest_100_frame_mean_kt": 33.992184,
+        "mean_center": 931
+      }
+    },
+    "default_line": {
+      "start_nm": 8,
+      "wind_from_deg": -35,
+      "offset_deg": 15,
+      "wind_kt": 120.0,
+      "min_nm": 6.933388,
+      "max_nm": 8.240543,
+      "end_nm": 6.933388,
+      "close_pct": 13.332656,
+      "max_step_nm": 0.035803,
+      "max_off_line_m": 0.0,
+      "ground": {
+        "boundaries": [
+          771
+        ],
+        "crossings": [
+          770.808473
+        ],
+        "vertical_at_crossing_kt": [
+          9.308758
+        ],
+        "min_kt": 3.374153,
+        "min_frame": 736.0,
+        "min_3d_kt": 9.723035,
+        "lowest_100_frame_mean_kt": 12.506243,
+        "mean_center": 751
+      },
+      "air": {
+        "boundaries": [
+          941
+        ],
+        "crossings": [
+          943.57912
+        ],
+        "vertical_at_crossing_kt": [
+          12.537233
+        ],
+        "min_kt": 31.093994,
+        "min_frame": 946.0,
+        "min_3d_kt": 33.540684,
+        "lowest_100_frame_mean_kt": 33.986286,
+        "mean_center": 931
+      }
+    },
+    "wind_change": {
+      "start_nm": 8,
+      "wind_from_deg": -28,
+      "offset_deg": 8,
+      "wind_kt": 120.0,
+      "min_nm": 6.704402,
+      "max_nm": 8.172077,
+      "end_nm": 6.704402,
+      "close_pct": 16.194972,
+      "max_step_nm": 0.037987,
+      "max_off_line_m": 0.0,
+      "ground": {
+        "boundaries": [
+          711
+        ],
+        "crossings": [
+          710.826007
+        ],
+        "vertical_at_crossing_kt": [
+          9.327122
+        ],
+        "min_kt": 2.927393,
+        "min_frame": 746.0,
+        "min_3d_kt": 9.816373,
+        "lowest_100_frame_mean_kt": 11.870286,
+        "mean_center": 721
+      },
+      "air": {
+        "boundaries": [
+          891
+        ],
+        "crossings": [
+          892.391224
+        ],
+        "vertical_at_crossing_kt": [
+          12.850717
+        ],
+        "min_kt": 16.748459,
+        "min_frame": 916.0,
+        "min_3d_kt": 21.123497,
+        "lowest_100_frame_mean_kt": 21.783807,
+        "mean_center": 911
+      }
+    },
+    "shift_40": {
+      "start_nm": 8,
+      "wind_from_deg": -25.9,
+      "offset_deg": 2.9,
+      "wind_kt": 120.0,
+      "min_nm": 6.707862,
+      "max_nm": 8.214803,
+      "end_nm": 6.707862,
+      "close_pct": 16.151724,
+      "max_step_nm": 0.040366,
+      "max_off_line_m": 0.0,
+      "ground": {
+        "boundaries": [
+          701
+        ],
+        "crossings": [
+          700.966945
+        ],
+        "vertical_at_crossing_kt": [
+          9.371273
+        ],
+        "min_kt": 3.751509,
+        "min_frame": 696.0,
+        "min_3d_kt": 9.977757,
+        "lowest_100_frame_mean_kt": 14.949446,
+        "mean_center": 711
+      },
+      "air": {
+        "boundaries": [
+          871
+        ],
+        "crossings": [
+          875.198957
+        ],
+        "vertical_at_crossing_kt": [
+          13.087052
+        ],
+        "min_kt": 6.114633,
+        "min_frame": 876.0,
+        "min_3d_kt": 14.45902,
+        "lowest_100_frame_mean_kt": 18.955202,
+        "mean_center": 891
+      }
+    },
+    "paired": {
+      "start_nm": 6,
+      "wind_from_deg": -26,
+      "offset_deg": 0,
+      "wind_kt": 120.0,
+      "min_nm": 4.985101,
+      "max_nm": 6.398792,
+      "end_nm": 4.985101,
+      "close_pct": 16.914991,
+      "max_step_nm": 0.04195,
+      "max_off_line_m": 0.0,
+      "ground": {
+        "boundaries": [
+          721
+        ],
+        "crossings": [
+          720.831458
+        ],
+        "vertical_at_crossing_kt": [
+          9.280711
+        ],
+        "min_kt": 0.824007,
+        "min_frame": 746.0,
+        "min_3d_kt": 9.41877,
+        "lowest_100_frame_mean_kt": 13.804138,
+        "mean_center": 731
+      },
+      "air": {
+        "boundaries": [
+          871
+        ],
+        "crossings": [
+          874.46476
+        ],
+        "vertical_at_crossing_kt": [
+          13.052116
+        ],
+        "min_kt": 1.516124,
+        "min_frame": 876.0,
+        "min_3d_kt": 13.174066,
+        "lowest_100_frame_mean_kt": 20.385519,
+        "mean_center": 881
+      }
+    },
+    "paired_search": {
+      "start_nm": 6,
+      "wind_from_deg": -26,
+      "offset_deg": 0,
+      "wind_kt": 120.0,
+      "min_nm": 4.9844,
+      "max_nm": 6.3986,
+      "end_nm": 4.9844,
+      "close_pct": 16.926667,
+      "max_step_nm": 0.042,
+      "max_off_line_m": 0.662948,
+      "ground": {
+        "boundaries": [
+          721
+        ],
+        "crossings": [
+          720.819381
+        ],
+        "vertical_at_crossing_kt": [
+          9.280774
+        ],
+        "min_kt": 0.91748,
+        "min_frame": 746.0,
+        "min_3d_kt": 9.431032,
+        "lowest_100_frame_mean_kt": 13.795809,
+        "mean_center": 731
+      },
+      "air": {
+        "boundaries": [
+          871
+        ],
+        "crossings": [
+          874.401891
+        ],
+        "vertical_at_crossing_kt": [
+          13.053156
+        ],
+        "min_kt": 1.54254,
+        "min_frame": 876.0,
+        "min_3d_kt": 13.178154,
+        "lowest_100_frame_mean_kt": 20.519984,
+        "mean_center": 881
+      }
+    },
+    "paired_fine": {
+      "start_nm": 6,
+      "wind_from_deg": -26,
+      "offset_deg": 0,
+      "wind_kt": 120.0,
+      "min_nm": 5.006012,
+      "max_nm": 6.407246,
+      "end_nm": 5.006012,
+      "close_pct": 16.566459,
+      "max_step_nm": 0.004202,
+      "max_off_line_m": 0.0,
+      "ground": {
+        "boundaries": [
+          723,
+          741,
+          748
+        ],
+        "crossings": [
+          723.463041,
+          741.229042,
+          747.62313
+        ],
+        "vertical_at_crossing_kt": [
+          9.281004,
+          9.336714,
+          9.355697
+        ],
+        "min_kt": 0.03053,
+        "min_frame": 723.5,
+        "min_3d_kt": 9.282079,
+        "lowest_100_frame_mean_kt": 13.689698,
+        "mean_center": 734
+      },
+      "air": {
+        "boundaries": [
+          877
+        ],
+        "crossings": [
+          876.831518
+        ],
+        "vertical_at_crossing_kt": [
+          13.067035
+        ],
+        "min_kt": 0.32603,
+        "min_frame": 876.5,
+        "min_3d_kt": 13.063744,
+        "lowest_100_frame_mean_kt": 19.929444,
+        "mean_center": 887
+      },
+      "small_returns_m": [
+        0.322213
+      ]
+    },
+    "paired_smooth": {
+      "start_nm": 6,
+      "wind_from_deg": -26,
+      "offset_deg": 0,
+      "wind_kt": 120.0,
+      "min_nm": 5.006012,
+      "max_nm": 6.406852,
+      "end_nm": 5.006012,
+      "close_pct": 16.566459,
+      "max_step_nm": 0.004131,
+      "max_off_line_m": 0.0,
+      "ground": {
+        "boundaries": [
+          730
+        ],
+        "crossings": [
+          729.542201
+        ],
+        "vertical_at_crossing_kt": [
+          9.300507
+        ],
+        "min_kt": 0.013594,
+        "min_frame": 729.5,
+        "min_3d_kt": 9.293402,
+        "lowest_100_frame_mean_kt": 12.863545,
+        "mean_center": 733
+      },
+      "air": {
+        "boundaries": [
+          874
+        ],
+        "crossings": [
+          873.902283
+        ],
+        "vertical_at_crossing_kt": [
+          13.086572
+        ],
+        "min_kt": 0.363489,
+        "min_frame": 873.5,
+        "min_3d_kt": 13.083608,
+        "lowest_100_frame_mean_kt": 20.233241,
+        "mean_center": 886
+      },
+      "small_returns_m": []
+    },
+    "fit": {
+      "start_nm": 6.250837,
+      "wind_from_deg": -26.18292,
+      "offset_deg": 0,
+      "wind_kt": 120.0,
+      "min_nm": 5.247502,
+      "max_nm": 6.653755,
+      "end_nm": 5.247502,
+      "close_pct": 16.051215,
+      "max_step_nm": 0.004213,
+      "max_off_line_m": 0.0,
+      "ground": {
+        "boundaries": [
+          721,
+          741,
+          747
+        ],
+        "crossings": [
+          721.5,
+          741.279228,
+          746.704697
+        ],
+        "vertical_at_crossing_kt": [
+          9.29005,
+          9.352356,
+          9.368496
+        ],
+        "min_kt": 0.0,
+        "min_frame": 721.5,
+        "min_3d_kt": 9.29005,
+        "lowest_100_frame_mean_kt": 13.667822,
+        "mean_center": 733
+      },
+      "air": {
+        "boundaries": [
+          875
+        ],
+        "crossings": [
+          875.5
+        ],
+        "vertical_at_crossing_kt": [
+          13.098008
+        ],
+        "min_kt": 0.0,
+        "min_frame": 875.5,
+        "min_3d_kt": 13.098008,
+        "lowest_100_frame_mean_kt": 20.114532,
+        "mean_center": 886
+      },
+      "small_returns_m": [
+        0.240294
+      ]
+    },
+    "fit_smooth": {
+      "start_nm": 6.401128,
+      "wind_from_deg": -26.094405,
+      "offset_deg": 0,
+      "wind_kt": 120.0,
+      "min_nm": 5.376735,
+      "max_nm": 6.789987,
+      "end_nm": 5.376735,
+      "close_pct": 16.003326,
+      "max_step_nm": 0.004137,
+      "max_off_line_m": 0.0,
+      "ground": {
+        "boundaries": [
+          721
+        ],
+        "crossings": [
+          721.5
+        ],
+        "vertical_at_crossing_kt": [
+          9.30493
+        ],
+        "min_kt": 0.0,
+        "min_frame": 721.5,
+        "min_3d_kt": 9.298637,
+        "lowest_100_frame_mean_kt": 12.708704,
+        "mean_center": 730
+      },
+      "air": {
+        "boundaries": [
+          871
+        ],
+        "crossings": [
+          871.5
+        ],
+        "vertical_at_crossing_kt": [
+          13.136285
+        ],
+        "min_kt": 0.0,
+        "min_frame": 871.5,
+        "min_3d_kt": 13.136285,
+        "lowest_100_frame_mean_kt": 20.533432,
+        "mean_center": 884
+      },
+      "small_returns_m": []
+    },
+    "fit_middle": {
+      "start_nm": 3.879585,
+      "wind_from_deg": -18.900369,
+      "offset_deg": 0,
+      "wind_kt": 120.0,
+      "min_nm": 2.577559,
+      "max_nm": 4.087574,
+      "end_nm": 2.577559,
+      "close_pct": 33.560943,
+      "max_step_nm": 0.003968,
+      "max_off_line_m": 0.0,
+      "ground": {
+        "boundaries": [
+          721
+        ],
+        "crossings": [
+          721.5
+        ],
+        "vertical_at_crossing_kt": [
+          9.337252
+        ],
+        "min_kt": 0.0,
+        "min_frame": 721.5,
+        "min_3d_kt": 9.337252,
+        "lowest_100_frame_mean_kt": 13.992314,
+        "mean_center": 727
+      },
+      "air": {
+        "boundaries": [
+          890
+        ],
+        "crossings": [
+          890.5
+        ],
+        "vertical_at_crossing_kt": [
+          12.818962
+        ],
+        "min_kt": 0.0,
+        "min_frame": 890.5,
+        "min_3d_kt": 12.818962,
+        "lowest_100_frame_mean_kt": 16.393318,
+        "mean_center": 899
+      },
+      "small_returns_m": []
+    }
+  },
+  "controls": {
+    "turn": {
+      "ground": [
+        722.149834
+      ],
+      "air": [
+        887.295791
+      ],
+      "min_ground_kt": 2.44331,
+      "min_air_kt": 0.999471,
+      "start_nm": 9.0,
+      "end_nm": 8.065497,
+      "max_nm": 9.469904,
+      "close_pct": 10.383368,
+      "real_min_ground_kt": 101.091336,
+      "real_min_air_kt": 179.998386
+    },
+    "chord": {
+      "ground": [],
+      "air": [],
+      "min_ground_kt": 98.524283,
+      "min_air_kt": 218.524283,
+      "start_nm": 9.0,
+      "end_nm": 8.065497,
+      "max_nm": 9.0,
+      "close_pct": 10.383368,
+      "real_min_ground_kt": 101.091336,
+      "real_min_air_kt": 179.998386
+    },
+    "turn_9.2": {
+      "ground": [
+        718.344574
+      ],
+      "air": [
+        886.16667
+      ],
+      "min_ground_kt": 1.46796,
+      "min_air_kt": 0.126998,
+      "start_nm": 9.2,
+      "end_nm": 8.228327,
+      "max_nm": 9.647065,
+      "close_pct": 10.561661,
+      "real_min_ground_kt": 101.091336,
+      "real_min_air_kt": 179.998386
+    },
+    "chord_9.2": {
+      "ground": [],
+      "air": [],
+      "min_ground_kt": 93.702215,
+      "min_air_kt": 213.702215,
+      "start_nm": 9.2,
+      "end_nm": 8.228327,
+      "max_nm": 9.2,
+      "close_pct": 10.561661,
+      "real_min_ground_kt": 101.091336,
+      "real_min_air_kt": 179.998386
+    },
+    "smooth_7.2": {
+      "ground": [
+        723.748398
+      ],
+      "air": [
+        868.194891
+      ],
+      "min_ground_kt": 1.650502,
+      "min_air_kt": 1.984431,
+      "start_nm": 7.2,
+      "end_nm": 6.486206,
+      "max_nm": 7.841651,
+      "close_pct": 9.913807,
+      "real_min_ground_kt": 169.506784,
+      "real_min_air_kt": 258.796179
+    },
+    "smooth_7.3": {
+      "ground": [
+        722.167923
+      ],
+      "air": [
+        867.624165
+      ],
+      "min_ground_kt": 2.793221,
+      "min_air_kt": 1.460987,
+      "start_nm": 7.3,
+      "end_nm": 6.567878,
+      "max_nm": 7.929287,
+      "close_pct": 10.02907,
+      "real_min_ground_kt": 169.506784,
+      "real_min_air_kt": 258.796179
+    }
+  }
+}

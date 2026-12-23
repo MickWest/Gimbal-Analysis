@@ -4,6 +4,8 @@ The [U.S. Navy’s Gimbal video](https://www.dvidshub.net/video/956955/gimbal-ua
 
 **Draft.** Mick West directed this investigation. He has [argued since 2017](https://arxiv.org/pdf/2306.08773v2#page=17) for one of the explanations tested here, a distant aircraft with rotating glare. He is very confident about the glare and moderately confident about the distant jet. Those are his personal judgments. The tests here establish neither. AI tools helped write the code and run [local checks](Verification.md) on the measurements, timing and model comparisons. No independent human replication is documented.
 
+**Our standard.** We adopt Open Source Analysis (OSA) 0.1 draft for this investigation. Every response must open with the question or objection and give the answer, evidence and outcome together. [Read the responses](Responses.md) · [Ask a question](Verification.md#report-a-correction)
+
 Run `python3 tools/verify.py --recompute` from this folder with Python 3.11 to check the [saved results](Verification.md#run-the-short-checks) offline. The [Navy recording](Studies/Katana/source/GIMBAL.wmv), measurements and code are included. [Remeasuring other recordings](Claims/Reproduce.md#from-the-recordings-and-authors-code) takes additional inputs.
 
 Watch the bright shape near the center of the picture as the clouds move behind it. When the display switches from white-hot to black-hot, the shape becomes dark. In the last few seconds, it appears to rotate.
@@ -33,7 +35,9 @@ The competing explanation that West favors is that the camera tracked a distant 
 See [what the evidence settles about reversal, downward pan and rotating glare](Claims/Outcomes.md).
 
 - [Did the rotation coincide with a reversal?](Claims/Outcomes.md#reversal-and-rotation) In the published example the ground track reverses about three seconds before the long turn. The motion through the air reverses about half a second after it. [One graph](Claims/FrameTiming.md) shows both.
+- [Can a different path put two stops in two turns?](Studies/Reconstruction/timing/docs/TwoStops.md) Yes. Peings’s proposed sequence works for horizontal motion. A [simulated source](Studies/Reconstruction/timing/docs/TwoStops.md#can-the-match-occur-when-the-source-never-stops) that keeps moving also gives both apparent stops.
 - [What rises relative to the clouds?](Claims/RiseMeasurements.md) The dark patch rises about 2.6 pixels in the main comparison. An error of 1.5° in the level would cancel that. The aircraft symbol moves farther.
+- [Does the panorama show 0.4° of camera tilt?](Claims/Tilt.md) At 20 seconds the [same cloud matches](Claims/Tilt.md#where-is-the-frame-at-20-seconds) give 0.353° down with bank plus pitch and 0.041° with projected aircraft up. Early cloud streaks favor projected up if they trace horizontal.
 - [Does glare survive the shape tests?](Claims/Glare.md) A fixed outline turning in place fails. Other optical models reproduce some of the changes and miss others.
 
 The [media catalog](Media/README.md) has stills and file details only. The 17 demonstration videos and five survey archives are unavailable for download.

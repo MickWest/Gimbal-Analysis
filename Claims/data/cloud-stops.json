@@ -1,0 +1,458 @@
+{
+  "turn_measured_px": [
+    100.985679,
+    2.654908
+  ],
+  "grid_0_half_1_frame": [
+    19,
+    23,
+    30
+  ],
+  "cases": {
+    "original": {
+      "model": "smooth",
+      "near_start_nm": 7.3,
+      "wind_from_deg": -35,
+      "cloud_kt": 17.0,
+      "cloud_from_deg": -65.0,
+      "added_drift_kt": 0.0,
+      "far_start_nm": 24.326287,
+      "far_end_nm": 23.832927,
+      "alt_ft": 20363.004817,
+      "ground_kt": 169.510062,
+      "air_kt": 258.800123,
+      "rms_px": [
+        0.953829,
+        0.592032
+      ],
+      "max_px": [
+        3.687915,
+        2.511939
+      ],
+      "local_rms_px": 1.645163,
+      "display_fraction": 0.695652,
+      "long_turn_px": [
+        97.316014,
+        1.690996
+      ],
+      "late_hold_rms_px": [
+        1.218449,
+        0.731798
+      ],
+      "original_cloud_rms_px": [
+        0.953829,
+        0.592032
+      ],
+      "without_roll_rms_px": [
+        3.870317,
+        49.411843
+      ],
+      "without_roll_long_turn_px": [
+        98.225685,
+        -0.896494
+      ],
+      "strict": false,
+      "nearest_frame": true,
+      "ten_frame": {
+        "ground": [
+          722.167884
+        ],
+        "air": [
+          867.623984
+        ],
+        "closure": 10.029049,
+        "max_nm": 7.929289,
+        "end_nm": 6.567879,
+        "climb_kt": [
+          7.015085,
+          11.04229
+        ],
+        "min_ground": 2.793251,
+        "min_air": 1.460825
+      },
+      "five_frame": {
+        "ground": [
+          721.563002
+        ],
+        "air": [
+          869.348126
+        ],
+        "closure": 10.029049,
+        "max_nm": 7.929289,
+        "end_nm": 6.567879,
+        "climb_kt": [
+          7.014601,
+          11.04383
+        ],
+        "min_ground": 2.658183,
+        "min_air": 1.364103
+      },
+      "chord": {
+        "ground": [],
+        "air": [],
+        "closure": 10.029049,
+        "max_nm": 7.3,
+        "end_nm": 6.567879,
+        "climb_kt": [],
+        "min_ground": 110.362227,
+        "min_air": 230.362227
+      }
+    },
+    "omitted": {
+      "model": "smooth_hold",
+      "near_start_nm": 7.35,
+      "wind_from_deg": -35,
+      "cloud_kt": 17.0,
+      "cloud_from_deg": -65.0,
+      "added_drift_kt": 0.0,
+      "far_start_nm": 24.33823,
+      "far_end_nm": 23.864639,
+      "alt_ft": 20360.984397,
+      "ground_kt": 171.448901,
+      "air_kt": 261.085126,
+      "rms_px": [
+        0.963818,
+        0.677324
+      ],
+      "max_px": [
+        3.267698,
+        2.026215
+      ],
+      "local_rms_px": 1.64552,
+      "display_fraction": 0.671498,
+      "long_turn_px": [
+        97.220768,
+        1.664422
+      ],
+      "late_hold_rms_px": [
+        1.345857,
+        1.29073
+      ],
+      "original_cloud_rms_px": [
+        0.963818,
+        0.677324
+      ],
+      "without_roll_rms_px": [
+        3.682652,
+        50.319114
+      ],
+      "without_roll_long_turn_px": [
+        98.255025,
+        -0.80511
+      ],
+      "strict": true,
+      "nearest_frame": true,
+      "ten_frame": {
+        "ground": [
+          722.484705
+        ],
+        "air": [
+          868.243454
+        ],
+        "closure": 10.02551,
+        "max_nm": 7.975021,
+        "end_nm": 6.613125,
+        "climb_kt": [
+          7.033466,
+          11.053421
+        ],
+        "min_ground": 2.554818,
+        "min_air": 2.013766
+      },
+      "five_frame": {
+        "ground": [
+          721.715595
+        ],
+        "air": [
+          869.651726
+        ],
+        "closure": 10.02551,
+        "max_nm": 7.975021,
+        "end_nm": 6.613125,
+        "climb_kt": [
+          7.032867,
+          11.054651
+        ],
+        "min_ground": 2.419269,
+        "min_air": 1.916672
+      },
+      "chord": {
+        "ground": [],
+        "air": [],
+        "closure": 10.02551,
+        "max_nm": 7.35,
+        "end_nm": 6.613125,
+        "climb_kt": [],
+        "min_ground": 109.866545,
+        "min_air": 229.866545
+      }
+    },
+    "drift": {
+      "model": "smooth",
+      "near_start_nm": 6.5,
+      "wind_from_deg": -32,
+      "cloud_kt": 14.726224,
+      "cloud_from_deg": -43.66924,
+      "added_drift_kt": 6.282468,
+      "far_start_nm": 24.326287,
+      "far_end_nm": 23.832932,
+      "alt_ft": 20363.004817,
+      "ground_kt": 174.731035,
+      "air_kt": 258.800123,
+      "rms_px": [
+        0.953951,
+        0.592033
+      ],
+      "max_px": [
+        3.695203,
+        2.512069
+      ],
+      "local_rms_px": 1.645162,
+      "display_fraction": 0.695652,
+      "long_turn_px": [
+        97.316433,
+        1.691016
+      ],
+      "late_hold_rms_px": [
+        1.215699,
+        0.731722
+      ],
+      "original_cloud_rms_px": [
+        38.371887,
+        0.662387
+      ],
+      "without_roll_rms_px": [
+        3.874232,
+        49.411934
+      ],
+      "without_roll_long_turn_px": [
+        98.226105,
+        -0.896485
+      ],
+      "strict": true,
+      "nearest_frame": true,
+      "ten_frame": {
+        "ground": [
+          720.30768
+        ],
+        "air": [
+          874.000776
+        ],
+        "closure": 13.593646,
+        "max_nm": 6.999124,
+        "end_nm": 5.616413,
+        "climb_kt": [
+          7.266348,
+          11.238884
+        ],
+        "min_ground": 2.960461,
+        "min_air": 1.698267
+      },
+      "five_frame": {
+        "ground": [
+          720.665985
+        ],
+        "air": [
+          872.473322
+        ],
+        "closure": 13.593646,
+        "max_nm": 6.999124,
+        "end_nm": 5.616413,
+        "climb_kt": [
+          7.266587,
+          11.23747
+        ],
+        "min_ground": 2.836032,
+        "min_air": 1.618177
+      },
+      "chord": {
+        "ground": [],
+        "air": [],
+        "closure": 13.593646,
+        "max_nm": 6.5,
+        "end_nm": 5.616413,
+        "climb_kt": [],
+        "min_ground": 96.689047,
+        "min_air": 216.689047
+      }
+    },
+    "upward": {
+      "model": "smooth",
+      "near_start_nm": 6.6,
+      "wind_from_deg": -32,
+      "cloud_kt": 14.726224,
+      "cloud_from_deg": -43.66924,
+      "added_drift_kt": 6.282468,
+      "far_start_nm": 24.326287,
+      "far_end_nm": 23.832932,
+      "alt_ft": 20363.004817,
+      "ground_kt": 174.731035,
+      "air_kt": 258.800123,
+      "rms_px": [
+        0.953951,
+        0.592033
+      ],
+      "max_px": [
+        3.695203,
+        2.512069
+      ],
+      "local_rms_px": 1.645162,
+      "display_fraction": 0.695652,
+      "long_turn_px": [
+        97.316433,
+        1.691016
+      ],
+      "late_hold_rms_px": [
+        1.215699,
+        0.731722
+      ],
+      "original_cloud_rms_px": [
+        38.371887,
+        0.662387
+      ],
+      "without_roll_rms_px": [
+        3.874232,
+        49.411934
+      ],
+      "without_roll_long_turn_px": [
+        98.226105,
+        -0.896485
+      ],
+      "strict": true,
+      "nearest_frame": true,
+      "ten_frame": {
+        "ground": [
+          718.750095
+        ],
+        "air": [
+          873.473228
+        ],
+        "closure": 13.62992,
+        "max_nm": 7.088994,
+        "end_nm": 5.700425,
+        "climb_kt": [
+          7.245867,
+          11.22176
+        ],
+        "min_ground": 1.879732,
+        "min_air": 2.135807
+      },
+      "five_frame": {
+        "ground": [
+          719.914722
+        ],
+        "air": [
+          872.214498
+        ],
+        "closure": 13.62992,
+        "max_nm": 7.088994,
+        "end_nm": 5.700425,
+        "climb_kt": [
+          7.246726,
+          11.220589
+        ],
+        "min_ground": 1.754923,
+        "min_air": 2.055709
+      },
+      "chord": {
+        "ground": [],
+        "air": [],
+        "closure": 13.62992,
+        "max_nm": 6.6,
+        "end_nm": 5.700425,
+        "climb_kt": [],
+        "min_ground": 94.560494,
+        "min_air": 214.560494
+      }
+    },
+    "tuned": {
+      "model": "smooth",
+      "near_start_nm": 6.425686,
+      "wind_from_deg": -31.867851,
+      "cloud_kt": 14.672434,
+      "cloud_from_deg": -42.610977,
+      "added_drift_kt": 6.559141,
+      "far_start_nm": 24.326287,
+      "far_end_nm": 23.832933,
+      "alt_ft": 20363.004817,
+      "ground_kt": 174.9667,
+      "air_kt": 258.800123,
+      "rms_px": [
+        0.953956,
+        0.592033
+      ],
+      "max_px": [
+        3.69552,
+        2.512075
+      ],
+      "local_rms_px": 1.645162,
+      "display_fraction": 0.695652,
+      "long_turn_px": [
+        97.316451,
+        1.691017
+      ],
+      "late_hold_rms_px": [
+        1.21558,
+        0.731719
+      ],
+      "original_cloud_rms_px": [
+        40.040575,
+        0.667913
+      ],
+      "without_roll_rms_px": [
+        3.874402,
+        49.411938
+      ],
+      "without_roll_long_turn_px": [
+        98.226124,
+        -0.896484
+      ],
+      "strict": true,
+      "nearest_frame": true,
+      "ten_frame": {
+        "ground": [
+          720.831454
+        ],
+        "air": [
+          874.464758
+        ],
+        "closure": 13.748372,
+        "max_nm": 6.923728,
+        "end_nm": 5.542259,
+        "climb_kt": [
+          7.285549,
+          11.25408
+        ],
+        "min_ground": 3.319661,
+        "min_air": 1.303655
+      },
+      "five_frame": {
+        "ground": [
+          720.918715
+        ],
+        "air": [
+          872.701002
+        ],
+        "closure": 13.748372,
+        "max_nm": 6.923728,
+        "end_nm": 5.542259,
+        "climb_kt": [
+          7.28558,
+          11.252454
+        ],
+        "min_ground": 3.195776,
+        "min_air": 1.223954
+      },
+      "chord": {
+        "ground": [],
+        "air": [],
+        "closure": 13.748372,
+        "max_nm": 6.425686,
+        "end_nm": 5.542259,
+        "climb_kt": [],
+        "min_ground": 97.009955,
+        "min_air": 217.009955
+      }
+    }
+  }
+}

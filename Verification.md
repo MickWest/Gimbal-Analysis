@@ -6,6 +6,8 @@ Start with a sentence you can test. Record the Git commit or save the exact page
 
 The [full review](verification/FullReview.md) lists 25 problems found in this repository and how each was answered. The [Katana endpoint review](verification/STATUS.md) includes the reproduction from the recording, a challenge to the leveling rules and a cloud model that failed between the endpoints.
 
+The [two-stop review](verification/TwoStops.md) tests Peings’s proposed sequence on a different path. The short checks [recount the matches](tests/test_paired.py). For a full recalculation, use `python3 timing/scripts/paired.py --check` in `Studies/Reconstruction` with the [study environment](Studies/Reconstruction/timing/docs/TwoStopsMethods.md#repeat-offline).
+
 ## Check Figure 7 by hand
 
 Open the [modeled speeds](Studies/Reconstruction/timing/results/model.csv). The point labeled 891 averages ten speeds. The first covers 881–891 and the last covers 971–981. The center of the full window is (881 + 981) / 2 = **931**. Compare both labels with the [measured image angle](Studies/Rotation/results/axis.csv). Changing the timestamp leaves the speeds themselves unchanged. The window overlaps the rotation. Identifying a reversal on radar would require a synchronized track.
@@ -61,6 +63,8 @@ From `Studies/Reconstruction/`, run `python3 scripts/compare.py` to check the 34
 The [Katana file checks](Studies/Katana/verification/STATUS.md) cover four lists. Only the cloud motion list requires restored videos. A hash match identifies the input. An independent check also tests the calculation or repeats the measurement.
 
 ## Report a correction
+
+Start with your question or objection in plain language. A proposed solution is optional. Keep private information out of public issues. When issues are unavailable, use the contact details on [Mick West’s website](https://mickwest.com/). See the [questions, answers and response procedure](Responses.md).
 
 Open one issue in this repository for a result that affects several studies. Give the [claim or passage](README.md), version, affected rows or frames, expected result, observed result and a way to repeat your test. Link the other affected studies in the same issue. A challenge can be a question in plain language. An error in another project’s code also belongs with its authors, as in the [Figure 7 report](https://github.com/ypeings/Gimbal-UAP/issues/1).
 

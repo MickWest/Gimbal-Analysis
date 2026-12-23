@@ -8,6 +8,7 @@ Give the steps, controls and outputs before and after. Explain any changed toler
 
 ## Record
 
+- [ ] Each reply opens with the question or objection, includes the answer and outcome, and appears in [the response index](../Responses.md).
 - [ ] I can repeat the changed step from the documented inputs.
 - [ ] I checked that the README opening still describes the evidence, scope and current conclusions.
 - [ ] I linked new run reports and marked affected older checks for a rerun in [verification status](../Verification.md).

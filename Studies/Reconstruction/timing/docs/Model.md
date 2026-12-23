@@ -11,6 +11,8 @@ In the 8 nautical mile example in [Peings and von Rennenkampff, pp. 11–14](htt
 
 Figure 7 marks the first rotation at 720 and shades frames 861–920 for the long rotation. The ground minimum's center falls 31 frames after that first marker. The air minimum's center falls 11 frames after the shaded band. Both averages include some of the marked rotation. Their centers describe the averaging windows. Neither gives an exact time for a maneuver.
 
+**[What happens if we change the path?](TwoStops.md)** Peings points out that other settings can put the speed minima inside both rotations. We test that proposal separately, including the stronger condition of zero horizontal speed.
+
 ## Why the difference is 40 frames
 
 The [published program](https://github.com/ypeings/Gimbal-UAP/blob/0ed79b37dafc5f263ee24102ba7cc41310e5180f/Gimbal_LoS_main.py#L304-L400) computes horizontal speed from positions ten frames apart. In the row for frame 891 the first speed uses frames 881 and 891. The program averages it with the next nine speeds, ending with the interval 971–981. The midpoint of 881–981 is 931.

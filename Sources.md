@@ -8,6 +8,8 @@ The [claim index](Claims/Claims.md) paraphrases [Marik von Rennenkampff’s pres
 
 [Peings and von Rennenkampff’s paper](https://arxiv.org/abs/2306.08773v2) and its [source revision](https://github.com/ypeings/Gimbal-UAP/tree/0ed79b37dafc5f263ee24102ba7cc41310e5180f) support a separate [reconstruction test](Studies/Reconstruction/README.md). The [survey](Studies/Reconstruction/survey/SOURCES.md) records its own inputs. The [IB6830 project](https://github.com/MickWest/Gimbal-IB6830-Attenuation/blob/207ec50b37659af2457e29f902be7fdbdc65c71e/README.md) examines a separate recording of an identified airliner.
 
+[Yannick Peings (@The_Cholla)](https://www.metabunk.org/posts/267727/) discussed [changing the settings](https://x.com/The_Cholla/status/2135476107541438935), [the timing of minima](https://x.com/The_Cholla/status/2135486261804638695) and [two zero speeds](https://x.com/The_Cholla/status/2135507451994640516) on 22 December 2026. The [response](Studies/Reconstruction/timing/docs/TwoStops.md) quotes the third post for analysis. We derived the [aircraft and bearing table](Studies/Reconstruction/timing/results/paired/inputs.csv) from [Peings and von Rennenkampff’s data](https://github.com/ypeings/Gimbal-UAP/blob/0ed79b37dafc5f263ee24102ba7cc41310e5180f/Data_Banking-Az-nFov). The [derivation and plots](Studies/Reconstruction/timing/docs/TwoStopsMethods.md) are by Gimbal Analysis.
+
 ## Images used for measurements
 
 These excerpts let readers check the positions, display readings and timing discussed in the analysis. We use them for criticism and analysis under fair use. The source recordings and edits retain their original credits. The project does not grant a license to reuse third-party material.

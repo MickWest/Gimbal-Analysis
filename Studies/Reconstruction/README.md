@@ -8,6 +8,8 @@ In January 2015, a [U.S. Navy F/A-18 crew](https://www.aaro.mil/UAP-Cases/Offici
 
 [Yannick Peings and Marik von Rennenkampff](https://arxiv.org/pdf/2306.08773v2#page=11) describe a nearby path that reverses over the ground and climbs. They distinguish the earlier ground reversal from a later slowdown through the air. In a [later presentation](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=673s), von Rennenkampff argues that the long rotation precisely matches a reversal in the reconstruction and on radar.
 
+**[Can one path stop over the ground at the first bump and through the air during the long rotation?](timing/docs/TwoStops.md)** Peings asks about other nearby paths. We found examples that meet both conditions horizontally and tested how much the timing tells us.
+
 The camera gives us a direction. We can move a target along that line of sight without changing where it appears. Three checks help separate what the footage shows from what the reconstruction assumes.
 
 - [What did the aircrew report?](docs/Graves.md) Ryan Graves described a reversal seen from above. He later credited a reconstruction for the proposed climb.

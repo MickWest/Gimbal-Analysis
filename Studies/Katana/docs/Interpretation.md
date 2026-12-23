@@ -88,7 +88,7 @@ The [presentation](../PROVENANCE.md#s3--the-statements-tested) argues that a dis
 
 1. **What we measured.** [The fit](../scripts/analyze.py) takes cloud matches, display readings and a choice of rotation. Search for `solve` and `conditional_down_deg`. No target range, altitude, speed or predicted jet path enters the calculation. [The rotation comparison](#two-operations-anyone-can-compare) shows how the vertical measurement changes. The cloud example above concerns its physical interpretation.
 2. **What a zero prediction would mean.** If a specified path predicts zero apparent drop *in these coordinates*, the difference from the bank-plus-pitch fit with 3.6° baseline pitch is 0.361°. If the combined error bound were smaller than that difference, the model would fail this test. The 1.483 px fit residual measures disagreement between aligned patches. It gives no bound on a common leveling error. The 0.01° software comparison tolerance is also not such a bound.
-3. **What is missing.** This study has yet to calculate that prediction for a specific distant path or establish the error bound. A proposed nearby path would need the same test. That is why the [verification record](../verification/STATUS.md) leaves both possibilities **open**.
+3. **What is missing.** A [follow-up with specific distant flights](../../../Claims/Tilt.md) now repeats the stitch on predicted cloud positions. A fitted 24.71 NM flight gives 0.366° apparent drop. The error bound and an independently calibrated comparison with a nearby path remain open. See the [verification record](../verification/STATUS.md).
 
 ## A test that could change the conclusion
 

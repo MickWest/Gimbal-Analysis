@@ -1,0 +1,64 @@
+"""Verify the Gimbal response index and the question-first format offline."""
+import csv
+from pathlib import Path
+import re
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def check_response(text):
+    title, _, rest = text.strip().partition("\n")
+    if not title.startswith("# ") or not rest.strip().startswith(("## Question\n", "## Objection\n")):
+        raise ValueError("Put the question or objection immediately below the title")
+    sections = re.split(r"^## (.+)$", rest, flags=re.M)
+    headings, bodies = sections[1::2], sections[2::2]
+    if headings[1:2] != ["Answer"] or headings[-1] != "Outcome":
+        raise ValueError("Give the answer next and the outcome last")
+    if any(not body.strip() for body in bodies) or len(set(headings)) != len(headings):
+        raise ValueError("Missing or repeated section")
+    if not re.search(r"\b(Draft|Internally checked|Independently checked)\b", bodies[-1]):
+        raise ValueError("Missing review status")
+
+
+class Responses(unittest.TestCase):
+    def test_registered_articles(self):
+        index = (ROOT / "Responses.md").read_text()
+        entries = re.findall(r"^\| \[(Q\d+)\]\(([^)]+\.md)\) \|", index, re.M)
+        self.assertTrue(entries)
+        paths = {path for _, path in entries}
+        self.assertEqual(len(paths), len(entries))
+        self.assertEqual(len({key for key, _ in entries}), len(entries))
+        for path in paths:
+            with self.subTest(path=path):
+                check_response((ROOT / path).read_text())
+        for line in (ROOT / "Files.sha256").read_text().splitlines():
+            path = line.split("  ", 1)[1]
+            if not path.endswith(".md"):
+                continue
+            text = (ROOT / path).read_text()
+            if re.search(r"^## (Question|Objection)$", text, re.M) and "\n## Answer\n" in text:
+                self.assertIn(path, paths, "Register the response in Responses.md")
+
+    def test_reject_incomplete_reply(self):
+        text = "# Title\n## Question\nWhy?\n## Answer\nBecause.\n## Outcome\nDraft"
+        check_response(text)
+        check_response(text.replace("Question", "Objection"))
+        for bad in (text.replace("Why?", ""), text.replace("## Question", "Summary\n## Question"),
+                    text.replace("## Answer", "## Discussion"), text.replace("Draft", "Unknown")):
+            with self.assertRaises(ValueError):
+                check_response(bad)
+
+    def test_twenty_seconds(self):
+        with (ROOT / "Claims/data/orientation_paths.csv").open(newline="") as f:
+            points = {(r["method"], int(r["frame"])): float(r["y_px"]) for r in csv.DictReader(f)}
+        for law, middle, end in (("additive", .3534064, .3612047), ("projected", .0411780, .0345093)):
+            for frame, expected in ((600, middle), (1030, end)):
+                change = points[law, frame] - points[law, 0]
+                self.assertAlmostEqual(change * .35 / 428, expected, delta=1e-7)
+        with (ROOT / "Studies/Katana/results/streaks.csv").open(newline="") as f:
+            rows = list(csv.DictReader(f))
+        self.assertEqual([int(r["frame"]) for r in rows], list(range(0, 1031, 5)))
+        self.assertEqual(sum(abs(float(r["projected_residual"])) < abs(float(r["additive_residual"]))
+                             for r in rows[:100]), 89)
+        self.assertAlmostEqual(float(rows[120]["streak_drop"]), .070223, places=6)

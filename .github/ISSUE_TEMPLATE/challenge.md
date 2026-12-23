@@ -1,8 +1,12 @@
 ---
-name: Challenge a claim
-about: Identify a specific error, missing input or disputed inference
-title: "[Challenge] "
+name: Ask a question or challenge a claim
+about: Ask about a result, identify an error or question an inference
+title: "[Question] "
 ---
+
+**Question or objection**
+
+What would you like us to check? A question alone is enough. Omit private information. Use the sections below where applicable.
 
 **Claim and version**
 
