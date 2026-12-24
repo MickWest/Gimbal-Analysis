@@ -1,0 +1,158 @@
+{
+  "fps": 30,
+  "frames": 1031,
+  "initial_heading_deg": 315,
+  "earth_radius_m": 6378137,
+  "platform_tas_knots": 351,
+  "target_speed_knots": 340,
+  "initial_range_nm": 32,
+  "cloud_altitude_m": 3578.3520000000003,
+  "choices": {
+    "turnRate": "Match Clouds",
+    "azSources": "Az Markus Smoothed",
+    "LOSTraverseSelect": "Const Air Spd",
+    "bank": "Recorded Angle",
+    "glareAngle": "Markus Keyframe"
+  },
+  "elevation": {
+    "start": -2.01,
+    "rise": 0.025
+  },
+  "jet_pitch_deg": 3.6,
+  "declared_winds": {
+    "localWind": {
+      "from": 270,
+      "knots": 120
+    },
+    "targetWind": {
+      "from": 274,
+      "knots": 65
+    },
+    "cloudWind": {
+      "from": 240,
+      "knots": 17
+    }
+  },
+  "samples": [
+    {
+      "frame": 0,
+      "az": -53.78738729,
+      "el": -2.01,
+      "bank": -22.6,
+      "platform_altitude_m": 7620,
+      "target_altitude_m": 5816.128592227586,
+      "turn_rate_deg_s": -0.7116842693198916,
+      "bank_turn_rate_deg_s": -1.2910541396311728
+    },
+    {
+      "frame": 100,
+      "az": -49.70314054,
+      "el": -2.0075751697381183,
+      "bank": -26.4,
+      "platform_altitude_m": 7620.000316828489,
+      "target_altitude_m": 5811.276447692886,
+      "turn_rate_deg_s": -1.5551865398712963,
+      "bank_turn_rate_deg_s": -1.5396269430714338
+    },
+    {
+      "frame": 200,
+      "az": -45.18554947,
+      "el": -2.0051503394762364,
+      "bank": -26.5,
+      "platform_altitude_m": 7620.000633644871,
+      "target_altitude_m": 5807.230873935856,
+      "turn_rate_deg_s": -1.5083334923015155,
+      "bank_turn_rate_deg_s": -1.546379956999366
+    },
+    {
+      "frame": 300,
+      "az": -39.97015337,
+      "el": -2.002725509214355,
+      "bank": -30.3,
+      "platform_altitude_m": 7620.000950468704,
+      "target_altitude_m": 5804.002519642003,
+      "turn_rate_deg_s": -1.8749135889801736,
+      "bank_turn_rate_deg_s": -1.8124043734326694
+    },
+    {
+      "frame": 400,
+      "az": -34.31704548,
+      "el": -2.000300678952473,
+      "bank": -30.9,
+      "platform_altitude_m": 7620.001267284155,
+      "target_altitude_m": 5801.665244731121,
+      "turn_rate_deg_s": -1.8015326134605079,
+      "bank_turn_rate_deg_s": -1.8562443882419435
+    },
+    {
+      "frame": 500,
+      "az": -28.76718118,
+      "el": -1.9978758486905914,
+      "bank": -31,
+      "platform_altitude_m": 7620.001584106125,
+      "target_altitude_m": 5800.139363588765,
+      "turn_rate_deg_s": -1.7695967679629596,
+      "bank_turn_rate_deg_s": -1.8636042790308385
+    },
+    {
+      "frame": 600,
+      "az": -22.42766469,
+      "el": -1.9954510184287098,
+      "bank": -34.9,
+      "platform_altitude_m": 7620.001900925301,
+      "target_altitude_m": 5799.366066738963,
+      "turn_rate_deg_s": -2.1048897338259165,
+      "bank_turn_rate_deg_s": -2.1636770845483344
+    },
+    {
+      "frame": 700,
+      "az": -15.69085219,
+      "el": -1.993026188166828,
+      "bank": -34.5,
+      "platform_altitude_m": 7620.002217748202,
+      "target_altitude_m": 5799.297081078403,
+      "turn_rate_deg_s": -2.1861366638449855,
+      "bank_turn_rate_deg_s": -2.1316420061266053
+    },
+    {
+      "frame": 800,
+      "az": -8.378989968,
+      "el": -1.9906013579049464,
+      "bank": -37.6,
+      "platform_altitude_m": 7620.00253456831,
+      "target_altitude_m": 5799.733177839778,
+      "turn_rate_deg_s": -2.470154084557279,
+      "bank_turn_rate_deg_s": -2.388521486704546
+    },
+    {
+      "frame": 900,
+      "az": -0.579367283,
+      "el": -1.9881765276430647,
+      "bank": -35.2,
+      "platform_altitude_m": 7620.002851383761,
+      "target_altitude_m": 5800.480225325562,
+      "turn_rate_deg_s": -1.8327498297773035,
+      "bank_turn_rate_deg_s": -2.187908748628016
+    },
+    {
+      "frame": 1000,
+      "az": 4.977854246,
+      "el": -1.985751697381183,
+      "bank": -30.4,
+      "platform_altitude_m": 7620.003168208525,
+      "target_altitude_m": 5801.288092432544,
+      "turn_rate_deg_s": -1.6157284032672268,
+      "bank_turn_rate_deg_s": -1.8196734846297051
+    },
+    {
+      "frame": 1030,
+      "az": 6.4,
+      "el": -1.9850242483026186,
+      "bank": -29.9,
+      "platform_altitude_m": 7620.003263255581,
+      "target_altitude_m": 5801.51902076602,
+      "turn_rate_deg_s": -1.5028771199329123,
+      "bank_turn_rate_deg_s": -1.7834751611283273
+    }
+  ]
+}

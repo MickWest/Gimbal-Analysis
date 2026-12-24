@@ -1,0 +1,453 @@
+[
+  {
+    "path": "Turn50",
+    "aim": "bumps",
+    "frames": 1031,
+    "digitChecks": {
+      "airspeed": {
+        "equal": 1031,
+        "ambiguous": 74,
+        "offOnClear": 0
+      },
+      "mach": {
+        "equal": 995,
+        "ambiguous": 0,
+        "offOnClear": 36
+      },
+      "altitude": {
+        "equal": 947,
+        "ambiguous": 0,
+        "offOnClear": 84
+      }
+    },
+    "downTwo": 1031,
+    "azSamples": 172,
+    "allFiveAtSamples": 139,
+    "azMaxAbs": 0.56332,
+    "azMismatches": [
+      {
+        "frame": 15,
+        "video": -54,
+        "model": -53.46925,
+        "rounded": -53
+      },
+      {
+        "frame": 81,
+        "video": -51,
+        "model": -50.49596,
+        "rounded": -50
+      },
+      {
+        "frame": 255,
+        "video": -42,
+        "model": -42.53773,
+        "rounded": -43
+      },
+      {
+        "frame": 273,
+        "video": -41,
+        "model": -41.56332,
+        "rounded": -42
+      },
+      {
+        "frame": 309,
+        "video": -39,
+        "model": -39.53333,
+        "rounded": -40
+      },
+      {
+        "frame": 327,
+        "video": -38,
+        "model": -38.52821,
+        "rounded": -39
+      },
+      {
+        "frame": 345,
+        "video": -37,
+        "model": -37.51024,
+        "rounded": -38
+      },
+      {
+        "frame": 597,
+        "video": -23,
+        "model": -22.47091,
+        "rounded": -22
+      },
+      {
+        "frame": 627,
+        "video": -21,
+        "model": -20.48062,
+        "rounded": -20
+      },
+      {
+        "frame": 657,
+        "video": -19,
+        "model": -18.47982,
+        "rounded": -18
+      },
+      {
+        "frame": 687,
+        "video": -17,
+        "model": -16.44492,
+        "rounded": -16
+      },
+      {
+        "frame": 873,
+        "video": -2,
+        "model": -2.50223,
+        "rounded": -3
+      },
+      {
+        "frame": 885,
+        "video": -1,
+        "model": -1.56088,
+        "rounded": -2
+      },
+      {
+        "frame": 939,
+        "video": 2,
+        "model": 1.48715,
+        "rounded": 1
+      }
+    ],
+    "barsAccepted": 1030,
+    "bankRmsDeg": 0.13497,
+    "bankErrorDeg": [
+      -0.08432,
+      0.37601
+    ],
+    "depressionDeg": [
+      2.44193,
+      2.45383
+    ],
+    "pitchDeg": [
+      2.45834,
+      2.54205
+    ],
+    "rollDegAtStart": -15.56522,
+    "bankDegAtStart": -22.67198,
+    "speedTrueKt": [
+      352.28298,
+      357.9272
+    ],
+    "observerEndEastNorthM": [
+      -1036.25905,
+      -4507.47292
+    ],
+    "targetRangeNM": [
+      49.80248,
+      50
+    ],
+    "targetErrorPx": 3.80634,
+    "byOptics": [
+      {
+        "optics": "standard",
+        "downDeg": [
+          2.44193,
+          2.45383
+        ],
+        "roundsToTwo": 1031
+      },
+      {
+        "optics": "jax",
+        "downDeg": [
+          2.46078,
+          2.47261
+        ],
+        "roundsToTwo": 1031
+      },
+      {
+        "optics": "era5",
+        "downDeg": [
+          2.46094,
+          2.47277
+        ],
+        "roundsToTwo": 1031
+      },
+      {
+        "optics": "straight",
+        "downDeg": [
+          2.50102,
+          2.5127
+        ],
+        "roundsToTwo": 0
+      }
+    ]
+  },
+  {
+    "path": "Turn50",
+    "aim": "sweep",
+    "frames": 1031,
+    "digitChecks": {
+      "airspeed": {
+        "equal": 1031,
+        "ambiguous": 74,
+        "offOnClear": 0
+      },
+      "mach": {
+        "equal": 995,
+        "ambiguous": 0,
+        "offOnClear": 36
+      },
+      "altitude": {
+        "equal": 947,
+        "ambiguous": 0,
+        "offOnClear": 84
+      }
+    },
+    "downTwo": 1031,
+    "azSamples": 172,
+    "allFiveAtSamples": 140,
+    "azMaxAbs": 0.55671,
+    "azMismatches": [
+      {
+        "frame": 15,
+        "video": -54,
+        "model": -53.47238,
+        "rounded": -53
+      },
+      {
+        "frame": 81,
+        "video": -51,
+        "model": -50.49712,
+        "rounded": -50
+      },
+      {
+        "frame": 255,
+        "video": -42,
+        "model": -42.52962,
+        "rounded": -43
+      },
+      {
+        "frame": 273,
+        "video": -41,
+        "model": -41.55671,
+        "rounded": -42
+      },
+      {
+        "frame": 309,
+        "video": -39,
+        "model": -39.52774,
+        "rounded": -40
+      },
+      {
+        "frame": 327,
+        "video": -38,
+        "model": -38.52131,
+        "rounded": -39
+      },
+      {
+        "frame": 345,
+        "video": -37,
+        "model": -37.50453,
+        "rounded": -38
+      },
+      {
+        "frame": 597,
+        "video": -23,
+        "model": -22.47247,
+        "rounded": -22
+      },
+      {
+        "frame": 627,
+        "video": -21,
+        "model": -20.48151,
+        "rounded": -20
+      },
+      {
+        "frame": 657,
+        "video": -19,
+        "model": -18.47842,
+        "rounded": -18
+      },
+      {
+        "frame": 687,
+        "video": -17,
+        "model": -16.44329,
+        "rounded": -16
+      },
+      {
+        "frame": 885,
+        "video": -1,
+        "model": -1.55671,
+        "rounded": -2
+      },
+      {
+        "frame": 939,
+        "video": 2,
+        "model": 1.48833,
+        "rounded": 1
+      }
+    ],
+    "barsAccepted": 1030,
+    "bankRmsDeg": 0.13497,
+    "bankErrorDeg": [
+      -0.08432,
+      0.37601
+    ],
+    "depressionDeg": [
+      2.45,
+      2.45
+    ],
+    "pitchDeg": [
+      2.45834,
+      2.54205
+    ],
+    "rollDegAtStart": -15.56331,
+    "bankDegAtStart": -22.67198,
+    "speedTrueKt": [
+      352.28298,
+      357.9272
+    ],
+    "observerEndEastNorthM": [
+      -1036.25905,
+      -4507.47292
+    ],
+    "targetRangeNM": [
+      49.80248,
+      50
+    ],
+    "targetErrorPx": 4.82534
+  },
+  {
+    "path": "Level50",
+    "aim": "follow",
+    "frames": 1031,
+    "digitChecks": {
+      "airspeed": {
+        "equal": 1031,
+        "ambiguous": 74,
+        "offOnClear": 0
+      },
+      "mach": {
+        "equal": 995,
+        "ambiguous": 0,
+        "offOnClear": 36
+      },
+      "altitude": {
+        "equal": 947,
+        "ambiguous": 0,
+        "offOnClear": 84
+      }
+    },
+    "downTwo": 1031,
+    "azSamples": 172,
+    "allFiveAtSamples": 139,
+    "azMaxAbs": 0.55982,
+    "azMismatches": [
+      {
+        "frame": 15,
+        "video": -54,
+        "model": -53.4766,
+        "rounded": -53
+      },
+      {
+        "frame": 81,
+        "video": -51,
+        "model": -50.49762,
+        "rounded": -50
+      },
+      {
+        "frame": 255,
+        "video": -42,
+        "model": -42.53387,
+        "rounded": -43
+      },
+      {
+        "frame": 273,
+        "video": -41,
+        "model": -41.55982,
+        "rounded": -42
+      },
+      {
+        "frame": 309,
+        "video": -39,
+        "model": -39.53003,
+        "rounded": -40
+      },
+      {
+        "frame": 327,
+        "video": -38,
+        "model": -38.52515,
+        "rounded": -39
+      },
+      {
+        "frame": 345,
+        "video": -37,
+        "model": -37.50704,
+        "rounded": -38
+      },
+      {
+        "frame": 597,
+        "video": -23,
+        "model": -22.47339,
+        "rounded": -22
+      },
+      {
+        "frame": 627,
+        "video": -21,
+        "model": -20.48316,
+        "rounded": -20
+      },
+      {
+        "frame": 657,
+        "video": -19,
+        "model": -18.48218,
+        "rounded": -18
+      },
+      {
+        "frame": 687,
+        "video": -17,
+        "model": -16.44676,
+        "rounded": -16
+      },
+      {
+        "frame": 873,
+        "video": -2,
+        "model": -2.50047,
+        "rounded": -3
+      },
+      {
+        "frame": 885,
+        "video": -1,
+        "model": -1.55915,
+        "rounded": -2
+      },
+      {
+        "frame": 939,
+        "video": 2,
+        "model": 1.48864,
+        "rounded": 1
+      }
+    ],
+    "barsAccepted": 1030,
+    "bankRmsDeg": 0.13497,
+    "bankErrorDeg": [
+      -0.08432,
+      0.37601
+    ],
+    "depressionDeg": [
+      2.4459,
+      2.44801
+    ],
+    "pitchDeg": [
+      2.45834,
+      2.54205
+    ],
+    "rollDegAtStart": -15.56203,
+    "bankDegAtStart": -22.67198,
+    "speedTrueKt": [
+      352.28298,
+      357.9272
+    ],
+    "observerEndEastNorthM": [
+      -1036.25905,
+      -4507.47292
+    ],
+    "targetRangeNM": [
+      49.96849,
+      50.02918
+    ],
+    "targetErrorPx": 4.26416
+  }
+]

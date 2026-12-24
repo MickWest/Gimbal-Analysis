@@ -24,6 +24,10 @@ Run `python3 tools/verify.py --recompute` from this folder with Python 3.11 to c
 
 **[Was GoFast recorded on the same flight?](GoFast.md)** Ryan Graves puts GoFast first. The displays allow a gap of about ten minutes. Can the wind profile AARO used for GoFast help date both recordings?
 
+## A new 3D reconstruction
+
+**[Watch the camera pull back from the cloud bank](Gimbal3D.md)** and follow the observing jet, a possible target and the clouds in the same scene. The two panoramas finish within a pixel horizontally, despite a 34-pixel difference partway through. The [display and motion checks](GimbalInputs.md) separate what we measured from what we supplied to the simulation. The movie illustrates a possible flight. The actual range remains open.
+
 ## Competing explanations
 
 [Yannick Peings and Marik von Rennenkampff](https://arxiv.org/pdf/2306.08773v2#page=11) reconstruct a nearby flight path in which the object slows, climbs and reverses direction. They draw on aircrew accounts of a radar contact slowing and reversing. [Von Rennenkampff argues](https://www.youtube.com/watch?v=hk_cuDp3pY4&t=1222s) that the rotation coincides with a climb and a reversal of direction, that the camera pans down and that stabilization rules out rotating glare.
@@ -86,6 +90,8 @@ Start with the question that interests you. Each study has its own inputs, tests
 
 ### Camera tilt and the cloud panorama
 
+- **Gimbal Lab** · [New 3D reconstruction and flyouts](Gimbal3D.md) · [Inputs, uncertainties and sensitivity](GimbalInputs.md)
+
 - **Katana** · [How the panorama works](Studies/Katana/README.md) · [How much the image drops](Studies/Katana/docs/CloudStreaks.md) · [Why the rotations differ](Studies/Katana/docs/Rotation.md) · [What the drop means](Studies/Katana/docs/Interpretation.md) · [What changes the result](Studies/Katana/docs/Sensitivity.md)
 - **Leveling the view** · [Elevation versus image rotation](Claims/Leveling.md) · [The 0.4° calculation and two animations](Claims/Tilt.md) · [Where the image center goes](Claims/Pivot.md)
 - **Measurements** · [From frames to a panorama](Studies/Katana/docs/METHOD.md) · [Matching cloud patches](Studies/Katana/work/registration/NOTES.md) · [Measuring cloud motion](Studies/Katana/work/cloud-motion/NOTES.md) · [Pitch and azimuth](Studies/Katana/work/cloud-motion/Pitch.md) · [Streaks and blur](Studies/Katana/work/cloud-motion/Texture.md) · [Orientation equations](Studies/Katana/work/rotation/NOTES.md)
@@ -120,6 +126,7 @@ Find the person who raised a point. **Select a question for our answer** or a na
 
 | Raised by | Question and answer | What we found |
 |---|---|---|
+| [Yannick Peings](https://www.metabunk.org/posts/359627/) | [Does the cloud arc show that the camera tilted down?](Claims/CloudArc.md) | We improved the direction of travel at fixed depression. The first two groups still arch too much. |
 | [Marik von Rennenkampff](https://x.com/MvonRen/status/2135522588554383781) | [Does the 0.4° panorama drop confirm the nearby path?](Claims/Tilt.md) | The calculation assumes a fixed height difference. Changing the leveling rule changes the apparent drop by a factor of ten. |
 | [Marik von Rennenkampff](https://x.com/MvonRen/status/2135258537400189165) | [Does the rise above the red line show the object climbing?](Claims/RedLine.md) | The arms rise even when we hold the patch still. [Compare the montage with the original frames.](Claims/PanoramaRise.md) |
 | [Marik von Rennenkampff](https://x.com/MvonRen/status/1757793359052329071) | [Was IB6830 visible only because the air was unusually dry?](IB6830.md#clear-air) | The longer, lower airliner paths transmitted less infrared than the tested 32 NM Gimbal paths. The camera’s detection threshold remains unknown. |

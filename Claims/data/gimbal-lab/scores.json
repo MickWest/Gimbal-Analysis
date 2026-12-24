@@ -1,0 +1,212 @@
+{
+  "profile": {
+    "frames": 1031,
+    "duration": 34.36767,
+    "matches": 8179,
+    "cloudKnots": 28.71964,
+    "cloudFrom": 293.88639,
+    "driftMetres": 507.7706,
+    "jetKnots": 120.12331,
+    "jetFrom": 253.88822
+  },
+  "results": [
+    {
+      "path": "Level50",
+      "aim": "sweep",
+      "startFeet": 13917.40444,
+      "airKnots": 378.587,
+      "groundKnots": [
+        426.28118,
+        383.8997
+      ],
+      "nose": [
+        240.08557,
+        175.44779
+      ],
+      "bearing": [
+        186,
+        182.26475
+      ],
+      "downAt0_600_1030": [
+        2.45,
+        2.45,
+        2.45
+      ],
+      "targetRmsSweepOnly": 2.84652,
+      "volumeRms": 2.10972,
+      "n": 8179,
+      "calmRms": 2.40707,
+      "calmN": 8035,
+      "windRmsOnCalmSubset": 2.07336,
+      "azHalfAndSixTenths": [
+        159,
+        172
+      ]
+    },
+    {
+      "path": "Level50",
+      "aim": "follow",
+      "startFeet": 13917.40444,
+      "airKnots": 378.587,
+      "groundKnots": [
+        426.28118,
+        383.8997
+      ],
+      "nose": [
+        240.08557,
+        175.44779
+      ],
+      "bearing": [
+        185.99487,
+        182.26101
+      ],
+      "downAt0_600_1030": [
+        2.44691,
+        2.44799,
+        2.4459
+      ],
+      "targetRmsSweepOnly": null,
+      "volumeRms": 2.78845,
+      "n": 8179,
+      "calmRms": 2.93781,
+      "calmN": 8053,
+      "windRmsOnCalmSubset": 2.63962,
+      "azHalfAndSixTenths": [
+        158,
+        172
+      ]
+    },
+    {
+      "path": "Level50",
+      "aim": "bumps",
+      "startFeet": 13917.40444,
+      "airKnots": 378.587,
+      "groundKnots": [
+        426.28118,
+        383.8997
+      ],
+      "nose": [
+        240.08557,
+        175.44779
+      ],
+      "bearing": [
+        185.99559,
+        182.26136
+      ],
+      "downAt0_600_1030": [
+        2.44629,
+        2.44806,
+        2.44596
+      ],
+      "targetRmsSweepOnly": null,
+      "volumeRms": 1.80642,
+      "n": 8179,
+      "calmRms": 2.16188,
+      "calmN": 8038,
+      "windRmsOnCalmSubset": 1.79387,
+      "azHalfAndSixTenths": [
+        158,
+        172
+      ]
+    },
+    {
+      "path": "Turn50",
+      "aim": "sweep",
+      "startFeet": 13940.03103,
+      "airKnots": 364.451,
+      "groundKnots": [
+        418.37646,
+        369.55565
+      ],
+      "nose": [
+        240.08557,
+        175.44779
+      ],
+      "bearing": [
+        186,
+        182.26475
+      ],
+      "downAt0_600_1030": [
+        2.45,
+        2.45,
+        2.45
+      ],
+      "targetRmsSweepOnly": 4.82534,
+      "volumeRms": 2.10972,
+      "n": 8179,
+      "calmRms": 2.40707,
+      "calmN": 8035,
+      "windRmsOnCalmSubset": 2.07336,
+      "azHalfAndSixTenths": [
+        159,
+        172
+      ]
+    },
+    {
+      "path": "Turn50",
+      "aim": "follow",
+      "startFeet": 13940.03103,
+      "airKnots": 364.451,
+      "groundKnots": [
+        418.37646,
+        369.55565
+      ],
+      "nose": [
+        240.08557,
+        175.44779
+      ],
+      "bearing": [
+        186.00398,
+        182.26155
+      ],
+      "downAt0_600_1030": [
+        2.44264,
+        2.44884,
+        2.44893
+      ],
+      "targetRmsSweepOnly": null,
+      "volumeRms": 2.77389,
+      "n": 8179,
+      "calmRms": 2.98361,
+      "calmN": 8038,
+      "windRmsOnCalmSubset": 2.62258,
+      "azHalfAndSixTenths": [
+        158,
+        172
+      ]
+    },
+    {
+      "path": "Turn50",
+      "aim": "bumps",
+      "startFeet": 13940.03103,
+      "airKnots": 364.451,
+      "groundKnots": [
+        418.37646,
+        369.55565
+      ],
+      "nose": [
+        240.08557,
+        175.44779
+      ],
+      "bearing": [
+        186.00469,
+        182.2619
+      ],
+      "downAt0_600_1030": [
+        2.44202,
+        2.44891,
+        2.44899
+      ],
+      "targetRmsSweepOnly": null,
+      "volumeRms": 1.81726,
+      "n": 8179,
+      "calmRms": 2.25059,
+      "calmN": 8011,
+      "windRmsOnCalmSubset": 1.80081,
+      "azHalfAndSixTenths": [
+        158,
+        172
+      ]
+    }
+  ]
+}

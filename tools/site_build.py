@@ -76,7 +76,10 @@ def inventory(root):
             continue
         if name == "Claims/scripts/viewer.html":  # an unexpanded reader template
             continue
-        if path.suffix.lower() not in ALLOW and path.name != "LICENSE":
+        # Include bundled MP4s only when pinned by the release inventory.
+        # Restored originals still go through load_media and its hash checks.
+        bundled_clip = index.is_file() and path.suffix.lower() == ".mp4"
+        if path.suffix.lower() not in ALLOW and path.name != "LICENSE" and not bundled_clip:
             continue
         local = root / name
         if local.resolve() != local or not local.is_file():

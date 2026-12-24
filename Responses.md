@@ -6,6 +6,7 @@ We follow **Open Source Analysis (OSA) 0.1 draft**, including its response rule.
 
 | Response | Date | Question | Outcome |
 |---|---|---|---|
+| [Q05](Claims/CloudArc.md) | 24 Dec 2026 | Yannick Peings’s cloud tracks. Does pointing lower explain the bend? | Partly resolved. The earliest excess bend remains. [3D reconstruction](Gimbal3D.md). |
 | [Q04](Claims/Leveling.md) | 22 Dec 2026 | How can we distinguish a change in pod elevation from image rotation, as Zaine M. asked? | We need an independent reference for level. The streaks give a conditional check. |
 | [Q03](Claims/Tilt.md) | 22 Dec 2026 | Does Marik von Rennenkampff’s 0.4° panorama drop establish camera tilt or range? | Conditional. Leveling changes the result. A distant flight can reproduce the apparent drop. |
 | [Q02](Claims/CloudStops.md) | 22 Dec 2026 | Our follow-up. Can a level flight match the clouds and give both apparent stops? | The stops persist with fixed leveling. The close cloud fit requires fitted roll. |

@@ -1,0 +1,724 @@
+{
+  "bands": [
+    0.1,
+    0.5,
+    0.6,
+    0.8
+  ],
+  "changes": [
+    {
+      "label": "baseline",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "targetRmsPx": 4.825341,
+      "flowRmsPx": 2.109716,
+      "rayCount": 8179
+    },
+    {
+      "label": "noExtraForce",
+      "counts": [
+        18,
+        79,
+        91,
+        111
+      ],
+      "maxAngleErrorDeg": 1.992059,
+      "frame150": {
+        "noseChangeDeg": -0.087661,
+        "separationM": 0.635018
+      },
+      "end": {
+        "noseChangeDeg": -1.579206,
+        "separationM": 63.527179
+      },
+      "targetRmsPx": 18.713039,
+      "flowRmsPx": 2.051981,
+      "rayCount": 8179
+    },
+    {
+      "label": "priorConstant",
+      "counts": [
+        38,
+        155,
+        163,
+        172
+      ],
+      "maxAngleErrorDeg": 0.700131,
+      "frame150": {
+        "noseChangeDeg": 0.096474,
+        "separationM": 0.819182
+      },
+      "end": {
+        "noseChangeDeg": -0.246129,
+        "separationM": 6.978823
+      },
+      "targetRmsPx": 5.697263,
+      "flowRmsPx": 2.102514,
+      "rayCount": 8179
+    },
+    {
+      "label": "spline",
+      "counts": [
+        36,
+        172,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.498,
+      "frame150": {
+        "noseChangeDeg": 0.082847,
+        "separationM": 0.922811
+      },
+      "end": {
+        "noseChangeDeg": -0.069529,
+        "separationM": 0.877845
+      },
+      "targetRmsPx": 4.983732,
+      "flowRmsPx": 2.111211,
+      "rayCount": 8179
+    },
+    {
+      "label": "earlyBank-1",
+      "counts": [
+        30,
+        161,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.585475,
+      "frame150": {
+        "noseChangeDeg": -0.028761,
+        "separationM": 0.191574
+      },
+      "end": {
+        "noseChangeDeg": -0.028761,
+        "separationM": 2.757282
+      },
+      "targetRmsPx": 4.963633,
+      "flowRmsPx": 2.108824,
+      "rayCount": 8179
+    },
+    {
+      "label": "bank-1",
+      "counts": [
+        34,
+        150,
+        165,
+        172
+      ],
+      "maxAngleErrorDeg": 0.722661,
+      "frame150": {
+        "noseChangeDeg": -0.033606,
+        "separationM": 0.179201
+      },
+      "end": {
+        "noseChangeDeg": -0.256667,
+        "separationM": 12.532203
+      },
+      "targetRmsPx": 6.157596,
+      "flowRmsPx": 2.101802,
+      "rayCount": 8179
+    },
+    {
+      "label": "tas-1",
+      "counts": [
+        34,
+        156,
+        167,
+        172
+      ],
+      "maxAngleErrorDeg": 0.670034,
+      "frame150": {
+        "noseChangeDeg": -0.021,
+        "separationM": 2.581742
+      },
+      "end": {
+        "noseChangeDeg": -0.180746,
+        "separationM": 20.571747
+      },
+      "targetRmsPx": 8.673266,
+      "flowRmsPx": 2.102537,
+      "rayCount": 8179
+    },
+    {
+      "label": "height-1",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "targetRmsPx": 23.349507,
+      "flowRmsPx": 2.097448,
+      "rayCount": 8176
+    },
+    {
+      "label": "jetWind-1",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 12.873972
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 88.401276
+      },
+      "targetRmsPx": 36.8323,
+      "flowRmsPx": 2.153492,
+      "rayCount": 8179
+    },
+    {
+      "label": "cloudWind-1",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "targetRmsPx": 4.825341,
+      "flowRmsPx": 2.092054,
+      "rayCount": 8179
+    },
+    {
+      "label": "layer-1",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "targetRmsPx": 4.825341,
+      "flowRmsPx": 2.123457,
+      "rayCount": 8179
+    },
+    {
+      "label": "pitch-1",
+      "counts": [
+        37,
+        151,
+        164,
+        172
+      ],
+      "maxAngleErrorDeg": 0.748229,
+      "frame150": {
+        "noseChangeDeg": 0.041833,
+        "separationM": 3.3145
+      },
+      "end": {
+        "noseChangeDeg": 0.086052,
+        "separationM": 21.74083
+      },
+      "targetRmsPx": 9.329333,
+      "flowRmsPx": 2.108323,
+      "rayCount": 8179
+    },
+    {
+      "label": "earlyBank1",
+      "counts": [
+        35,
+        160,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.585416,
+      "frame150": {
+        "noseChangeDeg": 0.028702,
+        "separationM": 0.191095
+      },
+      "end": {
+        "noseChangeDeg": 0.028702,
+        "separationM": 2.751576
+      },
+      "targetRmsPx": 4.882799,
+      "flowRmsPx": 2.111178,
+      "rayCount": 8179
+    },
+    {
+      "label": "bank1",
+      "counts": [
+        38,
+        147,
+        162,
+        172
+      ],
+      "maxAngleErrorDeg": 0.778273,
+      "frame150": {
+        "noseChangeDeg": 0.033549,
+        "separationM": 0.178894
+      },
+      "end": {
+        "noseChangeDeg": 0.256102,
+        "separationM": 12.510054
+      },
+      "targetRmsPx": 6.134618,
+      "flowRmsPx": 2.121265,
+      "rayCount": 8179
+    },
+    {
+      "label": "tas1",
+      "counts": [
+        33,
+        154,
+        167,
+        172
+      ],
+      "maxAngleErrorDeg": 0.711299,
+      "frame150": {
+        "noseChangeDeg": 0.020881,
+        "separationM": 2.581702
+      },
+      "end": {
+        "noseChangeDeg": 0.179735,
+        "separationM": 20.558074
+      },
+      "targetRmsPx": 8.429038,
+      "flowRmsPx": 2.117598,
+      "rayCount": 8179
+    },
+    {
+      "label": "height1",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "targetRmsPx": 23.859104,
+      "flowRmsPx": 2.123452,
+      "rayCount": 8179
+    },
+    {
+      "label": "jetWind1",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 12.873972
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 88.401276
+      },
+      "targetRmsPx": 37.16711,
+      "flowRmsPx": 2.09114,
+      "rayCount": 8179
+    },
+    {
+      "label": "cloudWind1",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "targetRmsPx": 4.825341,
+      "flowRmsPx": 2.152393,
+      "rayCount": 8179
+    },
+    {
+      "label": "layer1",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "targetRmsPx": 4.825341,
+      "flowRmsPx": 2.097442,
+      "rayCount": 8176
+    },
+    {
+      "label": "pitch1",
+      "counts": [
+        35,
+        154,
+        168,
+        172
+      ],
+      "maxAngleErrorDeg": 0.703899,
+      "frame150": {
+        "noseChangeDeg": -0.041874,
+        "separationM": 3.317294
+      },
+      "end": {
+        "noseChangeDeg": -0.086138,
+        "separationM": 21.759157
+      },
+      "targetRmsPx": 8.988566,
+      "flowRmsPx": 2.138931,
+      "rayCount": 8179
+    },
+    {
+      "label": "windRamp",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 0.937425
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 44.200638
+      },
+      "targetRmsPx": 15.078488,
+      "flowRmsPx": 2.077015,
+      "rayCount": 8179
+    },
+    {
+      "label": "straight",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "targetRmsPx": 72.482885,
+      "flowRmsPx": 2.498112,
+      "rayCount": 4525
+    },
+    {
+      "label": "jacksonville",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "targetRmsPx": 23.735521,
+      "flowRmsPx": 2.181315,
+      "rayCount": 8179
+    },
+    {
+      "label": "era5",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "targetRmsPx": 23.932878,
+      "flowRmsPx": 2.186518,
+      "rayCount": 8179
+    },
+    {
+      "label": "jaxShifted",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "targetRmsPx": 4.796593,
+      "flowRmsPx": 2.111919,
+      "rayCount": 8179
+    },
+    {
+      "label": "straightShifted",
+      "counts": [
+        32,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.556713,
+      "frame150": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "end": {
+        "noseChangeDeg": 0,
+        "separationM": 0
+      },
+      "targetRmsPx": 4.789547,
+      "flowRmsPx": 2.131602,
+      "rayCount": 8179
+    },
+    {
+      "label": "bestConstant",
+      "counts": [
+        38,
+        155,
+        164,
+        172
+      ],
+      "maxAngleErrorDeg": 0.693606,
+      "frame150": {
+        "noseChangeDeg": 0.0929,
+        "separationM": 0.79096
+      },
+      "end": {
+        "noseChangeDeg": -0.272,
+        "separationM": 5.912417
+      },
+      "targetRmsPx": 5.473621,
+      "flowRmsPx": 2.101244,
+      "rayCount": 8179
+    },
+    {
+      "label": "smallestPeak0.6",
+      "counts": [
+        36,
+        159,
+        172,
+        172
+      ],
+      "maxAngleErrorDeg": 0.6,
+      "frame150": {
+        "noseChangeDeg": 0.031304,
+        "separationM": 0.271498
+      },
+      "end": {
+        "noseChangeDeg": -0.173656,
+        "separationM": 2.010602
+      },
+      "targetRmsPx": 4.708111,
+      "flowRmsPx": 2.103167,
+      "rayCount": 8179
+    },
+    {
+      "label": "smallestPeak0.8",
+      "counts": [
+        37,
+        153,
+        164,
+        172
+      ],
+      "maxAngleErrorDeg": 0.8,
+      "frame150": {
+        "noseChangeDeg": 0.078105,
+        "separationM": 0.674115
+      },
+      "end": {
+        "noseChangeDeg": -0.379111,
+        "separationM": 4.059156
+      },
+      "targetRmsPx": 4.821845,
+      "flowRmsPx": 2.096068,
+      "rayCount": 8179
+    }
+  ],
+  "minimax": {
+    "q": 0.010492,
+    "worst": 0.693606
+  },
+  "limits": [
+    {
+      "t": 0.5,
+      "ramp": null
+    },
+    {
+      "t": 0.6,
+      "ramp": [
+        0.00618,
+        0.016207
+      ]
+    },
+    {
+      "t": 0.8,
+      "ramp": [
+        0.009633,
+        0.009633
+      ]
+    }
+  ],
+  "nearZero": [
+    {
+      "i": 885,
+      "obs": -1,
+      "az": -1.556713
+    },
+    {
+      "i": 891,
+      "obs": -1,
+      "az": -1.135764
+    },
+    {
+      "i": 897,
+      "obs": -1,
+      "az": -0.7548
+    },
+    {
+      "i": 903,
+      "obs": 0,
+      "az": -0.408357
+    },
+    {
+      "i": 909,
+      "obs": 0,
+      "az": -0.088693
+    },
+    {
+      "i": 915,
+      "obs": 0,
+      "az": 0.216075
+    },
+    {
+      "i": 921,
+      "obs": 1,
+      "az": 0.517301
+    },
+    {
+      "i": 927,
+      "obs": 1,
+      "az": 0.827677
+    },
+    {
+      "i": 933,
+      "obs": 1,
+      "az": 1.151514
+    }
+  ],
+  "clock": [
+    {
+      "offset": -3,
+      "inside": 142
+    },
+    {
+      "offset": -1,
+      "inside": 159
+    },
+    {
+      "offset": 0,
+      "inside": 159
+    },
+    {
+      "offset": 1,
+      "inside": 159
+    },
+    {
+      "offset": 3,
+      "inside": 141
+    }
+  ],
+  "offsets": [
+    {
+      "optics": "jax",
+      "layer": 3471,
+      "targetUp": 30.66
+    },
+    {
+      "optics": "straight",
+      "layer": 5063,
+      "targetUp": 96.14
+    }
+  ]
+}

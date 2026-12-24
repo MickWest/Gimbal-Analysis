@@ -1,6 +1,8 @@
 # Videos and survey archives
 
-**Watch all 19 demonstration videos** (11 on GitHub and 8 on YouTube). The Navy WMV is included here. Original files are not yet available through GitHub Releases. The five survey archives are still pending.
+[Watch the two Gimbal Lab flyouts](../Gimbal3D.md) and [compare a straight approach with a turn](../GimbalInputs.md#why-this-bank-on-this-side-of-the-jet). These three additional videos ship with the articles.
+
+**Watch the 19 catalogued demonstration videos** (11 on GitHub and 8 on YouTube). The Navy WMV is included here. Original files are not yet available through GitHub Releases. The five survey archives are still pending.
 
 [Gimbal overview](../README.md) · [File sizes, source paths and SHA-256 hashes](manifest.json)
 
