@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/verification/FullReview.md.html)**
+
 [Gimbal](../README.md) / Full review
 
 # Does the whole study hold up?

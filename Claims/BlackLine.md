@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/BlackLine.md.html)**
+
 # Which line is circled, and what happens around frame 900?
 
 [Figure 6 and the black track](../Media/README.md#figure-6-and-the-black-track) · [Frame 900 graph](data/Frame900.png) · [Red-line edit](RedLine.md)

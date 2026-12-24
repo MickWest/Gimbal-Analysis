@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/CloudArc.md.html)**
+
 # Do Gimbal’s clouds show that the camera tilted down?
 
 ## Objection

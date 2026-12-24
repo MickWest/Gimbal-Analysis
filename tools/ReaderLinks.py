@@ -9,12 +9,45 @@ from html.parser import HTMLParser
 import posixpath
 import re
 from typing import NamedTuple
-from urllib.parse import unquote, urlsplit
+from urllib.parse import quote, unquote, urlsplit
 
 
 MARKDOWN = (".md", ".markdown", ".mdown", ".mkd", ".mkdn")
 HTML = (".html", ".htm", ".xhtml", ".svg")
 SITE_URL = "https://mickwest.github.io/Gimbal-Analysis/"
+
+
+def page(name):
+    # The Pages uploader always excludes .github, even with hidden files enabled.
+    # Preserve the public workflow and issue templates linked by the articles.
+    if name.startswith(".github/"):
+        name = "repository/" + name.removeprefix(".github/")
+    if name.endswith(".md"):
+        if posixpath.basename(name) == "README.md":
+            return name.removesuffix("README.md") + "index.html"
+        return name + ".html"  # report.md and report.html are different documents
+    return name
+
+
+def web_link(source):
+    """First visible line of a Markdown page, including nested indexes."""
+    path = quote(page(source).removesuffix("index.html"))
+    return f"**[View as web page with embedded videos]({SITE_URL}{path})**"
+
+
+def split_header(text):
+    """Leave GitHub issue template metadata at byte zero."""
+    if text.startswith("---\n"):
+        before, separator, after = text[4:].partition("\n---\n")
+        if separator:
+            return "---\n" + before + separator + "\n", after.lstrip("\n")
+    return "", text
+
+
+def article(source, text):
+    """Strip only this page's exact navigation line, never evidence links."""
+    header, body = split_header(text)
+    return header + body.removeprefix(web_link(source) + "\n\n")
 
 
 class _Link(NamedTuple):
@@ -202,8 +235,8 @@ def _project(url, parts, path, projects):
                 and pieces[1].startswith(("gimbal-", "open-source-analysis"))):
             raise ValueError("Unknown study repository")
         return False
-    # Only the reader's home page is a navigation link. Keep the revision
-    # checks for evidence links, including alternate spellings of project URLs.
+    # The homepage is also linked from the reading instructions. Article
+    # navigation is removed before parsing. Evidence still requires revision checks.
     if url == SITE_URL:
         return True
     base = f"/MickWest/{project}"
@@ -228,7 +261,10 @@ def check(name: str, files: dict[str, bytes], names: set[str]) -> list[str]:
         if not source.lower().endswith(MARKDOWN + HTML):
             continue
         try:
-            doc = _parse(body.decode("utf-8-sig"), source.lower().endswith(MARKDOWN))
+            text = body.decode("utf-8-sig")
+            if name == "Gimbal-Analysis" and source.endswith(".md"):
+                text = article(source, text)
+            doc = _parse(text, source.lower().endswith(MARKDOWN))
         except ValueError as error:
             raise ValueError(f"{name}/{source} {error}") from error
         anchors[source] = doc.anchors

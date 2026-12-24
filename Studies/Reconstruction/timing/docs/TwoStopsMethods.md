@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/timing/docs/TwoStopsMethods.md.html)**
+
 [Question and response](TwoStops.md) / [Review](../../../../verification/TwoStops.md)
 
 # Testing two stops on one path

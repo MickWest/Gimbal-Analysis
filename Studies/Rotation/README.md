@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Rotation/)**
+
 # What rotates in the Gimbal video?
 
 [Gimbal](../../README.md) · [Claims](../../Claims/Claims.md) · [Media](../../Media/README.md)

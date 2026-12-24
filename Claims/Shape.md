@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Shape.md.html)**
+
 # Tests of a changing optical image
 
 [Measured outline](Glare.md) · [Measurement code](scripts/outline5.py) · [Optical code](scripts/phase5.py)

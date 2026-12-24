@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/ThreeIntervals.md.html)**
+
 # One track across three intervals
 
 [Graph](data/ThreeIntervals.png) · [Printable graph](data/ThreeIntervals.pdf) · [Predictions and errors](data/three-endpoints.csv) · [Parameters](data/three-fits.csv) · [What the bars measure](HorizonBars.md)

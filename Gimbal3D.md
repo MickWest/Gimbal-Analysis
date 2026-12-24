@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Gimbal3D.md.html)**
+
 # A new 3D reconstruction of the Gimbal encounter
 
 The [Navy’s Gimbal recording](Studies/Katana/PROVENANCE.md) shows a bright shape against clouds as an F/A-18 turns. Could a camera following a distant aircraft produce the cloud motion we see? We built a new version of the scene to try it.

@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Rotation/docs/Method.md.html)**
+
 [Gimbal rotation](../README.md) / Method
 
 # From the recording to the angle

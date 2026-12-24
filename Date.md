@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Date.md.html)**
+
 [Gimbal overview](README.md) / Recording date and time
 
 # When was Gimbal recorded?

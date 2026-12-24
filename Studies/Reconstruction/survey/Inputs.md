@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/survey/Inputs.md.html)**
+
 [Survey](README.md) / [Methods](METHODS.md) / [Reproduction](REPRODUCE.md)
 
 # Which inputs go into the survey?

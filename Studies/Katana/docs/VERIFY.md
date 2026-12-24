@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Katana/docs/VERIFY.md.html)**
+
 [Gimbal Katana](../README.md) / Verification
 
 # Three starting points

@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/BarCalibration.md.html)**
+
 # Can the altitude digits calibrate the horizon bars?
 
 [Explore the scale and zero](BarCalibration.html) · [Comparison graph](data/BarCalibration.png) · [PDF](data/BarCalibration.pdf) · [All 2,062 frames](data/cal-integrals.csv) · [31 digit changes](data/cal-changes.csv) · [What the symbols mean](HorizonBars.md)

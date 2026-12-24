@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Findings.md.html)**
+
 # What the checks establish
 
 [Claim index](Claims.md) · [Calculation guide](Reproduce.md)

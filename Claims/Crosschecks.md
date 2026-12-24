@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Crosschecks.md.html)**
+
 # Cross-checks on the measurements
 
 These tests reuse the footage, including windows chosen after seeing it. Results are conditional on each stated model. [Run them](Reproduce.md) · [Original arguments](Claims.md)

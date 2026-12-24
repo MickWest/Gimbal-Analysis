@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/CloudStops.md.html)**
+
 # Can a level jet fit the clouds and give both apparent stops?
 
 ## Question

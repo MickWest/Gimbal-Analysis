@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Straight.md.html)**
+
 # Can one straight, level jet follow the cloud-relative track?
 
 [A straight level flight across the clip](../Media/README.md#a-straight-level-flight-across-the-clip) ([YouTube](https://www.youtube.com/watch?v=FVHFk8zBqSg)) · [Full-resolution plot](data/Straight.png) · [Every frame](data/straight-paths.csv) · [Fit parameters and errors](data/straight-fit.json) · [Earlier short-interval test](JetTest.md)

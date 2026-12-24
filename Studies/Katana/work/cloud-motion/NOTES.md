@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Katana/work/cloud-motion/NOTES.md.html)**
+
 [Katana](../../README.md) / [Results](../../docs/CloudStreaks.md) / [Run the tests](../../docs/VERIFY.md#cloud-streaks-and-motion)
 
 # Measuring motion in the cloud region

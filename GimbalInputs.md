@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/GimbalInputs.md.html)**
+
 # Gimbal in 3D · What we know about the inputs and their errors
 
 [Watch the flyout](Gimbal3D.md) · [What the recording establishes](Studies/Reconstruction/survey/OBSERVATIONS.md) · [Repeat the calculations](#repeat-the-checks)

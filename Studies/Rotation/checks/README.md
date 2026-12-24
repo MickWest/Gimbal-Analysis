@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Rotation/checks/)**
+
 [Gimbal rotation](../README.md) / [Method](../docs/Method.md) / Alternative measurements
 
 # Does the rotation depend on which pixels we select?

@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/cloud-test/Gimbal-Figure9.md.html)**
+
 # Does the rise in Gimbal Figure 9 identify a vertical U-turn?
 
 This comparison uses the [Navy recording](https://www.dvidshub.net/video/956955/gimbal-uap) and the published program to test whether apparent vertical motion distinguishes two modeled paths.

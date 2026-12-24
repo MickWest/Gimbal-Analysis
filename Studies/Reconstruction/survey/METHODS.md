@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/survey/METHODS.md.html)**
+
 # How the reconstruction works
 
 This page gives the numerical method behind the [reader report](report.md). The calculation asks whether a proposed three-dimensional scene can produce the measured movements in the Gimbal images. It does not begin with a measured target distance.

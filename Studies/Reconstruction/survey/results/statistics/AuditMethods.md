@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/survey/results/statistics/AuditMethods.md.html)**
+
 # Independent survey audit and descriptive statistics
 
 `audit_survey.py` reads completed cell files and writes only this audit folder. Re-run it after the grid finishes: while workers are active, selected candidates, counts and frontiers cover **available completed cells only** and are provisional.

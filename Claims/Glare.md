@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Glare.md.html)**
+
 # Could the shape be glare?
 
 [Reader](Reader.html#C33) · [Size and contrast](Methods.md#size) · [Rotation](../Studies/Rotation/README.md) · [Optical tests](Shape.md)

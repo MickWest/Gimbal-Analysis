@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/PanoramaRise.md.html)**
+
 # What rises above the red line?
 
 [Panorama and timing](data/PanoramaRise.png) · [PDF](data/PanoramaRise.pdf) · [Rotation and clouds](data/CloudCheck.png) · [PDF](data/CloudCheck.pdf) · [Combined model comparison](FrameTiming.md)

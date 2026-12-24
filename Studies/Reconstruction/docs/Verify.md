@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/docs/Verify.md.html)**
+
 [Gimbal reconstruction](../README.md) / Verification
 
 # What can I check?

@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/GoFast.md.html)**
+
 [Gimbal overview](README.md) / [Gimbal date and time](Date.md) / GoFast
 
 # Was GoFast recorded on the same flight as Gimbal?

@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/docs/Figure7-issue.md.html)**
+
 # Should the smoothed speed minima in Figure 7 be plotted 40 frames later?
 
 A rerun of the default 8 NM example at [0ed79b3](https://github.com/ypeings/Gimbal-UAP/commit/0ed79b37dafc5f263ee24102ba7cc41310e5180f) matches the curves in [Figure 7](https://arxiv.org/pdf/2306.08773v2#page=14) to plotting precision. The exact frame labels below come from the code.

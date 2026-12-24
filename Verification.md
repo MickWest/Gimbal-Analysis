@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Verification.md.html)**
+
 [Gimbal](README.md) / Verification
 
 # Check a result or challenge a claim

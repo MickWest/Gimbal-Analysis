@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Katana/verification/geometry/)**
+
 # G1 · Separate calculation from two exports
 
 19 December 2026 · K1 and K2 · Agreement for the arithmetic on the three main paths · [Inputs, code and output fingerprints](files.sha256)

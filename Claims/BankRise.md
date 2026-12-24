@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/BankRise.md.html)**
+
 # Why the aircraft symbol rises at fixed camera elevation
 
 [A fixed elevation comparison](../Media/README.md#a-fixed-elevation-comparison) · [Bank and the apparent rise of the aircraft symbol](../Media/README.md#bank-and-the-apparent-rise-of-the-aircraft-symbol) · [Cloud parallax](../Media/README.md#the-effect-of-cloud-parallax) · [Per-frame calculations](data/bank-rise.csv) · [Red-line montage](PanoramaRise.md)

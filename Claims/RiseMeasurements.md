@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/RiseMeasurements.md.html)**
+
 [Gimbal](../README.md) / [Claims](README.md)
 
 # How far does the dark patch rise?

@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Rotation/docs/Checks.md.html)**
+
 [Gimbal rotation](../README.md) / Checks
 
 # What has been checked?

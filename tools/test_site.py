@@ -158,6 +158,40 @@ Next paragraph.
         self.assertEqual(doc.video["src"], url)
         self.assertNotIn(url, doc.main.get_text())
 
+    def test_markdown_navigation(self):
+        sources = {
+            "README.md": "",
+            "Studies/Example/README.md": "Studies/Example/",
+            "Claims/Two words.md": "Claims/Two%20words.md.html",
+            ".github/ISSUE_TEMPLATE/check.md": "repository/ISSUE_TEMPLATE/check.md.html",
+        }
+        for name, path in sources.items():
+            url = ReaderLinks.SITE_URL + path
+            link = f"**[View as web page with embedded videos]({url})**"
+            self.assertEqual(ReaderLinks.web_link(name), link)
+            header = "---\nname: Check\n---\n\n" if name.startswith(".github") else ""
+            body = "# Example\n\n[Files](" + "../" * name.count("/") + "source/)\n"
+            self.write(name, header + link + "\n\n" + body)
+        self.write("source/a.csv", "1,2\n")
+        build(self.root)
+        for name in sources:
+            doc = self.html(ReaderLinks.page(name))
+            self.assertNotIn("View as web page", doc.get_text())
+            back = doc.footer.find("a", string="View original Markdown on GitHub")
+            self.assertEqual(back["href"], "https://github.com/MickWest/Gimbal-Analysis/blob/main/"
+                             + name.replace(" ", "%20"))
+        self.assertNotIn("original Markdown", self.html("source/index.html").footer.get_text())
+
+    def test_release_navigation(self):
+        root = Path(__file__).resolve().parents[1]
+        for line in (root / "Files.sha256").read_text().splitlines():
+            name = line.split("  ", 1)[1]
+            if name.endswith(".md"):
+                text = (root / name).read_text(encoding="utf-8")
+                _, body = ReaderLinks.split_header(text)
+                self.assertTrue(body.startswith(ReaderLinks.web_link(name) + "\n\n"), name)
+                self.assertEqual(body.count(ReaderLinks.web_link(name)), 1, name)
+
     def test_pages_address_is_only_for_site_navigation(self):
         def validate(url):
             files = {"README.md": f"[Read online]({url})".encode()}
@@ -165,6 +199,10 @@ Next paragraph.
 
         site = "https://mickwest.github.io/Gimbal-Analysis/"
         self.assertEqual(validate(site), [site])
+        link = ReaderLinks.web_link("Topic.md").encode() + b"\n\n"
+        for name, text in [("Wrong.md", link), ("Topic.md", b"Body\n" + link)]:
+            with self.assertRaisesRegex(ValueError, "Expected the public GitHub project URL"):
+                ReaderLinks.check("Gimbal-Analysis", {name: text}, {"Gimbal-Analysis"})
         for url in (site + "data.csv", site.replace("https:", "http:"), site.replace("mickwest", "other")):
             with self.assertRaisesRegex(ValueError, "Expected the public GitHub project URL"):
                 validate(url)

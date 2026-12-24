@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Reproduce.md.html)**
+
 # Reproduction guide
 
 [Reader](Reader.html) · [Methods](Methods.md) · [Follow-up measurements](Crosschecks.md) · [Evidence index](Claims.md)

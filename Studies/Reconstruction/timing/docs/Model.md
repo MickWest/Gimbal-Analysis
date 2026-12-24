@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/timing/docs/Model.md.html)**
+
 [Gimbal reconstruction](../../README.md) / Figure 7 timing
 
 # How Figure 7 assigns speeds to frames

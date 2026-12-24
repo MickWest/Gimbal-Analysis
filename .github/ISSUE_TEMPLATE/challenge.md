@@ -4,6 +4,8 @@ about: Ask about a result, identify an error or question an inference
 title: "[Question] "
 ---
 
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/repository/ISSUE_TEMPLATE/challenge.md.html)**
+
 **Question or objection**
 
 What would you like us to check? A question alone is enough. Omit private information. Use the sections below where applicable.

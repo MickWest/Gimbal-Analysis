@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Pivot.md.html)**
+
 # Where does the image pivot go in the Katana panoramas?
 
 [The image pivot across four panoramas](../Media/README.md#the-image-pivot-across-four-panoramas) · [Compare the paths](data/KatanaPivots.png) · [Every frame](data/pivot.csv) · [Interval changes](data/pivot-intervals.csv) · [Cloud parallax](BankRise.md)

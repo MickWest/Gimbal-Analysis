@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Katana/work/cloud-motion/Pitch.md.html)**
+
 [Gimbal Katana](../../README.md) / [Rotation](../../docs/Rotation.md)
 
 # Which pitch and which azimuth?

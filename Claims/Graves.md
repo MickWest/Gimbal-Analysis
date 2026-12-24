@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Graves.md.html)**
+
 # What did Graves actually date?
 
 [Statements and sources](GravesSources.md) · [Range tests](Range.md) · [Reproduction](Reproduce.md)

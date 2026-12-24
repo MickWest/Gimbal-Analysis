@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Methods.md.html)**
+
 # Repeat the argument tests
 
 [Claims](Claims.md) · [Inputs](source/claims.psv) · [Calculated values](data/checks.json) · [Return](README.md)

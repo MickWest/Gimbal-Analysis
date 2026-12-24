@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Outcomes.md.html)**
+
 # Did the object reverse, was it close, and what rotated?
 
 [Claim index](Claims.md) · [Claim wording and passage times](source/claims.psv) · [Repeat the numerical checks](../tests/test_outcomes.py)

@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/BarEffect.md.html)**
+
 # How much would vertical motion of the filming jet matter?
 
 [Zaine’s charts and display reference](HorizonBars.md) · [Three-interval fits](ThreeIntervals.md) · [Model output](data/bar-sensitivity.csv) · [Scale checks](data/bar-scale.csv)

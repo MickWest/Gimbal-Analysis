@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Rise.md.html)**
+
 # Does one flight path also fit the adjoining intervals?
 
 [Direct measurements and predictions](data/rise-control.csv) · [Calculation](scripts/rise_control.py) · [Jet example](BankRise.md) · [Four panoramas](Pivot.md)

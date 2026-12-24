@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/FrameTiming.md.html)**
+
 # When do the climb, reversal and rotation occur?
 
 [Full plot](data/GimbalTiming.png) · [Vector PDF](data/GimbalTiming.pdf) · [One-frame data](data/timing-frames.csv) · [Average timestamps](data/timing-offset.csv) · [Sensitivity checks](data/timing-sensitivity.csv)

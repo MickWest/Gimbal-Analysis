@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Leveling.md.html)**
+
 # How can we separate a change in pod elevation from image rotation?
 
 ## Question

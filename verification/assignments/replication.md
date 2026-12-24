@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/verification/assignments/replication.md.html)**
+
 # Review assignment: replication and code audit
 
 You are one of three separate reviewers of the Gimbal Analysis repository at commit

@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Claims.md.html)**
+
 # The 94 presentation entries in viewing order
 
 The 94 entries cover 65 claims, 19 slide or quotation details, 9 items of cited evidence and 1 qualification. Each of the 13 claims discussed in [Outcomes](Outcomes.md) links to its discussion. Other entries propose checks, some still to be run. See [findings](Findings.md) for measured results and [the timing test for C38](FrameTiming.md) for one example.

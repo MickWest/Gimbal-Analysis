@@ -1,6 +1,10 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Reading.md.html)**
+
 [Gimbal](README.md) / Reading online and offline
 
 # Read the investigation and watch the comparisons
+
+Each Markdown file starts with **View as web page with embedded videos**. At the bottom of the web page, **View original Markdown on GitHub** returns to the editable source.
 
 Open the [Gimbal reading site](https://mickwest.github.io/Gimbal-Analysis/) to play videos alongside the articles. Select a video link to play the clip or a timestamp to watch the cited passage. The caption keeps a link to the source.
 
@@ -17,6 +21,8 @@ The [interactive claim reader](Claims/Reader.html) runs in a browser. Download t
 ## Build the reading site
 
 The [site builder](tools/site_build.py) checks the files listed in [Files.sha256](Files.sha256), converts the Markdown to HTML and rewrites internal links. Each `README.md` becomes `index.html` in the corresponding directory under `site/`. Other pages keep their names and gain an HTML extension, so `Claims/Tilt.md` becomes `site/Claims/Tilt.md.html`. Edit the source files, update their checksums and rebuild to see changes locally. Git ignores `site/`.
+
+When adding an article, put its web link on the first line followed by a blank line. Use the page’s published URL, including the trailing slash for a directory index. The site builder omits this line from the web page and adds the return link automatically.
 
 With Python 3.11, run these commands at the repository root. Installation needs access to the packages.
 

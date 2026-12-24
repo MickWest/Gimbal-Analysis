@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/survey/REPRODUCE.md.html)**
+
 # Reproduce the calculations
 
 Work from `Studies/Reconstruction/survey/`. Start with `python3 scripts/check_files.py` to check the bundled files offline. The repository includes the [report](report.md), all 450 scores and all 18 refined scenes.

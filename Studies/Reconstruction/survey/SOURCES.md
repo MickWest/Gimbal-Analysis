@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/survey/SOURCES.md.html)**
+
 # Sources and what the files represent
 
 ## The video

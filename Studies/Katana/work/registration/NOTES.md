@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Katana/work/registration/NOTES.md.html)**
+
 [Gimbal Katana](../../README.md) / Experiment record
 
 # What changes the result?

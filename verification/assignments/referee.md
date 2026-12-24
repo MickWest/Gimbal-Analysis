@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/verification/assignments/referee.md.html)**
+
 # Review assignment: measurement, physics and inference
 
 You are one of three separate reviewers of the Gimbal Analysis repository at commit

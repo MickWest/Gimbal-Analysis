@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/ThreeWay.md.html)**
+
 # Does the rise coincide with a turn and a change in the patch angle?
 
 [Final 5.44 seconds](data/ThreeWay.png) · [Exactly five seconds, separate scales](data/ThreeWayFive.png) · [Earlier reversal](data/ThreeWayContext.png) · [Every frame](data/threeway.csv) · [Interval changes](data/threeway-changes.csv) · [Correlations](data/threeway-correlation.csv)

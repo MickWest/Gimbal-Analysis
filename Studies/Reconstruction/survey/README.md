@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/survey/)**
+
 # Gimbal: what paths can fit the video?
 
 **Several different target paths can reproduce important parts of the Gimbal video. The current analysis does not establish one distance, one trajectory or one physical explanation.**

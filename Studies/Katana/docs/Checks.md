@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Katana/docs/Checks.md.html)**
+
 [Katana](../README.md) / [Rerun instructions](VERIFY.md)
 
 # Checks on the panorama

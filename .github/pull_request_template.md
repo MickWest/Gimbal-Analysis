@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/repository/pull_request_template.md.html)**
+
 ## What changes and why
 
 Link the issue, claim and starting version. Say what remains disputed.

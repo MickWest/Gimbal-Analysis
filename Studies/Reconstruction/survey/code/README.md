@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/survey/code/)**
+
 # Numerical code
 
 Start with the [reader report](../report.md). Installation and commands are in [Reproduce](../REPRODUCE.md).

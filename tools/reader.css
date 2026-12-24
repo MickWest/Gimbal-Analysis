@@ -80,7 +80,6 @@ figure:not(.player) figcaption { margin-top: .6em }
   a[data-play]:not(:has(img))::before { content: "▶"; font-size: .75em; margin-right: .35em; display: inline-block }
 }
 footer { border-top: 1px solid var(--rule); justify-content: space-between; padding-block: 1.5rem 3rem; gap: .9em 2em }
-footer span { color: var(--soft); font-size: .73rem; text-transform: none; font-weight: 400; overflow-wrap: anywhere; letter-spacing: 0 }
 @media (max-width: 54rem) {
   body { font-size: 1rem }
   .layout { display: flex; flex-direction: column-reverse; gap: 1.8rem; padding-top: 1.45rem }

@@ -6,6 +6,10 @@ import io
 import json
 from pathlib import Path
 import re
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from ReaderLinks import web_link
 
 FIELDS = ("id", "cues", "stills", "test", "claim", "check")
 VIDEO = "https://www.youtube.com/watch?v=hk_cuDp3pY4"
@@ -130,6 +134,7 @@ def generate(inputs):
         return f"[{key}](Claims.md#{key.lower()})"
 
     index = [
+        web_link("Claims/Claims.md"), "",
         "# The 94 presentation entries in viewing order", "",
         "The 94 entries cover 65 claims, 19 slide or quotation details, 9 items of cited evidence and 1 qualification. "
         "Each of the 13 claims discussed in [Outcomes](Outcomes.md) links to its discussion. "
@@ -145,6 +150,7 @@ def generate(inputs):
         "A repeated claim can appear in several passages.", "",
     ]
     passages = [
+        web_link("Claims/Passages.md"), "",
         "# Find a passage in the presentation", "",
         f"Each time opens [the presentation]({VIDEO}) near the start of a passage. "
         "The summaries paraphrase claims. Check who is speaking and listen to the complete passage before quoting it. "

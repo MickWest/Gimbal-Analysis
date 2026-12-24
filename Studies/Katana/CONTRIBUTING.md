@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Katana/CONTRIBUTING.md.html)**
+
 # How to challenge or extend this study
 
 Open one issue per question. A file, frame and explanation may be enough. Please use [K1, K2 or K3](README.md) to distinguish the shape, apparent downward angle and physical interpretation.

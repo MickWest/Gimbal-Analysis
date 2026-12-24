@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/timing/docs/TwoStops.md.html)**
+
 # Can one nearby path match both the first bump and the long rotation?
 
 ## Question

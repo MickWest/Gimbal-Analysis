@@ -2,9 +2,13 @@
 import csv
 from pathlib import Path
 import re
+import sys
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
+with patch.object(sys, "path", [str(ROOT / "tools"), *sys.path]):
+    from ReaderLinks import article
 
 
 def check_response(text):
@@ -37,7 +41,7 @@ class Responses(unittest.TestCase):
         for path in paths:
             self.assertIn(f"]({path})", challenges, "List every dated reply in the README")
             with self.subTest(path=path):
-                check_response((ROOT / path).read_text())
+                check_response(article(path, (ROOT / path).read_text()))
         for line in (ROOT / "Files.sha256").read_text().splitlines():
             path = line.split("  ", 1)[1]
             if path.endswith((".md", ".html")) and not path.startswith(".") and path not in {

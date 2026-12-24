@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Katana/docs/Interpretation.md.html)**
+
 [Gimbal Katana](../README.md) / Interpretation
 
 # Which way is down?

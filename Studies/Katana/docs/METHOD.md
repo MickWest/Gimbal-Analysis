@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Katana/docs/METHOD.md.html)**
+
 [Gimbal Katana](../README.md) / Method
 
 # From video frames to a numerical test

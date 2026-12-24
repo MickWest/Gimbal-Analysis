@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/survey/report.md.html)**
+
 # What can the Gimbal video tell us about the target's path?
 
 **The wider search finds several ways to reproduce parts of the video. It does not yet identify the target's distance, its three-dimensional path or its physical nature.** The useful result is a clearer map of which assumptions help a reconstruction, which observations it still misses, and what would make the competing explanations distinguishable.

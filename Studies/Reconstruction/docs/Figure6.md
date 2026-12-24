@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/docs/Figure6.md.html)**
+
 [Gimbal reconstruction](../README.md) / Figure 6
 
 # Which track makes the black hook?

@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Katana/work/rotation/NOTES.md.html)**
+
 [Katana](../../README.md) / [Results in plain language](../../docs/Rotation.md) / [Rerun](../../docs/VERIFY.md#rotation-study)
 
 # A check on the orientation of the Gimbal panorama

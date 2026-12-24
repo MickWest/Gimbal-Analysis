@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Range.md.html)**
+
 # What would a different encounter time have to explain?
 
 [Timing evidence](Graves.md) · [Witness chronology](data/graves-timeline.csv) · [Survey comparison](Crosschecks.md#same-motion-at-different-distances) · [Calculation](scripts/range_check.py)

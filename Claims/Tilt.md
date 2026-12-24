@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Tilt.md.html)**
+
 # Does the Gimbal panorama show a 0.4° camera tilt?
 
 ## Question

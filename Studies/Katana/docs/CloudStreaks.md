@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Katana/docs/CloudStreaks.md.html)**
+
 [Gimbal Katana](../README.md) / [How to repeat the tests](VERIFY.md#cloud-streaks-and-motion)
 
 # Why does the Katana appear to drop?

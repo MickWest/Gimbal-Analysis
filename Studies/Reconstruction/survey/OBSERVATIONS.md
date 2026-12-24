@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Reconstruction/survey/OBSERVATIONS.md.html)**
+
 # What the Gimbal reconstruction measures—and what it does not
 
 A reconstruction can use a measurement without independently explaining it. For example, pointing the camera so that the target lands on its measured image position makes the centering agree by construction. Copying the observed target shape into a rendering also cannot show whether that shape came from a physical body or the optics.

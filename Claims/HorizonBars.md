@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/HorizonBars.md.html)**
+
 # What Zaine’s charts measure
 
 [Reproduced charts](data/BarOffset.png) · [Matched bank angles](data/BarPairs.png) · [During rotation](data/BarTurn.png) · [Per-frame data](data/arms-video.csv)

@@ -4,6 +4,8 @@ about: Record agreement, disagreement or a blocked step
 title: "[Replication] "
 ---
 
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/repository/ISSUE_TEMPLATE/replication.md.html)**
+
 **What I checked**
 
 Claim, link to commit, input versions and hashes. Which results had you already seen?

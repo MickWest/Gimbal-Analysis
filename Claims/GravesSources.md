@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/GravesSources.md.html)**
+
 # Graves statement register
 
 [Frame match](Graves.md) · [Timeline](data/graves-timeline.csv) · [Sources and hashes](data/graves-archive.csv)

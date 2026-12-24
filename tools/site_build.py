@@ -23,10 +23,10 @@ from markdown_it import MarkdownIt
 
 if __package__:
     from . import media as catalogue
-    from .ReaderLinks import SITE_URL
+    from .ReaderLinks import SITE_URL, article, page
 else:
     import media as catalogue
-    from ReaderLinks import SITE_URL
+    from ReaderLinks import SITE_URL, article, page
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -88,18 +88,6 @@ def inventory(root):
     if "README.md" not in result:
         raise ValueError("Missing README.md")
     return result
-
-
-def page(name):
-    # The Pages uploader always excludes .github, even with hidden files enabled.
-    # Preserve the public workflow and issue templates linked by the articles.
-    if name.startswith(".github/"):
-        name = "repository/" + name.removeprefix(".github/")
-    if name.endswith(".md"):
-        if PurePosixPath(name).name == "README.md":
-            return name.removesuffix("README.md") + "index.html"
-        return name + ".html"  # report.md and report.html are different documents
-    return name
 
 
 def relative(source, target):
@@ -334,7 +322,7 @@ class Site:
     def render(self, source, text):
         if re.search(r"\]\(<?file:", text, re.I):
             raise ValueError(f"Local machine link in {source}")
-        doc = BeautifulSoup(self.markdown.render(text), "html.parser")
+        doc = BeautifulSoup(self.markdown.render(article(source, text)), "html.parser")
         headings(doc)
         self.prepare(source, doc)
         # A stand-alone illustration can be opened at native resolution. Leave
@@ -380,6 +368,11 @@ class Site:
                       for h in doc.find_all("h2"))
         if toc:
             toc = f'<aside><nav aria-label="Article sections"><b>On this page</b>{toc}</nav></aside>'
+        # Directory listings have a virtual README and no source to link to.
+        original = ""
+        if source in self.files:
+            url = "https://github.com/MickWest/Gimbal-Analysis/blob/main/" + quote(source)
+            original = f'<a href="{url}">View original Markdown on GitHub</a>'
         eyebrow = "January 2015 · U.S. Navy · 34 seconds" if home else active
         return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -394,7 +387,7 @@ class Site:
 <div class="title"><div class="label">{escape(eyebrow)}</div>{heading}</div>
 <div class="layout">{toc}<article>{doc}</article></div>
 </main><footer class="wrap"><a href="#article">Back to top ↑</a>
-<span>Gimbal &nbsp; / &nbsp; {escape(source)}</span></footer></body></html>
+{original}</footer></body></html>
 """
 
     def directory(self, folder):

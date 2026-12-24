@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/verification/assignments/reader.md.html)**
+
 # Review assignment: fairness to the claims, soundness for an outside reader, and clarity
 
 You are one of three separate reviewers of the Gimbal Analysis repository at commit

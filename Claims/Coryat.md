@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/Coryat.md.html)**
+
 # Can a straight, level jet produce the nearby hook?
 
 [Straightening the observing flight path](../Media/README.md#straightening-the-observing-flight-path) · [Curve comparison](data/Coryat.png) · [Which line is the jet?](BlackLine.md) · [Figure 6 and the black track](../Media/README.md#figure-6-and-the-black-track) · [Results](data/coryat-controls.csv)

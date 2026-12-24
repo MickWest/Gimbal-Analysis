@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Katana/docs/Sensitivity.md.html)**
+
 [Gimbal Katana](../README.md) / [Checks on the panorama](Checks.md)
 
 # How stable are the bend and the drop?

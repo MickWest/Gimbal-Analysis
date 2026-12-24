@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Media/)**
+
 # Videos and survey archives
 
 [Watch the two Gimbal Lab flyouts](../Gimbal3D.md) and [compare a straight approach with a turn](../GimbalInputs.md#why-this-bank-on-this-side-of-the-jet). These three additional videos ship with the articles.

@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/RedLine.md.html)**
+
 # Do the horizon arms follow the patch?
 
 [Compare five moments](RedLine.html) · [Half-speed movie](../Media/README.md#horizon-arms-and-the-dark-patch-at-half-speed) · [Red-line clip fingerprint](source/red-line.sha256) · [Measurement summary](data/red-summary.json)

@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Claims/JetTest.md.html)**
+
 # Could a level jet produce the late rise?
 
 [Frame comparison](data/JetTest.png) · [All 58 frames](data/jet-timeline.csv) · [Replay](RedLine.html) · [How the patch was tracked](RedLine.md) · [Findings](Findings.md)

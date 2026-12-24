@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/verification/TwoStops.md.html)**
+
 [Gimbal](../README.md) / [Two stops](../Studies/Reconstruction/timing/docs/TwoStops.md) / [Reproduction instructions](../Studies/Reconstruction/timing/docs/TwoStopsMethods.md)
 
 # Review of the proposed two stops

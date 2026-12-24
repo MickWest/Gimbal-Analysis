@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Responses.md.html)**
+
 # Gimbal questions and responses
 
 **[Find a challenge and read the answer](README.md#challenges-and-answers)** · [Raise a challenge](Verification.md#report-a-correction) · [Investigation](README.md) · [Presentation claims](Claims/Claims.md)

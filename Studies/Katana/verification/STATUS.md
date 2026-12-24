@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Studies/Katana/verification/STATUS.md.html)**
+
 [Gimbal Katana](../README.md) / Verification status
 
 # What has been checked?

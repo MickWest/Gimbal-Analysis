@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/verification/STATUS.md.html)**
+
 [Gimbal](../README.md) / [Katana](../Studies/Katana/README.md) / Review
 
 # Katana · Does the measured drop establish a camera tilt?

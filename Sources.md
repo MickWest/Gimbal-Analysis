@@ -1,3 +1,5 @@
+**[View as web page with embedded videos](https://mickwest.github.io/Gimbal-Analysis/Sources.md.html)**
+
 [Gimbal](README.md) / Sources
 
 # Where the evidence comes from
