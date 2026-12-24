@@ -14,25 +14,7 @@ out/
 .ruff_cache/
 
 # Originals restored by tools/media.py
-/Claims/data/BankRise.mp4
-/Claims/data/CloudParallax.mp4
-/Claims/data/Coryat.mp4
-/Claims/data/Figure6.mp4
-/Claims/data/FixedElevation.mp4
-/Claims/data/Gimbal-Drop-and-Range.mp4
-/Claims/data/Gimbal-Jet-Up-Drop-and-Range.mp4
-/Claims/data/KatanaPivots.mp4
-/Claims/data/RedLine.mp4
-/Claims/data/Straight.mp4
-/Studies/Katana/figures/cloud-tracking.mp4
-/Studies/Katana/figures/leveled-clouds.mp4
-/Studies/Katana/figures/three-methods.mp4
-/Studies/Reconstruction/figures/figure6-orbit.mp4
-/Studies/Reconstruction/survey/media/ConditionalPaths.mp4
-/Studies/Reconstruction/survey/media/NearCloudComparison.mp4
-/Studies/Reconstruction/survey/media/SourceViewingCopy.mp4
-/Studies/Reconstruction/survey/media/StraightCloudComparison.mp4
-/Studies/Reconstruction/survey/media/TurningCloudComparison.mp4
+*.[mM][pP]4
 /Studies/Reconstruction/survey/results/survey/records-matchedlhs00.zip
 /Studies/Reconstruction/survey/results/survey/records-matchedlhs01.zip
 /Studies/Reconstruction/survey/results/survey/records-matchedlhs02.zip

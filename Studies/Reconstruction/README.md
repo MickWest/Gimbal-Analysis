@@ -8,7 +8,7 @@ In January 2015, a [U.S. Navy F/A-18 crew](https://www.aaro.mil/UAP-Cases/Offici
 
 [![In the reconstructed side view the black hook traces the observing F/A-18. The pink line traces the modeled target.](figures/figure6-side.png)](../../Media/README.md#figure-6-viewed-from-different-angles)
 
-*Follow the two tracks as the viewpoint changes in this [reconstruction of Figure 6](docs/Figure6.md). The colored lines join the observer and modeled target at successive times.*
+*Follow the two tracks as the viewpoint changes in this [reconstruction of Figure 6](docs/Figure6.md). The colored lines join the observer and modeled target at successive times.* [Watch on YouTube](https://www.youtube.com/watch?v=OH0VFawPkhk)
 
 **In the published reconstruction, a nearby object slows during the long rotation. The footage cannot establish an exact match between the rotation and a vertical U-turn.** Figure 7 places the lowest average horizontal airspeed 1.33 seconds before the middle of the interval it describes. Several paths fit parts of the cloud motion. No synchronized radar track is available here to tell us which path the object took.
 

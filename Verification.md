@@ -55,11 +55,13 @@ Each study has its own Python environment. Change to the folder in the table **b
 
 For measurements use the [Navy WMV](Studies/Katana/source/GIMBAL.wmv) in the study. The [media catalog](Media/README.md) offers a silent MP4 for viewing. It has a different file size and hash.
 
-**Watch all 19 demonstration videos** (11 on GitHub and 8 on YouTube). The Navy WMV is included here. Original files are not yet available through GitHub Releases. The five survey archives are still pending.
+**Watch all 22 demonstration videos** (14 on GitHub and 8 on YouTube). The Navy WMV is included here. Original files are not yet available through GitHub Releases. The five survey archives are still pending.
 
 To check the [viewing links](Media/README.md) without signing in, run `python3 tools/media.py check --viewing`. It compares each GitHub attachment with its saved byte count and SHA-256 hash. For YouTube it checks the video ID and title through oEmbed. This does not test playback or compare the encoded frames.
 
-**The short checks above work with the repository alone.** The steps below require all 19 demonstration videos and five survey archives. Check [file availability](Media/README.md) first. Run the restore command only if you have the original files. A viewing copy can have different frames or timing.
+To restore all 14 GitHub originals, run `python3 tools/media.py restore --github`. Add a [catalog ID](Media/README.md) to select one clip. This command accepts only attachments that match the original size and SHA-256. YouTube transcodes cannot replace measurement inputs.
+
+**The short checks above work with the repository alone.** The steps below require all 22 demonstration videos and five survey archives. Check [file availability](Media/README.md) first. Run the restore command only if you have the original files. A viewing copy can have different frames or timing.
 
 ```sh
 python3 tools/media.py check
@@ -67,7 +69,7 @@ python3 tools/media.py restore --cache /path/to/assets
 python3 tools/verify.py --full
 ```
 
-The restore command checks the files against their hashes and places them where the studies expect them. The full check runs the same calculations as `--recompute` and requires all 24 media files to match their recorded hashes. It does not remeasure third-party recordings.
+The restore command checks the files against their hashes and places them where the studies expect them. The full check runs the same calculations as `--recompute` and requires all 27 media files to match their recorded hashes. It does not remeasure third-party recordings.
 
 The [seven-table comparison](Claims/Reproduce.md#from-the-recordings-and-authors-code) uses the included WMV, two external model files and the linked IB6830 code. You can run it without restoring any media. Repeating the presentation measurements requires additional recordings.
 

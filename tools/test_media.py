@@ -21,6 +21,35 @@ class CatalogTest(TestCase):
                     self.assertEqual(catalog.count(row["github"]), 1)
                     self.assertIn("\n\n" + row["github"] + "\n\n", catalog)
 
+    def test_study_players_match_catalog(self):
+        rows = [row for row in media.load() if row["poster"]]
+        known = {row["github"] for row in rows if row["github"]}
+        used = set()
+        for line in (media.ROOT / "Files.sha256").read_text().splitlines():
+            name = line.split("  ", 1)[1]
+            if not name.endswith(".md"):
+                continue
+            body = (media.ROOT / name).read_text()
+            with self.subTest(page=name):
+                self.assertNotRegex(body, r"(?i)<video\b|\]\([^)]*\.mp4\)")
+                self.assertFalse(set(media.GH.findall(body)) - known)
+                if name == "Media/README.md":
+                    continue
+                for row in rows:
+                    url = row["github"]
+                    if f'Media/README.md#{row["id"]})' not in body:
+                        if url:
+                            self.assertNotIn(url, body)
+                        continue
+                    used.add(row["id"])
+                    if url:
+                        self.assertEqual(body.split("\n\n").count(url), 1, row["id"])
+                    elif row["youtube"]:
+                        self.assertIn(row["youtube"], body)
+                    else:
+                        self.fail(f'No viewing link for {row["id"]}')
+        self.assertEqual(used, {row["id"] for row in rows})
+
 
 class MediaTest(TestCase):
     def setUp(self):
@@ -97,6 +126,21 @@ class MediaTest(TestCase):
         return {**self.row, "asset": "demo.mp4", "paths": ["videos/demo.mp4"],
                 "id": "demo", "poster": "Media/posters/demo.jpg", "poster_bytes": 6,
                 "poster_sha256": media.checksum(pic)}
+
+    def test_restore_only_exact_attachments(self):
+        video = self.video()
+        video.update(github="https://" + "github.com/user-attachments/assets/12345678-abcd-abcd-abcd-123456789012",
+                     github_bytes=video["bytes"], github_sha256=video["sha256"])
+        dest = self.root / video["paths"][0]
+        with patch.object(media, "get") as get:
+            for other in (self.row, dict(video, github_bytes=9), dict(video, github_sha256="f"*64)):
+                with self.assertRaisesRegex(ValueError, "No exact"):
+                    media.process(self.root, self.entries(other), restore=True, github=True)
+            get.assert_not_called()
+            get.side_effect = lambda u, f, n: f.write(self.src.read_bytes())
+            media.process(self.root, self.entries(video), restore=True, github=True)
+            self.assertEqual(get.call_args.args[0], video["github"])
+            self.assertEqual(dest.read_bytes(), self.src.read_bytes())
 
     def test_video_and_posters(self):
         video = self.video()

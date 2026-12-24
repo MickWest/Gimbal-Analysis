@@ -4,7 +4,9 @@
 
 [Marik von Rennenkampff](https://www.youtube.com/watch?v=hk_cuDp3pY4) argues that the object was nearby, climbed and reversed course as its image turned. With [projected leveling](#terms-in-the-tests), the dark patch rises [about 2.6 pixels against the clouds](RiseMeasurements.md) during the long rotation. The ring in the aircraft symbol rises about 7.5 pixels. The footage alone leaves the distance, the timing of any radar reversal and the cause of the rotation open.
 
-[![The horizon arms, the circle and the dark patch move by different amounts when aligned against the clouds.](data/RedLine.png)](../Media/README.md#horizon-arms-and-the-dark-patch-at-half-speed)
+[Horizon arms and the dark patch at half speed](../Media/README.md#horizon-arms-and-the-dark-patch-at-half-speed) · [Full-size still](data/RedLine.png)
+
+https://github.com/user-attachments/assets/4439c5bf-adcc-4348-b93e-91c23503d614
 
 *Watch the gap between the white arms and the circle, then compare the dark patch with the clouds. [How the points are tracked](RedLine.md).*
 

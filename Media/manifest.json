@@ -44,6 +44,28 @@
       "youtube_title": "Gimbal | Can a straight, level jet match the motion against the clouds?"
     },
     {
+      "asset": "CloudBank.mp4",
+      "audio": false,
+      "bytes": 2319616,
+      "download": null,
+      "github": "https://github.com/user-attachments/assets/5748c8ad-cf27-40f7-91fc-f5c4ae83c48c",
+      "github_bytes": 2319616,
+      "github_sha256": "71f1421a74e95c6c5b75fbda83cc7dda99994ceba7ff2105fc91f31c40c8f092",
+      "height": 1080,
+      "id": "approaching-a-cloud-bank-in-a-straight-line-and-a-turn",
+      "paths": [
+        "Claims/data/gimbal-lab/CloudBank.mp4"
+      ],
+      "poster": "Media/posters/approaching-a-cloud-bank-in-a-straight-line-and-a-turn.png",
+      "poster_bytes": 148897,
+      "poster_sha256": "37cae58318dbbeb9ef5af7e973205bd91c657ff91b4ef2cad59f69e8e9f78522",
+      "seconds": 30.797433,
+      "sha256": "71f1421a74e95c6c5b75fbda83cc7dda99994ceba7ff2105fc91f31c40c8f092",
+      "title": "Approaching a cloud bank in a straight line and a turn",
+      "width": 1920,
+      "youtube": null
+    },
+    {
       "asset": "BankRise.mp4",
       "audio": false,
       "bytes": 8865773,
@@ -170,6 +192,50 @@
       "width": 1920,
       "youtube": "https://www.youtube.com/watch?v=OH0VFawPkhk",
       "youtube_title": "Gimbal Figure 6 | Which flight path makes the black hook?"
+    },
+    {
+      "asset": "WorldThermal.mp4",
+      "audio": false,
+      "bytes": 15017776,
+      "download": null,
+      "github": "https://github.com/user-attachments/assets/588684a4-2427-4a3c-9582-502f0a633b9a",
+      "github_bytes": 15017776,
+      "github_sha256": "79a4c2b15e7736b747f4127c5c7ecf06cc145ed2648ef7b99bab5da9b77d3943",
+      "height": 1080,
+      "id": "gimbal-in-3d-thermal-flyout",
+      "paths": [
+        "Claims/data/gimbal-lab/WorldThermal.mp4"
+      ],
+      "poster": "Media/posters/gimbal-in-3d-thermal-flyout.jpg",
+      "poster_bytes": 73260,
+      "poster_sha256": "6ce075ae271d8c7f1c5361022e098719e9195e187f70a35fd9063bf9113e4b34",
+      "seconds": 34.401033,
+      "sha256": "79a4c2b15e7736b747f4127c5c7ecf06cc145ed2648ef7b99bab5da9b77d3943",
+      "title": "Gimbal in 3D thermal flyout",
+      "width": 1560,
+      "youtube": null
+    },
+    {
+      "asset": "WorldIDs.mp4",
+      "audio": false,
+      "bytes": 16324183,
+      "download": null,
+      "github": "https://github.com/user-attachments/assets/fc3d5c17-684c-4562-8d8d-85754ae42136",
+      "github_bytes": 16324183,
+      "github_sha256": "9aef9bc2ff1743f7fcfe8a4f9089451a3563fbc13f9611e0bb9570440dc0b8a0",
+      "height": 1080,
+      "id": "gimbal-in-3d-with-colored-clouds",
+      "paths": [
+        "Claims/data/gimbal-lab/WorldIDs.mp4"
+      ],
+      "poster": "Media/posters/gimbal-in-3d-with-colored-clouds.jpg",
+      "poster_bytes": 83591,
+      "poster_sha256": "fee1e49529525c166eafa7a06c3da2586fb5d3122fe9a11db569033a46f0b194",
+      "seconds": 34.401033,
+      "sha256": "9aef9bc2ff1743f7fcfe8a4f9089451a3563fbc13f9611e0bb9570440dc0b8a0",
+      "title": "Gimbal in 3D with colored clouds",
+      "width": 1560,
+      "youtube": null
     },
     {
       "asset": "RedLine.mp4",

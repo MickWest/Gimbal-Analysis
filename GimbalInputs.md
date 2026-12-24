@@ -125,14 +125,14 @@ These are changes in absolute position. The difference in motion over 34 seconds
 
 Refraction matters to the inferred heights. Changing those heights can recover a similar score, with the same horizontal paths. We have no independent evidence that the actual clouds or aircraft were at any of those heights.
 
-<video controls playsinline preload="none" poster="Claims/data/gimbal-lab/approach.png" src="Claims/data/gimbal-lab/CloudBank.mp4" aria-label="Straight approach and a turn toward a finite cloud bank"></video>
+https://github.com/user-attachments/assets/5748c8ad-cf27-40f7-91fc-f5c4ae83c48c
 
-[Compare a straight approach with a turn](Claims/data/gimbal-lab/CloudBank.mp4) · This separate illustration uses two flights with the same endpoints. Approaching a level edge below you makes it sink in a fixed view. Looking sideways delays that effect. A target can still be getting farther away as you close on the bank. An oblique edge can also look tilted at constant height. We don’t know how far the real clouds extended, how high they were at each point or where contrast disappeared.
+[Compare a straight approach with a turn](Media/README.md#approaching-a-cloud-bank-in-a-straight-line-and-a-turn) · This separate illustration uses two flights with the same endpoints. Approaching a level edge below you makes it sink in a fixed view. Looking sideways delays that effect. A target can still be getting farther away as you close on the bank. An oblique edge can also look tilted at constant height. We don’t know how far the real clouds extended, how high they were at each point or where contrast disappeared.
 
 
 ## Check the finished movie
 
-[Measure the two panes](Claims/data/gimbal-lab/panes.py) in [WorldThermal.mp4](Claims/data/gimbal-lab/WorldThermal.mp4) after scaling each to 428 pixels. These are screen tests. Compression and contrast can move the apparent boundary.
+[Measure the two panes](Claims/data/gimbal-lab/panes.py) in the [thermal flyout](Gimbal3D.md) (`WorldThermal.mp4`) after scaling each to 428 pixels. These are screen tests. Compression and contrast can move the apparent boundary.
 
 * **Edge.** Every fifth picture, take two 11-pixel-wide vertical strips 36 pixels either side of the target center. Smooth vertically and locate the first crossing of 80% of the change from a sky patch to a lower cloud area. Average their heights and subtract the target row. The target reference is the measured center in the video and its median-subtracted position in the simulation. An inclined or irregular bank can make this interpolation misleading. [All six tests](Claims/data/gimbal-lab/gaps.csv) use offsets of 36 or 48 pixels and thresholds of 70%, 80% or 90%. We tried lower thresholds first. Faint shading or the bars could already exceed them at the start of the search. At a 70% threshold and 48 pixels the median absolute disagreement reaches 6.71 pixels. At 70% and 36 pixels one pane already exceeded the threshold at the start in frame 0, leaving 206 pairs. The other five tests have 207. For the local change fit a line to the gap at frames 870, 875, …, 920 and multiply its slope by 50. These are the available samples in the previously studied bar interval. The trend depends on the chosen interval. The visible edge has no unique definition.
 * **Motion.** At five-frame intervals, match eight 51 × 35 patches to the picture ten frames later in each pane, skipping the polarity change. Of 1,624 possible pairs, 1,478 had interior correlation peaks at least 0.80 in both panes. Some matched another band hundreds of pixels away. We tightened the threshold after inspecting those failures. The median vector difference at cutoffs 0.80, 0.90 and 0.95 is 2.17, 1.88 and 1.53 pixels. The last retains only 294 pairs across 156 starting pictures. [Accepted shifts at 0.80 and above](Claims/data/gimbal-lab/shifts.csv). This measures local motion at the same screen locations, separately from the model’s density-weighted ray score.
@@ -144,7 +144,10 @@ These measurements use the decoded brightness plane directly. The macOS and Linu
 
 Use the [Sitrec 2.227.0 sources](https://github.com/MickWest/Sitrec2/tree/2.227.0/src/gimbalLab) and this repository. In the commands below replace the example path with the unpacked Sitrec directory. Use Node 24 and Python 3.11. Install [the Python dependencies](Claims/data/gimbal-lab/requirements.txt) in a fresh virtual environment. Run on a copy because the last five scripts regenerate tables or images.
 
+From the repository root, restore the exact thermal flyout for the pane measurements. The first command checks its size and SHA-256 before installing it.
+
 ```sh
+python3 tools/media.py restore --github gimbal-in-3d-thermal-flyout
 cd Claims/data/gimbal-lab
 python3 -m pip install -r requirements.txt
 node check.mjs /path/to/Sitrec2-2.227.0

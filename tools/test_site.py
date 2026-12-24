@@ -70,6 +70,12 @@ Next paragraph.
         self.assertEqual(doc.figure.find_next_sibling().text, "Next paragraph.")
         self.assertEqual(doc.find("img", alt="Linked preview").parent["href"], "../index.html")
 
+    def test_demo_cannot_be_bundled_in_release(self):
+        self.write("demo.MP4", b"movie")
+        self.write("Files.sha256", sha256(b"movie").hexdigest() + "  demo.MP4\n")
+        with self.assertRaisesRegex(ValueError, "outside Git"):
+            build(self.root)
+
     def test_attachment_and_challenge_navigation(self):
         self.write("README.md", "# Home\n\n## Challenges and answers\n")
         self.write("Claims/Tilt.md", "# Tilt\n\n[Compare](../Media/README.md#a-clip)\n")

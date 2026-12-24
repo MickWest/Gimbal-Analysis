@@ -8,13 +8,15 @@ Each Markdown file starts with **View as web page with embedded videos**. At the
 
 Open the [Gimbal reading site](https://mickwest.github.io/Gimbal-Analysis/) to play videos alongside the articles. Select a video link to play the clip or a timestamp to watch the cited passage. The caption keeps a link to the source.
 
-[![Three synchronized views show how the same cloud panorama changes with leveling.](Studies/Katana/figures/three-methods.png)](Media/README.md#three-ways-to-level-the-panorama)
+[Three ways to level the panorama](Media/README.md#three-ways-to-level-the-panorama) · [Full-size still](Studies/Katana/figures/three-methods.png)
+
+https://github.com/user-attachments/assets/4a42d924-1ca8-4ece-9df6-f648a9c153eb
 
 *Try the panorama comparison. Watch the frame centers trace different paths as the three versions play in sync.*
 
 On each push to `main`, the [verification workflow](.github/workflows/verify.yml) checks the evidence, runs the tests and builds the site. GitHub Pages publishes the checked HTML with GitHub video attachments and YouTube players. Failed checks leave the previous site online. Pull requests, other branches and manual reproductions run checks without deploying.
 
-Start with the [site map](README.md#site-map), [challenges and answers](README.md#challenges-and-answers) or [94 presentation entries](Claims/Claims.md). On GitHub the Markdown pages link directly to the studies. For each demonstration the [media catalog](Media/README.md) gives a still, duration and exact file fingerprint. On GitHub, smaller videos appear beside the argument and larger videos have YouTube links. Use the catalog links if an embedded player is unavailable.
+Start with the [site map](README.md#site-map), [challenges and answers](README.md#challenges-and-answers) or [94 presentation entries](Claims/Claims.md). On GitHub the Markdown pages link directly to the studies. For each demonstration the [media catalog](Media/README.md) gives a still, duration and exact file fingerprint. GitHub shows attachment players alongside the text and links to the demonstrations hosted on YouTube. The web pages embed both kinds of video. Use the catalog links if an embedded player is unavailable.
 
 The [interactive claim reader](Claims/Reader.html) runs in a browser. Download the repository and open `Claims/Reader.html` to search 94 presentation entries, select slide times and jump to the presentation. The YouTube links open at the relevant passage. For offline playback you can select your own local copy of the same presentation. Its timing must match. No file is sent to a server by the file picker.
 

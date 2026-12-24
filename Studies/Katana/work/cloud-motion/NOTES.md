@@ -8,7 +8,7 @@ A feature has a velocity in the image. A streak has an axis. The assumed horizon
 
 [![Cloud motion arrows in frame 50 and lines marking the streak direction and proposed horizons.](../../figures/cloud-tracking.png)](../../../../Media/README.md#tracking-the-clouds)
 
-*Follow the turquoise arrows as the cloud features move. Compare their directions with the slopes estimated from individual frames.*
+*Follow the turquoise arrows as the cloud features move. Compare their directions with the slopes estimated from individual frames.* [Watch on YouTube](https://www.youtube.com/watch?v=FvfvN18iMfc)
 
 ## Single pictures and the third panorama
 

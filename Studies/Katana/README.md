@@ -4,7 +4,7 @@
 
 [Gimbal](../../README.md) · [Claims](../../Claims/Claims.md) · [Media](../../Media/README.md)
 
-In the [34-second Gimbal video](../../Media/README.md#the-analyzed-recording-without-sound), the infrared camera on a U.S. Navy F/A-18 tracks an object against a bank of clouds. The object stays near the center of the picture while the clouds slide past. At times the cloud pattern also rotates in the frame.
+In the [34-second Gimbal video](../../Media/README.md#the-analyzed-recording-without-sound) ([YouTube](https://www.youtube.com/watch?v=RLeNXzluE8M)), the infrared camera on a U.S. Navy F/A-18 tracks an object against a bank of clouds. The object stays near the center of the picture while the clouds slide past. At times the cloud pattern also rotates in the frame.
 
 We can stitch the overlapping views of the clouds into one long picture, a **panorama**. Its shape depends on how we rotate each frame to make it level. One method gives the strip the distinctive curve of a Japanese sword, earning it the nickname **“Katana.”** Another produces a nearly flat strip from the same pictures.
 
@@ -73,7 +73,7 @@ We can measure the direction of the light and dark bands, or **streaks**, in a s
 
 [![Frame 50 turned two ways. The yellow cloud bands and turquoise motion arrows slope up to the right with bank plus pitch and lie nearly flat with projected up.](figures/leveled-clouds.png)](../../Media/README.md#two-views-of-the-leveled-clouds)
 
-*Frame 50 at 1.67 seconds. Yellow follows the cloud bands. Turquoise follows individual features from frame 45 to 55. Relative to the white dashes, the motion slopes up to the right by 10.6° on the left and 1.0° on the right.* [Watch both views](../../Media/README.md#two-views-of-the-leveled-clouds) · [Watch the feature tracking](../../Media/README.md#tracking-the-clouds)
+*Frame 50 at 1.67 seconds. Yellow follows the cloud bands. Turquoise follows individual features from frame 45 to 55. Relative to the white dashes, the motion slopes up to the right by 10.6° on the left and 1.0° on the right.* [Watch both views](../../Media/README.md#two-views-of-the-leveled-clouds) ([YouTube](https://www.youtube.com/watch?v=C92mGCOja7I)) · [Watch the feature tracking](../../Media/README.md#tracking-the-clouds) ([YouTube](https://www.youtube.com/watch?v=FvfvN18iMfc))
 
 The first 500 frames account for [89% of the difference in drop](docs/CloudStreaks.md). The table summarizes how far the streaks and the motion depart from horizontal over those frames, using the root mean square (RMS) angle.
 

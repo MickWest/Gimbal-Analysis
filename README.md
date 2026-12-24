@@ -49,7 +49,7 @@ See [what the evidence settles about reversal, downward pan and rotating glare](
 - [Does the modeled area grow like the patch?](Claims/Range.md#how-do-the-area-changes-compare) The patch grows 8.85% in white-hot. Four turns with similar cloud errors predict −1.07% to +2.03% for a fixed disk. In black-hot the measured 4.02% falls within the predicted range of 1.15% to 5.26%. Glare can change the apparent area.
 - [Does glare survive the shape tests?](Claims/Glare.md) A fixed outline turning in place fails. Other optical models reproduce some of the changes and miss others.
 
-Watch all 19 demonstration videos in the [media catalog](Media/README.md). The five survey archives are still pending.
+Watch all 22 demonstration videos in the [media catalog](Media/README.md). The five survey archives are still pending.
 
 ## Four questions to check
 

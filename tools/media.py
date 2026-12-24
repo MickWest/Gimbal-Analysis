@@ -1,7 +1,7 @@
 """Verify or restore Gimbal videos and survey archives. Python 3.11+, no dependencies.
 
 The default check needs no network. Use check --viewing for signed-out GitHub
-attachments and YouTube metadata. Only --online or --download fetches originals.
+attachments and YouTube metadata. Use restore --github ID for an exact attachment.
 """
 import argparse
 import hashlib
@@ -68,7 +68,8 @@ def validate(entry, root):
         require(type(size) is int and 0 < size < 2**31 and
                 re.fullmatch(r"[0-9a-f]{64}", entry[prefix + "sha256"]), f"Invalid size or hash for {key}")
     if name.endswith(".mp4"):
-        require(entry["poster"] == f"Media/posters/{key}.jpg", f"Wrong poster for {key}")
+        require(entry["poster"] in {f"Media/posters/{key}.jpg", f"Media/posters/{key}.png"},
+                f"Wrong poster for {key}")
         match(target(root, entry["poster"]), entry, "poster_")
         if entry["github"] is not None:
             require(GH.fullmatch(entry["github"]), f"Invalid GitHub video for {key}")
@@ -180,8 +181,10 @@ def install(source, path, entry):
         os.link(temp.name, path)
 
 
-def process(root, entries, *, restore=False, cache=None, remote=False):
+def process(root, entries, *, restore=False, cache=None, remote=False, github=False):
     """All local input checks precede any writes."""
+    if github:
+        require(restore and not remote and not cache, "Choose one restore source")
     missing = {}
     for row in entries:
         for name in row["paths"]:
@@ -192,6 +195,10 @@ def process(root, entries, *, restore=False, cache=None, remote=False):
                 missing.setdefault(row["id"], []).append(dest)
         if cache:
             match(target(cache, row["asset"]), row)
+        if github:
+            require(row["github"] and row["github_bytes"] == row["bytes"]
+                    and row["github_sha256"] == row["sha256"],
+                    f"No exact GitHub attachment for {row['id']}")
         if remote:
             require(row["download"], f"Awaiting release of {row['asset']}")
     for row in entries:
@@ -205,9 +212,9 @@ def process(root, entries, *, restore=False, cache=None, remote=False):
             if cache:
                 source = target(cache, row["asset"])
             else:
-                require(remote, "Supply a cache or request a download")
+                require(remote or github, "Supply a cache or request a download")
                 source = Path(tmp)/row["asset"]
-                fetch(row, source)
+                fetch(row, source, "github" if github else "download")
             for dest in missing[row["id"]]:
                 install(source, dest, row)
     return sum(map(len, missing.values()))
@@ -226,6 +233,7 @@ def main(argv=None):
     source = restore.add_mutually_exclusive_group(required=True)
     source.add_argument("--cache", type=Path, help="Folder with the original release files")
     source.add_argument("--download", action="store_true", help="Fetch from this project's GitHub release")
+    source.add_argument("--github", action="store_true", help="Restore exact GitHub attachments only")
     for cmd in (check, restore):
         cmd.add_argument("ids", nargs="*", help="Asset IDs. Defaults to all.")
     args = cli.parse_args(argv)
@@ -235,7 +243,11 @@ def main(argv=None):
     selected = [row for row in entries if not args.ids or row["id"] in args.ids]
     restoring = args.action == "restore"
     remote = args.download if restoring else args.online
-    count = process(ROOT, selected, restore=restoring,
+    github = restoring and args.github
+    if github and not args.ids:
+        selected = [row for row in selected if row["github"]]
+        require(selected, "No GitHub attachments listed")
+    count = process(ROOT, selected, restore=restoring, github=github,
                     cache=args.cache.resolve() if args.cache else None, remote=remote)
     print(f"Checked {len(selected)} media entries.")
     if not restoring and args.viewing:

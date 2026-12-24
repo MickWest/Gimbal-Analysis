@@ -6,9 +6,9 @@ The [Navy’s Gimbal recording](Studies/Katana/PROVENANCE.md) shows a bright sha
 
 **Watch the two pictures on the right.** The Navy video is above, the simulation below. On the left the camera pulls back from the simulated view to reveal the two flight paths and the moving cloud bank.
 
-<video controls playsinline preload="none" poster="Claims/data/gimbal-lab/WorldThermal.jpg" src="Claims/data/gimbal-lab/WorldThermal.mp4" aria-label="Thermal flyout from the look camera to both flight paths"></video>
+https://github.com/user-attachments/assets/588684a4-2427-4a3c-9582-502f0a633b9a
 
-[Watch the 34-second flyout](Claims/data/gimbal-lab/WorldThermal.mp4) · Blue marks the observing F/A-18, pink the trial target and gold the camera’s field of view. South is up in the flight insets. The jet symbol is enlarged.
+[Watch the 34-second flyout](Media/README.md#gimbal-in-3d-thermal-flyout) · Blue marks the observing F/A-18, pink the trial target and gold the camera’s field of view. South is up in the flight insets. The jet symbol is enlarged.
 
 **We rebuilt the flight and the graphics.** Instead of setting the F/A-18’s turn rate to match the clouds, we calculated its turn from the bank and speed readings and adjusted it against the azimuth display. We fitted two possible target flights. A new renderer looks through the same 3D clouds from the jet and from outside. The flyout follows a level right turn starting 50 nautical miles away along the line of sight.
 
@@ -76,9 +76,9 @@ There is also an [appearance test](Claims/Range.md). For the steady turn, the di
 
 ## How the clouds were made
 
-<video controls playsinline preload="none" poster="Claims/data/gimbal-lab/WorldIDs.jpg" src="Claims/data/gimbal-lab/WorldIDs.mp4" aria-label="Same flyout with colored cloud regions"></video>
+https://github.com/user-attachments/assets/fc3d5c17-684c-4562-8d8d-85754ae42136
 
-[Follow the colors](Claims/data/gimbal-lab/WorldIDs.mp4) · Pause as the camera lifts. Each color follows a modeled density region. Eight colors repeat across 371 regions. Regions that dominate no visible Look pixel contribute just 10% of their normal opacity in the inspection view. The bank gets an overhead contrast boost and the jet symbol is enlarged.
+[Follow the colors](Media/README.md#gimbal-in-3d-with-colored-clouds) · Pause as the camera lifts. Each color follows a modeled density region. Eight colors repeat across 371 regions. Regions that dominate no visible Look pixel contribute just 10% of their normal opacity in the inspection view. The bank gets an overhead contrast boost and the jet symbol is enlarged.
 
 For each pixel the renderer traces a ray through 3D space and sums the cloud density along it. This optical depth sets the contrast of the pixel. It is a simplified infrared brightness model with no temperature calibration. Pulling back reveals the same bank in 3D. The two views use different contrast so you can see it from overhead. The colored regions are a way to follow the model through the turn. They tell us nothing about the identities of real clouds.
 

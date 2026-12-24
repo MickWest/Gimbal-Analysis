@@ -2,9 +2,9 @@
 
 # Videos and survey archives
 
-[Watch the two Gimbal Lab flyouts](../Gimbal3D.md) and [compare a straight approach with a turn](../GimbalInputs.md#why-this-bank-on-this-side-of-the-jet). These three additional videos ship with the articles.
+**Watch all 22 demonstration videos** (14 on GitHub and 8 on YouTube). The Navy WMV is included here. Original files are not yet available through GitHub Releases. The five survey archives are still pending.
 
-**Watch the 19 catalogued demonstration videos** (11 on GitHub and 8 on YouTube). The Navy WMV is included here. Original files are not yet available through GitHub Releases. The five survey archives are still pending.
+[Watch the two Gimbal Lab flyouts](../Gimbal3D.md) and [compare a straight approach with a turn](../GimbalInputs.md#why-this-bank-on-this-side-of-the-jet).
 
 [Gimbal overview](../README.md) · [File sizes, source paths and SHA-256 hashes](manifest.json)
 
@@ -14,16 +14,19 @@
 
 For measurements use the [Navy Gimbal WMV](../Studies/Katana/source/GIMBAL.wmv) (13,517,612 bytes). The [silent MP4](#the-analyzed-recording-without-sound) below is a viewing copy. Other viewing copies may also be smaller or recompressed.
 
-From the repository root, run `python3 tools/media.py check` with Python 3.11 or newer. If you already have the originals, run `python3 tools/media.py restore --cache FOLDER`. This checks each file and places it where the study expects it. Add an ID from the list below to select one file.
+From the repository root, run `python3 tools/media.py check` with Python 3.11 or newer. Use `python3 tools/media.py restore --github ID` for an exact GitHub attachment or `python3 tools/media.py restore --cache FOLDER` for files you already have. This checks each file and places it where the study expects it. Add an ID from the list below to select one file.
 
 - [A fixed elevation comparison](#a-fixed-elevation-comparison) · 16.0 seconds · 1920 × 1080 · silent · 3.16 MB
 - [A straight level flight across the clip](#a-straight-level-flight-across-the-clip) · 34.4 seconds · 1600 × 900 · silent · 18.17 MB
+- [Approaching a cloud bank in a straight line and a turn](#approaching-a-cloud-bank-in-a-straight-line-and-a-turn) · 30.8 seconds · 1920 × 1080 · silent · 2.32 MB
 - [Bank and the apparent rise of the aircraft symbol](#bank-and-the-apparent-rise-of-the-aircraft-symbol) · 46.2 seconds · 1920 × 1080 · silent · 8.87 MB
 - [Cloud comparison for a distant straight path](#cloud-comparison-for-a-distant-straight-path) · 34.4 seconds · 856 × 476 · silent · 14.94 MB
 - [Cloud comparison for a distant turn](#cloud-comparison-for-a-distant-turn) · 34.4 seconds · 856 × 476 · silent · 14.95 MB
 - [Cloud comparison for a nearby reversal](#cloud-comparison-for-a-nearby-reversal) · 34.4 seconds · 856 × 476 · silent · 15.20 MB
 - [Figure 6 and the black track](#figure-6-and-the-black-track) · 24.0 seconds · 1920 × 1080 · silent · 3.97 MB
 - [Figure 6 viewed from different angles](#figure-6-viewed-from-different-angles) · 23.0 seconds · 1920 × 1080 · silent · 11.05 MB
+- [Gimbal in 3D thermal flyout](#gimbal-in-3d-thermal-flyout) · 34.4 seconds · 1560 × 1080 · silent · 15.02 MB
+- [Gimbal in 3D with colored clouds](#gimbal-in-3d-with-colored-clouds) · 34.4 seconds · 1560 × 1080 · silent · 16.32 MB
 - [Horizon arms and the dark patch at half speed](#horizon-arms-and-the-dark-patch-at-half-speed) · 14.7 seconds · 1440 × 936 · silent · 5.71 MB
 - [Panorama drop and range with bank plus pitch](#panorama-drop-and-range-with-bank-plus-pitch) · 51.9 seconds · 1920 × 1080 · silent · 9.72 MB
 - [Panorama drop and range with projected aircraft up](#panorama-drop-and-range-with-projected-aircraft-up) · 51.9 seconds · 1920 × 1080 · silent · 8.91 MB
@@ -64,6 +67,18 @@ ID `a-straight-level-flight-across-the-clip` · 18,166,082 bytes
 Study paths `Claims/data/Straight.mp4`
 
 SHA-256 `9596ef138c7203fbb6f5e38b484528bb2df41ec435c87db031fc386fcf21102e`
+
+## Approaching a cloud bank in a straight line and a turn
+
+https://github.com/user-attachments/assets/5748c8ad-cf27-40f7-91fc-f5c4ae83c48c
+
+[Still image](posters/approaching-a-cloud-bank-in-a-straight-line-and-a-turn.png)
+
+ID `approaching-a-cloud-bank-in-a-straight-line-and-a-turn` · 2,319,616 bytes
+
+Study paths `Claims/data/gimbal-lab/CloudBank.mp4`
+
+SHA-256 `71f1421a74e95c6c5b75fbda83cc7dda99994ceba7ff2105fc91f31c40c8f092`
 
 ## Bank and the apparent rise of the aircraft symbol
 
@@ -136,6 +151,30 @@ ID `figure-6-viewed-from-different-angles` · 11,051,468 bytes
 Study paths `Studies/Reconstruction/figures/figure6-orbit.mp4`
 
 SHA-256 `d6933099e840db597a47d4d30c98953320308029ca7c6d3078b4e4b3f290a7d6`
+
+## Gimbal in 3D thermal flyout
+
+https://github.com/user-attachments/assets/588684a4-2427-4a3c-9582-502f0a633b9a
+
+[Still image](posters/gimbal-in-3d-thermal-flyout.jpg)
+
+ID `gimbal-in-3d-thermal-flyout` · 15,017,776 bytes
+
+Study paths `Claims/data/gimbal-lab/WorldThermal.mp4`
+
+SHA-256 `79a4c2b15e7736b747f4127c5c7ecf06cc145ed2648ef7b99bab5da9b77d3943`
+
+## Gimbal in 3D with colored clouds
+
+https://github.com/user-attachments/assets/fc3d5c17-684c-4562-8d8d-85754ae42136
+
+[Still image](posters/gimbal-in-3d-with-colored-clouds.jpg)
+
+ID `gimbal-in-3d-with-colored-clouds` · 16,324,183 bytes
+
+Study paths `Claims/data/gimbal-lab/WorldIDs.mp4`
+
+SHA-256 `9aef9bc2ff1743f7fcfe8a4f9089451a3563fbc13f9611e0bb9570440dc0b8a0`
 
 ## Horizon arms and the dark patch at half speed
 

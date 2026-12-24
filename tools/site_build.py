@@ -76,10 +76,9 @@ def inventory(root):
             continue
         if name == "Claims/scripts/viewer.html":  # an unexpanded reader template
             continue
-        # Include bundled MP4s only when pinned by the release inventory.
-        # Restored originals still go through load_media and its hash checks.
-        bundled_clip = index.is_file() and path.suffix.lower() == ".mp4"
-        if path.suffix.lower() not in ALLOW and path.name != "LICENSE" and not bundled_clip:
+        if path.suffix.lower() == ".mp4" and index.is_file():
+            raise ValueError(f"Keep demonstration videos outside Git. Register {name} in Media/manifest.json")
+        if path.suffix.lower() not in ALLOW and path.name != "LICENSE":
             continue
         local = root / name
         if local.resolve() != local or not local.is_file():
